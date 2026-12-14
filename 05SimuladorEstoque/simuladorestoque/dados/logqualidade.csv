@@ -1,0 +1,5 @@
+tabela;problema;linhas;tratamento
+Vendas;Data inválida;12;Dia 01 do mês informado
+Vendas;Linha duplicada;40;Removida
+Vendas;Código fora do padrão;30;Padronizado Pnnnn
+Estoque;Saldo negativo;6;Recalculado pelo saldo inicial, compras e vendas

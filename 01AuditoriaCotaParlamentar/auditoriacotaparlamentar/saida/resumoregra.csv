@@ -1,0 +1,9 @@
+regra,descrição,despesas,valor em risco,pct do gasto
+R01,Documento reembolsado mais de uma vez,1446,643312.60,0.08
+R02,Mesmo documento em parlamentares diferentes,4006,855117.56,0.11
+R03,Valor muito acima do normal da categoria,4937,50489363.54,6.55
+R04,Concentração em um fornecedor,15499,127139927.84,16.50
+R05,Fornecedor de um único parlamentar,13272,134542850.52,17.46
+R06,Emissão em fim de semana,6680,15460429.30,2.01
+R07,Fornecedor fora da Lei de Benford,8782,6134841.48,0.80
+R08,Vários documentos no mesmo dia,7507,13338160.33,1.73

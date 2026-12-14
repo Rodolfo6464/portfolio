@@ -1,0 +1,15 @@
+teste,esperado,obtido,status
+"T01 total líquido do banco = arquivo oficial, 2023",245526552.41,245526552.41,OK
+"T01 total líquido do banco = arquivo oficial, 2024",250384311.66,250384311.66,OK
+"T01 total líquido do banco = arquivo oficial, 2025",240347478.45,240347478.45,OK
+"T02 linhas do banco = arquivo oficial, 2023",232754,232754,OK
+"T02 linhas do banco = arquivo oficial, 2024",232918,232918,OK
+"T02 linhas do banco = arquivo oficial, 2025",209081,209081,OK
+"T03 fato preserva o total, 2023",245526552.41,245526552.41,OK
+"T03 fato preserva o total, 2024",250384311.66,250384311.66,OK
+"T03 fato preserva o total, 2025",240347478.45,240347478.45,OK
+T04 documento = glosa + líquido (sem restituição),0,3156,AVISO
+T05 fato sem parlamentar,0,0,OK
+T06 id anônimo único,920,920,OK
+T07 fila sem nome ou partido,0,0,OK
+T08 fila ordenada e sem lacunas,52765,52765,OK

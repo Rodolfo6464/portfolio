@@ -1,0 +1,9 @@
+etapa;linhas
+Linhas lidas;765248
+Duplicadas exatas removidas;19
+Fora do escopo (DI <> 0 ou linha cargueira);49346
+Sem partida prevista;0
+Partida prevista fora dos meses carregados;10
+Atraso inválido (sem horário real, < -120 ou > 1440 min): fora do cálculo de atraso;137
+Aeroporto sem coordenada (fica fora só do mapa);5000
+Voos na base final;715873

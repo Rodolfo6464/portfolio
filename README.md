@@ -1,0 +1,51 @@
+# Portfólio de dados · Rodolfo Ribeiro
+
+Seis projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
+
+| # | Projeto | Ferramentas | Resultado principal |
+|---|---|---|---|
+| 01 | [Auditoria da Cota Parlamentar](01AuditoriaCotaParlamentar) | SQL, PostgreSQL, Python | 674.753 despesas, fila de 53 mil para revisão |
+| 02 | [Quanto custa um atraso de entrega](02CustoDoAtraso) | SQL, Python | nota cai de 4,29 para 1,72 com 15+ dias de atraso |
+| 03 | [Loja TechNova](03LojaTechNova) | Power BI, DAX, Power Query | margem de 33,0% para 27,6% com desconto maior |
+| 04 | [Previsão de demanda de diesel no RN](04PrevisaoDemandaDiesel) | Python | WAPE de 7,1% e estoque de segurança 21% menor |
+| 05 | [Simulador de estoque parado](05SimuladorEstoque) | Excel | 33% do estoque parado, R$ 168 mil |
+| 06 | [Voa no horário?](06VoaNoHorario) | Tableau, Python | 715.873 voos tratados e conciliados |
+
+## Cores
+
+Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
+
+| Cor | Hex | Uso |
+|---|---|---|
+| Azul | `#2a78d6` | dado principal, modelo escolhido, destaque |
+| Laranja | `#eb6834` | alerta, atraso, referência a bater |
+| Azul escuro | `#1f3a5f` | títulos, valor real, cabeçalhos |
+| Cinza | `#b8c2cc` | contexto e comparação |
+
+- Páginas AbraAqui.html: vinho `#7A2238`, texto `#241A17`, fundo creme `#F7EDE5`.
+- Power BI (03): tema Vinho Bege Verde, com vinho `#6B2737` nos títulos e verde `#2F4F3E` nos cartões.
+- Excel (05): fonte azul em fundo amarelo marca a célula de entrada; verde marca link entre abas.
+
+## Formatos
+
+| Formato | Onde | Como abrir |
+|---|---|---|
+| `.sql` | 01, 02 | PostgreSQL (Docker) e SQLite |
+| `.ipynb` e `.py` | 01, 02, 04, 05, 06 | Python (requirements.txt em 02 e 04) |
+| `.pbix` | 03 | Power BI Desktop |
+| `.xlsx` | 05 | Excel |
+| `.twbx` | 06 | Tableau Public ou Desktop |
+| `.html` | 01, 02, 04, 05, 06 | qualquer navegador |
+| `.csv` e `.png` | todos | dados e imagens dos gráficos |
+
+## Números
+
+- Padrão brasileiro: vírgula no decimal e ponto no milhar (7,1% e 674.753).
+- Moeda: R$ sem centavos nos indicadores (R$ 168 mil).
+- Percentual com uma casa (33,0%); diferença entre percentuais em pontos percentuais.
+- Volumes grandes em mil (147,1 mil m³); meses como 11/2024 ou out–dez/2026.
+- Premissas hipotéticas e empresas fictícias (03 e 05) estão marcadas no README de cada projeto.
+
+---
+
+[portfólio](https://portfolio-rodolforibeiro.netlify.app/)

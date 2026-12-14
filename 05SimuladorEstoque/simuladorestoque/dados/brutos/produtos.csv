@@ -1,0 +1,301 @@
+codproduto;produto;categoria;codfornecedor;custo;preco;validademeses
+P0001;Unhas item 001;Unhas;F02;5.52;9.01;30
+P0002;Higiene item 002;Higiene;F04;5.32;11.82;24
+P0003;Unhas item 003;Unhas;F03;6.65;13.25;30
+P0004;Higiene item 004;Higiene;F08;4.39;10.49;24
+P0005;Corpo e Banho item 005;Corpo e Banho;F09;5.41;10.67;24
+P0006;Maquiagem item 006;Maquiagem;F09;20.19;48.1;24
+P0007;Higiene item 007;Higiene;F12;9.15;17.65;24
+P0008;Skincare item 008;Skincare;F10;17.54;39.2;18
+P0009;Corpo e Banho item 009;Corpo e Banho;F04;13.53;22.57;24
+P0010;Perfumaria item 010;Perfumaria;F02;40.11;82.0;36
+P0011;Maquiagem item 011;Maquiagem;F08;17.62;39.5;24
+P0012;Infantil item 012;Infantil;F11;6.23;14.58;18
+P0013;Higiene item 013;Higiene;F12;4.45;10.05;24
+P0014;Unhas item 014;Unhas;F03;9.46;15.42;30
+P0015;Skincare item 015;Skincare;F03;36.79;69.83;18
+P0016;Higiene item 016;Higiene;F01;9.17;15.03;24
+P0017;Corpo e Banho item 017;Corpo e Banho;F02;15.1;25.48;24
+P0018;Skincare item 018;Skincare;F07;34.98;74.87;18
+P0019;Skincare item 019;Skincare;F07;55.23;119.88;18
+P0020;Maquiagem item 020;Maquiagem;F05;20.99;46.58;24
+P0021;Cabelos item 021;Cabelos;F04;16.03;36.75;24
+P0022;Corpo e Banho item 022;Corpo e Banho;F10;9.01;19.75;24
+P0023;Infantil item 023;Infantil;F06;9.21;20.64;18
+P0024;Cabelos item 024;Cabelos;F10;9.4;15.41;24
+P0025;Higiene item 025;Higiene;F12;7.07;12.64;24
+P0026;Higiene item 026;Higiene;F04;3.31;6.94;24
+P0027;Perfumaria item 027;Perfumaria;F03;59.17;135.29;36
+P0028;Unhas item 028;Unhas;F12;5.61;9.0;30
+P0029;Maquiagem item 029;Maquiagem;F08;27.12;54.56;24
+P0030;Higiene item 030;Higiene;F04;6.5;13.92;24
+P0031;Unhas item 031;Unhas;F08;11.35;18.43;30
+P0032;Perfumaria item 032;Perfumaria;F07;58.12;111.65;36
+P0033;Cabelos item 033;Cabelos;F11;6.92;16.03;24
+P0034;Infantil item 034;Infantil;F04;8.79;18.79;18
+P0035;Skincare item 035;Skincare;F12;19.91;35.64;18
+P0036;Infantil item 036;Infantil;F12;7.51;17.14;18
+P0037;Unhas item 037;Unhas;F03;10.18;19.12;30
+P0038;Higiene item 038;Higiene;F02;6.25;14.27;24
+P0039;Higiene item 039;Higiene;F07;3.91;7.19;24
+P0040;Maquiagem item 040;Maquiagem;F01;12.62;26.15;24
+P0041;Perfumaria item 041;Perfumaria;F04;45.52;87.29;36
+P0042;Skincare item 042;Skincare;F06;19.6;35.67;18
+P0043;Skincare item 043;Skincare;F12;23.72;54.78;18
+P0044;Cabelos item 044;Cabelos;F12;13.38;23.42;24
+P0045;Corpo e Banho item 045;Corpo e Banho;F02;14.98;24.98;24
+P0046;Maquiagem item 046;Maquiagem;F11;22.27;41.72;24
+P0047;Unhas item 047;Unhas;F02;2.69;5.85;30
+P0048;Unhas item 048;Unhas;F09;6.67;14.98;30
+P0049;Infantil item 049;Infantil;F11;9.23;22.14;18
+P0050;Unhas item 050;Unhas;F11;6.94;12.75;30
+P0051;Perfumaria item 051;Perfumaria;F03;79.23;152.62;36
+P0052;Infantil item 052;Infantil;F11;4.37;7.47;18
+P0053;Skincare item 053;Skincare;F02;24.39;50.24;18
+P0054;Perfumaria item 054;Perfumaria;F07;55.34;132.71;36
+P0055;Infantil item 055;Infantil;F06;5.17;11.17;18
+P0056;Perfumaria item 056;Perfumaria;F04;75.43;156.61;36
+P0057;Cabelos item 057;Cabelos;F01;13.65;26.12;24
+P0058;Skincare item 058;Skincare;F10;40.35;94.11;18
+P0059;Higiene item 059;Higiene;F05;4.09;8.17;24
+P0060;Maquiagem item 060;Maquiagem;F08;23.93;40.86;24
+P0061;Skincare item 061;Skincare;F05;43.6;82.5;18
+P0062;Maquiagem item 062;Maquiagem;F05;19.53;32.3;24
+P0063;Unhas item 063;Unhas;F11;6.51;11.47;30
+P0064;Skincare item 064;Skincare;F02;32.98;53.23;18
+P0065;Perfumaria item 065;Perfumaria;F09;33.26;65.28;36
+P0066;Maquiagem item 066;Maquiagem;F09;17.09;36.02;24
+P0067;Corpo e Banho item 067;Corpo e Banho;F05;9.48;17.77;24
+P0068;Unhas item 068;Unhas;F04;6.86;13.28;30
+P0069;Infantil item 069;Infantil;F01;12.77;30.23;18
+P0070;Skincare item 070;Skincare;F12;20.71;45.59;18
+P0071;Maquiagem item 071;Maquiagem;F12;17.23;35.02;24
+P0072;Higiene item 072;Higiene;F03;8.4;15.35;24
+P0073;Unhas item 073;Unhas;F01;4.63;10.73;30
+P0074;Unhas item 074;Unhas;F02;4.5;8.05;30
+P0075;Cabelos item 075;Cabelos;F01;12.88;23.96;24
+P0076;Perfumaria item 076;Perfumaria;F10;60.47;140.73;36
+P0077;Higiene item 077;Higiene;F11;5.02;10.16;24
+P0078;Higiene item 078;Higiene;F02;7.96;17.46;24
+P0079;Skincare item 079;Skincare;F09;40.49;83.92;18
+P0080;Higiene item 080;Higiene;F03;6.71;14.24;24
+P0081;Higiene item 081;Higiene;F05;6.07;11.17;24
+P0082;Skincare item 082;Skincare;F08;67.75;121.48;18
+P0083;Infantil item 083;Infantil;F09;8.38;15.57;18
+P0084;Perfumaria item 084;Perfumaria;F11;22.32;38.49;36
+P0085;Maquiagem item 085;Maquiagem;F01;31.56;72.57;24
+P0086;Unhas item 086;Unhas;F03;5.11;9.33;30
+P0087;Unhas item 087;Unhas;F04;6.23;12.77;30
+P0088;Maquiagem item 088;Maquiagem;F04;28.47;63.59;24
+P0089;Higiene item 089;Higiene;F12;2.85;6.35;24
+P0090;Maquiagem item 090;Maquiagem;F10;11.61;22.65;24
+P0091;Higiene item 091;Higiene;F04;2.85;5.65;24
+P0092;Cabelos item 092;Cabelos;F12;9.09;21.78;24
+P0093;Higiene item 093;Higiene;F06;5.83;12.47;24
+P0094;Higiene item 094;Higiene;F07;6.01;13.53;24
+P0095;Higiene item 095;Higiene;F06;5.51;12.79;24
+P0096;Unhas item 096;Unhas;F02;3.66;8.16;30
+P0097;Skincare item 097;Skincare;F12;13.37;23.37;18
+P0098;Unhas item 098;Unhas;F01;6.12;12.54;30
+P0099;Perfumaria item 099;Perfumaria;F03;38.15;64.15;36
+P0100;Higiene item 100;Higiene;F03;5.87;12.46;24
+P0101;Corpo e Banho item 101;Corpo e Banho;F04;12.78;30.22;24
+P0102;Skincare item 102;Skincare;F02;31.49;63.3;18
+P0103;Corpo e Banho item 103;Corpo e Banho;F01;13.05;25.4;24
+P0104;Corpo e Banho item 104;Corpo e Banho;F09;10.84;17.65;24
+P0105;Cabelos item 105;Cabelos;F12;14.45;34.21;24
+P0106;Maquiagem item 106;Maquiagem;F02;14.07;23.67;24
+P0107;Maquiagem item 107;Maquiagem;F04;16.9;27.6;24
+P0108;Cabelos item 108;Cabelos;F07;12.86;23.11;24
+P0109;Skincare item 109;Skincare;F12;39.98;66.06;18
+P0110;Unhas item 110;Unhas;F09;5.23;10.27;30
+P0111;Unhas item 111;Unhas;F10;7.2;14.49;30
+P0112;Skincare item 112;Skincare;F07;27.33;50.56;18
+P0113;Higiene item 113;Higiene;F06;4.8;7.88;24
+P0114;Corpo e Banho item 114;Corpo e Banho;F03;13.37;22.59;24
+P0115;Cabelos item 115;Cabelos;F11;5.97;11.39;24
+P0116;Higiene item 116;Higiene;F10;3.18;5.24;24
+P0117;Corpo e Banho item 117;Corpo e Banho;F01;5.95;12.84;24
+P0118;Unhas item 118;Unhas;F09;2.65;4.68;30
+P0119;Corpo e Banho item 119;Corpo e Banho;F02;7.89;14.53;24
+P0120;Corpo e Banho item 120;Corpo e Banho;F09;13.0;24.9;24
+P0121;Cabelos item 121;Cabelos;F10;10.86;21.0;24
+P0122;Corpo e Banho item 122;Corpo e Banho;F02;10.72;17.17;24
+P0123;Higiene item 123;Higiene;F06;7.32;12.37;24
+P0124;Perfumaria item 124;Perfumaria;F02;71.62;164.02;36
+P0125;Corpo e Banho item 125;Corpo e Banho;F07;9.76;15.63;24
+P0126;Cabelos item 126;Cabelos;F12;19.27;38.67;24
+P0127;Perfumaria item 127;Perfumaria;F01;46.47;92.55;36
+P0128;Skincare item 128;Skincare;F05;22.38;41.77;18
+P0129;Infantil item 129;Infantil;F12;7.31;14.22;18
+P0130;Maquiagem item 130;Maquiagem;F04;10.72;23.85;24
+P0131;Perfumaria item 131;Perfumaria;F02;32.98;74.96;36
+P0132;Skincare item 132;Skincare;F06;26.47;47.87;18
+P0133;Infantil item 133;Infantil;F07;11.92;22.15;18
+P0134;Higiene item 134;Higiene;F08;9.13;16.38;24
+P0135;Cabelos item 135;Cabelos;F04;7.4;14.68;24
+P0136;Maquiagem item 136;Maquiagem;F12;20.65;44.33;24
+P0137;Higiene item 137;Higiene;F07;3.47;6.19;24
+P0138;Cabelos item 138;Cabelos;F04;14.17;26.42;24
+P0139;Higiene item 139;Higiene;F12;4.78;11.21;24
+P0140;Perfumaria item 140;Perfumaria;F12;23.71;38.86;36
+P0141;Infantil item 141;Infantil;F06;12.46;24.53;18
+P0142;Perfumaria item 142;Perfumaria;F01;36.41;78.98;36
+P0143;Skincare item 143;Skincare;F08;24.89;42.82;18
+P0144;Unhas item 144;Unhas;F07;4.13;6.76;30
+P0145;Maquiagem item 145;Maquiagem;F02;14.32;24.5;24
+P0146;Corpo e Banho item 146;Corpo e Banho;F08;11.62;27.13;24
+P0147;Corpo e Banho item 147;Corpo e Banho;F11;9.36;15.05;24
+P0148;Higiene item 148;Higiene;F02;5.61;9.82;24
+P0149;Infantil item 149;Infantil;F09;10.22;16.61;18
+P0150;Unhas item 150;Unhas;F02;9.53;16.09;30
+P0151;Skincare item 151;Skincare;F09;26.61;55.78;18
+P0152;Skincare item 152;Skincare;F06;17.89;32.08;18
+P0153;Skincare item 153;Skincare;F01;43.59;89.59;18
+P0154;Higiene item 154;Higiene;F12;4.45;9.22;24
+P0155;Perfumaria item 155;Perfumaria;F02;66.47;151.52;36
+P0156;Maquiagem item 156;Maquiagem;F08;20.58;33.01;24
+P0157;Perfumaria item 157;Perfumaria;F03;42.98;98.11;36
+P0158;Cabelos item 158;Cabelos;F12;13.56;28.41;24
+P0159;Cabelos item 159;Cabelos;F09;23.75;41.09;24
+P0160;Cabelos item 160;Cabelos;F10;24.82;55.06;24
+P0161;Higiene item 161;Higiene;F06;5.12;11.7;24
+P0162;Unhas item 162;Unhas;F06;6.35;11.45;30
+P0163;Unhas item 163;Unhas;F08;8.74;20.41;30
+P0164;Skincare item 164;Skincare;F10;22.31;43.81;18
+P0165;Unhas item 165;Unhas;F11;6.74;14.04;30
+P0166;Maquiagem item 166;Maquiagem;F01;17.84;42.6;24
+P0167;Infantil item 167;Infantil;F08;10.05;18.99;18
+P0168;Corpo e Banho item 168;Corpo e Banho;F02;7.47;16.81;24
+P0169;Infantil item 169;Infantil;F04;5.16;9.57;18
+P0170;Maquiagem item 170;Maquiagem;F10;8.71;19.5;24
+P0171;Skincare item 171;Skincare;F04;20.29;42.22;18
+P0172;Unhas item 172;Unhas;F10;5.11;9.06;30
+P0173;Skincare item 173;Skincare;F06;27.07;52.28;18
+P0174;Skincare item 174;Skincare;F03;59.1;109.58;18
+P0175;Maquiagem item 175;Maquiagem;F05;26.51;44.07;24
+P0176;Skincare item 176;Skincare;F07;21.42;34.78;18
+P0177;Maquiagem item 177;Maquiagem;F10;20.33;38.16;24
+P0178;Perfumaria item 178;Perfumaria;F08;39.02;63.03;36
+P0179;Unhas item 179;Unhas;F12;5.43;9.41;30
+P0180;Unhas item 180;Unhas;F11;6.4;13.95;30
+P0181;Corpo e Banho item 181;Corpo e Banho;F10;12.42;26.91;24
+P0182;Perfumaria item 182;Perfumaria;F08;39.96;87.55;36
+P0183;Infantil item 183;Infantil;F04;13.06;24.21;18
+P0184;Cabelos item 184;Cabelos;F05;8.05;18.61;24
+P0185;Perfumaria item 185;Perfumaria;F02;45.1;93.59;36
+P0186;Cabelos item 186;Cabelos;F05;29.79;50.67;24
+P0187;Perfumaria item 187;Perfumaria;F12;48.65;83.43;36
+P0188;Infantil item 188;Infantil;F06;14.86;32.02;18
+P0189;Perfumaria item 189;Perfumaria;F02;46.46;80.76;36
+P0190;Infantil item 190;Infantil;F08;11.03;22.12;18
+P0191;Skincare item 191;Skincare;F12;29.41;70.39;18
+P0192;Unhas item 192;Unhas;F11;5.65;9.06;30
+P0193;Skincare item 193;Skincare;F04;22.84;36.85;18
+P0194;Perfumaria item 194;Perfumaria;F06;52.31;125.25;36
+P0195;Higiene item 195;Higiene;F07;3.71;7.67;24
+P0196;Infantil item 196;Infantil;F03;11.36;19.33;18
+P0197;Perfumaria item 197;Perfumaria;F04;65.79;152.49;36
+P0198;Higiene item 198;Higiene;F03;5.68;13.09;24
+P0199;Perfumaria item 199;Perfumaria;F12;40.71;82.6;36
+P0200;Unhas item 200;Unhas;F09;7.03;14.74;30
+P0201;Higiene item 201;Higiene;F11;4.49;8.17;24
+P0202;Skincare item 202;Skincare;F10;41.62;68.27;18
+P0203;Unhas item 203;Unhas;F12;3.16;6.56;30
+P0204;Perfumaria item 204;Perfumaria;F02;40.01;73.45;36
+P0205;Cabelos item 205;Cabelos;F11;5.98;12.74;24
+P0206;Cabelos item 206;Cabelos;F01;7.11;16.13;24
+P0207;Skincare item 207;Skincare;F06;48.35;78.06;18
+P0208;Infantil item 208;Infantil;F08;12.31;25.56;18
+P0209;Maquiagem item 209;Maquiagem;F05;13.99;24.97;24
+P0210;Skincare item 210;Skincare;F02;17.73;40.76;18
+P0211;Unhas item 211;Unhas;F03;2.13;3.84;30
+P0212;Maquiagem item 212;Maquiagem;F10;14.88;31.08;24
+P0213;Unhas item 213;Unhas;F04;14.0;28.6;30
+P0214;Perfumaria item 214;Perfumaria;F04;52.4;100.45;36
+P0215;Higiene item 215;Higiene;F12;4.11;8.8;24
+P0216;Corpo e Banho item 216;Corpo e Banho;F02;11.77;25.67;24
+P0217;Corpo e Banho item 217;Corpo e Banho;F11;5.79;11.89;24
+P0218;Maquiagem item 218;Maquiagem;F12;16.22;35.79;24
+P0219;Skincare item 219;Skincare;F08;31.06;74.13;18
+P0220;Higiene item 220;Higiene;F02;4.85;9.39;24
+P0221;Cabelos item 221;Cabelos;F02;15.83;31.84;24
+P0222;Higiene item 222;Higiene;F04;5.64;9.08;24
+P0223;Skincare item 223;Skincare;F07;37.91;84.8;18
+P0224;Unhas item 224;Unhas;F02;4.72;9.52;30
+P0225;Unhas item 225;Unhas;F06;8.22;15.83;30
+P0226;Skincare item 226;Skincare;F02;53.05;88.87;18
+P0227;Perfumaria item 227;Perfumaria;F07;32.04;74.07;36
+P0228;Unhas item 228;Unhas;F01;4.4;8.43;30
+P0229;Maquiagem item 229;Maquiagem;F09;28.73;61.66;24
+P0230;Corpo e Banho item 230;Corpo e Banho;F01;9.35;16.08;24
+P0231;Cabelos item 231;Cabelos;F03;19.61;46.46;24
+P0232;Unhas item 232;Unhas;F03;5.14;8.96;30
+P0233;Unhas item 233;Unhas;F10;9.98;17.56;30
+P0234;Cabelos item 234;Cabelos;F01;12.57;28.75;24
+P0235;Higiene item 235;Higiene;F06;5.47;12.75;24
+P0236;Skincare item 236;Skincare;F08;51.88;91.81;18
+P0237;Higiene item 237;Higiene;F07;4.41;8.71;24
+P0238;Cabelos item 238;Cabelos;F09;8.63;18.87;24
+P0239;Maquiagem item 239;Maquiagem;F10;15.38;35.42;24
+P0240;Skincare item 240;Skincare;F05;35.15;66.9;18
+P0241;Maquiagem item 241;Maquiagem;F10;10.41;20.96;24
+P0242;Perfumaria item 242;Perfumaria;F04;56.25;123.38;36
+P0243;Unhas item 243;Unhas;F12;4.97;10.86;30
+P0244;Maquiagem item 244;Maquiagem;F07;26.9;59.89;24
+P0245;Unhas item 245;Unhas;F09;2.6;5.35;30
+P0246;Cabelos item 246;Cabelos;F11;9.11;15.34;24
+P0247;Maquiagem item 247;Maquiagem;F10;9.98;23.19;24
+P0248;Corpo e Banho item 248;Corpo e Banho;F11;7.49;17.17;24
+P0249;Higiene item 249;Higiene;F07;5.45;12.2;24
+P0250;Maquiagem item 250;Maquiagem;F01;16.91;28.41;24
+P0251;Perfumaria item 251;Perfumaria;F06;41.18;72.62;36
+P0252;Infantil item 252;Infantil;F03;8.51;18.68;18
+P0253;Infantil item 253;Infantil;F11;9.66;15.63;18
+P0254;Corpo e Banho item 254;Corpo e Banho;F03;7.03;16.76;24
+P0255;Skincare item 255;Skincare;F03;38.42;73.06;18
+P0256;Perfumaria item 256;Perfumaria;F03;56.75;123.46;36
+P0257;Corpo e Banho item 257;Corpo e Banho;F08;11.44;26.43;24
+P0258;Corpo e Banho item 258;Corpo e Banho;F07;12.15;23.28;24
+P0259;Perfumaria item 259;Perfumaria;F12;49.92;92.62;36
+P0260;Cabelos item 260;Cabelos;F05;24.46;51.05;24
+P0261;Maquiagem item 261;Maquiagem;F04;17.46;36.05;24
+P0262;Infantil item 262;Infantil;F01;8.08;15.57;18
+P0263;Skincare item 263;Skincare;F01;23.05;47.98;18
+P0264;Skincare item 264;Skincare;F05;20.9;49.08;18
+P0265;Skincare item 265;Skincare;F12;19.41;38.32;18
+P0266;Higiene item 266;Higiene;F07;3.66;6.43;24
+P0267;Cabelos item 267;Cabelos;F11;11.71;22.27;24
+P0268;Cabelos item 268;Cabelos;F02;13.49;25.84;24
+P0269;Perfumaria item 269;Perfumaria;F02;45.81;78.1;36
+P0270;Skincare item 270;Skincare;F11;22.95;39.71;18
+P0271;Unhas item 271;Unhas;F02;8.22;17.65;30
+P0272;Skincare item 272;Skincare;F01;38.86;72.73;18
+P0273;Skincare item 273;Skincare;F05;28.37;67.06;18
+P0274;Infantil item 274;Infantil;F12;7.16;12.85;18
+P0275;Maquiagem item 275;Maquiagem;F09;21.81;36.62;24
+P0276;Corpo e Banho item 276;Corpo e Banho;F02;10.68;23.53;24
+P0277;Corpo e Banho item 277;Corpo e Banho;F11;6.02;13.88;24
+P0278;Skincare item 278;Skincare;F11;29.29;53.38;18
+P0279;Higiene item 279;Higiene;F10;5.48;9.65;24
+P0280;Perfumaria item 280;Perfumaria;F11;32.84;57.42;36
+P0281;Infantil item 281;Infantil;F03;9.62;19.41;18
+P0282;Perfumaria item 282;Perfumaria;F12;27.04;53.4;36
+P0283;Corpo e Banho item 283;Corpo e Banho;F04;15.96;28.85;24
+P0284;Corpo e Banho item 284;Corpo e Banho;F10;15.48;25.33;24
+P0285;Higiene item 285;Higiene;F07;4.58;9.09;24
+P0286;Skincare item 286;Skincare;F10;34.07;80.66;18
+P0287;Perfumaria item 287;Perfumaria;F08;19.36;41.08;36
+P0288;Cabelos item 288;Cabelos;F08;8.01;15.99;24
+P0289;Perfumaria item 289;Perfumaria;F08;40.6;68.56;36
+P0290;Higiene item 290;Higiene;F10;3.44;6.2;24
+P0291;Cabelos item 291;Cabelos;F09;15.41;28.29;24
+P0292;Infantil item 292;Infantil;F02;18.11;40.06;18
+P0293;Corpo e Banho item 293;Corpo e Banho;F10;6.62;15.24;24
+P0294;Maquiagem item 294;Maquiagem;F07;13.43;31.18;24
+P0295;Perfumaria item 295;Perfumaria;F04;48.87;116.68;36
+P0296;Corpo e Banho item 296;Corpo e Banho;F07;17.57;41.92;24
+P0297;Perfumaria item 297;Perfumaria;F12;29.34;69.31;36
+P0298;Cabelos item 298;Cabelos;F11;13.09;21.7;24
+P0299;Unhas item 299;Unhas;F11;11.35;19.41;30
+P0300;Unhas item 300;Unhas;F06;3.37;6.21;30

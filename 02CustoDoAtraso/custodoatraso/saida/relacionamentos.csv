@@ -1,0 +1,13 @@
+checagem,valor
+pedidos com order_id repetido,0
+clientes com customer_id repetido,0
+pedidos sem cliente,0
+itens sem pedido,0
+itens sem produto,0
+itens sem vendedor,0
+avaliações sem pedido,0
+pagamentos sem pedido,0
+pedidos com mais de uma avaliação,547
+base_pedido com order_id repetido,0
+clientes únicos (customer_unique_id),96096
+customer_id distintos,99441
