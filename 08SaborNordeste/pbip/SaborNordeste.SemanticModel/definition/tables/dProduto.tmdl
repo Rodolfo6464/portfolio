@@ -1,0 +1,45 @@
+table dProduto
+	lineageTag: 789ed038-51d7-4c4a-952a-14070b98dd34
+
+	column ID_Produto
+		dataType: string
+		lineageTag: 75a6f2db-64df-42f8-9043-4d2af952b070
+		summarizeBy: none
+		sourceColumn: ID_Produto
+
+	column Produto
+		dataType: string
+		lineageTag: 92e1c02d-37fd-41a3-bec5-be7b06f04282
+		summarizeBy: none
+		sourceColumn: Produto
+
+	column Categoria
+		dataType: string
+		lineageTag: 3d0b2823-b1f6-484f-a93b-e5abf675eabc
+		summarizeBy: none
+		sourceColumn: Categoria
+
+	column Preco_Unitario
+		dataType: double
+		lineageTag: 1b7712e2-5d0f-4692-8eb7-7b64fe2d4d3f
+		summarizeBy: sum
+		sourceColumn: Preco_Unitario
+
+	column Custo_Unitario
+		dataType: double
+		lineageTag: 0ae0c745-b528-4384-bdd5-15724d123f8a
+		summarizeBy: sum
+		sourceColumn: Custo_Unitario
+
+	partition dProduto = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="dProduto", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"ID_Produto", "Produto", "Categoria", "Preco_Unitario", "Custo_Unitario"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"ID_Produto", type text}, {"Produto", type text}, {"Categoria", type text}, {"Preco_Unitario", type number}, {"Custo_Unitario", type number}})
+				in
+				    Tipos
+

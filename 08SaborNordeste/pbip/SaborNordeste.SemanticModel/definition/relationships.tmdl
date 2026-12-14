@@ -1,0 +1,24 @@
+relationship fVendas_dCliente
+	fromColumn: fVendas.ID_Cliente
+	toColumn: dCliente.ID_Cliente
+
+relationship fVendas_dProduto
+	fromColumn: fVendas.ID_Produto
+	toColumn: dProduto.ID_Produto
+
+relationship fVendas_dVendedor
+	fromColumn: fVendas.ID_Vendedor
+	toColumn: dVendedor.ID_Vendedor
+
+relationship fMetas_dVendedor
+	fromColumn: fMetas.ID_Vendedor
+	toColumn: dVendedor.ID_Vendedor
+
+relationship fVendas_dCalendario
+	fromColumn: fVendas.Data
+	toColumn: dCalendario.Data
+
+relationship fMetas_dCalendario
+	fromColumn: fMetas.Data
+	toColumn: dCalendario.Data
+

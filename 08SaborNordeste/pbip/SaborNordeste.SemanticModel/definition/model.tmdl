@@ -1,0 +1,22 @@
+model SaborNordeste
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["fVendas","fMetas","dCliente","dProduto","dVendedor","dCalendario","_Medidas","CaminhoExcel"]
+
+ref table fVendas
+ref table fMetas
+ref table dCliente
+ref table dProduto
+ref table dVendedor
+ref table dCalendario
+ref table _Medidas
+

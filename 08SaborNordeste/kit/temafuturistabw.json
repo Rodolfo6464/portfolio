@@ -1,0 +1,253 @@
+{
+ "name": "Sabor Nordeste - Futurista BW",
+ "dataColors": [
+  "#FFFFFF",
+  "#A6A6A6",
+  "#6E6E6E",
+  "#D9D9D9",
+  "#4A4A4A",
+  "#8C8C8C",
+  "#F2F2F2",
+  "#363636"
+ ],
+ "background": "#000000",
+ "foreground": "#FFFFFF",
+ "tableAccent": "#FFFFFF",
+ "good": "#FFFFFF",
+ "neutral": "#8C8C8C",
+ "bad": "#5A5A5A",
+ "maximum": "#FFFFFF",
+ "center": "#7F7F7F",
+ "minimum": "#1A1A1A",
+ "textClasses": {
+  "callout": {
+   "fontSize": 26,
+   "fontFace": "Segoe UI Light",
+   "color": "#FFFFFF"
+  },
+  "title": {
+   "fontSize": 10,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#BFBFBF"
+  },
+  "header": {
+   "fontSize": 11,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#FFFFFF"
+  },
+  "label": {
+   "fontSize": 9,
+   "fontFace": "Segoe UI",
+   "color": "#8C8C8C"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": false,
+      "transparency": 100
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ],
+    "visualHeader": [
+     {
+      "show": false
+     }
+    ],
+    "title": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#BFBFBF"
+       }
+      },
+      "fontSize": 9
+     }
+    ],
+    "categoryAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      },
+      "gridlineShow": false,
+      "titleColor": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      }
+     }
+    ],
+    "valueAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      },
+      "gridlineColor": {
+       "solid": {
+        "color": "#262626"
+       }
+      },
+      "gridlineStyle": "dotted",
+      "titleColor": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      }
+     }
+    ],
+    "legend": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#BFBFBF"
+       }
+      }
+     }
+    ],
+    "labels": [
+     {
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#000000"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#000000"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "card": {
+   "*": {
+    "labels": [
+     {
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "fontSize": 24
+     }
+    ],
+    "categoryLabels": [
+     {
+      "color": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "slicer": {
+   "*": {
+    "items": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "background": {
+       "solid": {
+        "color": "#0E0E0E"
+       }
+      }
+     }
+    ],
+    "header": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#8C8C8C"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "tableEx": {
+   "*": {
+    "columnHeaders": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#000000"
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      }
+     }
+    ],
+    "values": [
+     {
+      "fontColorPrimary": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "backColorPrimary": {
+       "solid": {
+        "color": "#0E0E0E"
+       }
+      },
+      "fontColorSecondary": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "backColorSecondary": {
+       "solid": {
+        "color": "#161616"
+       }
+      }
+     }
+    ],
+    "grid": [
+     {
+      "gridHorizontalColor": {
+       "solid": {
+        "color": "#262626"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

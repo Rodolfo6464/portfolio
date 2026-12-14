@@ -1,0 +1,426 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "pgClientes",
+  "displayName": "Clientes",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#000000'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fundo_03_clientes.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fundo_03_clientes0ebb6469.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv05azureMap",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv06columnChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv07tableEx",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv00card",
+      "target": "pgClientesv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv05azureMap",
+      "target": "pgClientesv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv06columnChart",
+      "target": "pgClientesv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv07tableEx",
+      "target": "pgClientesv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc0",
+      "target": "pgClientesv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc1",
+      "target": "pgClientesv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv05azureMap",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv06columnChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv07tableEx",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv01card",
+      "target": "pgClientesv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv05azureMap",
+      "target": "pgClientesv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv06columnChart",
+      "target": "pgClientesv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv07tableEx",
+      "target": "pgClientesv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc0",
+      "target": "pgClientesv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc1",
+      "target": "pgClientesv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv05azureMap",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv06columnChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv07tableEx",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv02card",
+      "target": "pgClientesv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv05azureMap",
+      "target": "pgClientesv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv06columnChart",
+      "target": "pgClientesv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv07tableEx",
+      "target": "pgClientesv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc0",
+      "target": "pgClientesv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc1",
+      "target": "pgClientesv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv05azureMap",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv06columnChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv07tableEx",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv03card",
+      "target": "pgClientesv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv05azureMap",
+      "target": "pgClientesv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv06columnChart",
+      "target": "pgClientesv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv07tableEx",
+      "target": "pgClientesv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc0",
+      "target": "pgClientesv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc1",
+      "target": "pgClientesv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv05azureMap",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv06columnChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv07tableEx",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv04card",
+      "target": "pgClientesv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgClientesv05azureMap",
+      "target": "pgClientesv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv06columnChart",
+      "target": "pgClientesv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesv07tableEx",
+      "target": "pgClientesv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc0",
+      "target": "pgClientesv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgClientesslc1",
+      "target": "pgClientesv04card",
+      "type": "DataFilter"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+table dCalendario
+	lineageTag: c8941617-930f-4253-bfe3-5f2b3f322a3a
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isUnique
+		formatString: dd/mm/yyyy
+		lineageTag: f9b0596b-632f-4e8a-b54f-db82ffaeeaab
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		lineageTag: 2324b131-485f-4d23-ab01-ae6cb4cd5267
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column Mes_Num
+		dataType: int64
+		lineageTag: 36ad0ed0-0cf4-4603-bf68-908e1486e739
+		summarizeBy: none
+		sourceColumn: Mes_Num
+
+	column Mes
+		dataType: string
+		lineageTag: 86c6d013-bad1-425e-a0f8-9804c3253fb3
+		summarizeBy: none
+		sourceColumn: Mes
+		sortByColumn: Mes_Num
+
+	column Trimestre
+		dataType: string
+		lineageTag: a375743c-a8f7-4d0b-b086-2533235f9331
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column Ano_Mes
+		dataType: string
+		lineageTag: 3c1541d2-f65e-407a-a7e1-39d35c23014c
+		summarizeBy: none
+		sourceColumn: Ano_Mes
+
+	column Dia_Semana
+		dataType: string
+		lineageTag: 08745cc5-2e1c-4ba5-afbe-027dd00bea1b
+		summarizeBy: none
+		sourceColumn: Dia_Semana
+
+	partition dCalendario = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="dCalendario", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"Data", "Ano", "Mes_Num", "Mes", "Trimestre", "Ano_Mes", "Dia_Semana"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"Data", type date}, {"Ano", Int64.Type}, {"Mes_Num", Int64.Type}, {"Mes", type text}, {"Trimestre", type text}, {"Ano_Mes", type text}, {"Dia_Semana", type text}})
+				in
+				    Tipos
+

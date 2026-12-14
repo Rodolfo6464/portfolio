@@ -1,0 +1,40 @@
+table fMetas
+	lineageTag: 44d3ef6b-d9df-4c0e-8fbe-f308157f3e3e
+
+	column Ano_Mes
+		dataType: string
+		lineageTag: a3021d21-ba7c-49f6-8088-527bfa488e9b
+		summarizeBy: none
+		sourceColumn: Ano_Mes
+
+	column ID_Vendedor
+		dataType: string
+		isHidden
+		lineageTag: 369cace6-9c65-4354-b287-ade2af53aa17
+		summarizeBy: none
+		sourceColumn: ID_Vendedor
+
+	column Meta
+		dataType: double
+		lineageTag: 9533493d-6c4d-454f-8cba-bdfc4765ac28
+		summarizeBy: sum
+		sourceColumn: Meta
+
+	column Data = DATE ( VALUE ( LEFT ( fMetas[Ano_Mes], 4 ) ), VALUE ( RIGHT ( fMetas[Ano_Mes], 2 ) ), 1 )
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: b1285a8e-63f8-42b2-a121-6a7d9a28824f
+		summarizeBy: none
+
+	partition fMetas = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="fMetas", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"Ano_Mes", "ID_Vendedor", "Meta"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"Ano_Mes", type text}, {"ID_Vendedor", type text}, {"Meta", type number}})
+				in
+				    Tipos
+

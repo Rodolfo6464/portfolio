@@ -1,0 +1,6 @@
+/// Caminho da base Excel do case
+expression CaminhoExcel = "D:\Users\Rodolfo\Documents\SaborNordeste\kit\Case_Sabor_do_Nordeste_PowerBI.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5918c9ee-3fb1-49f6-9fb6-f8f8da87c8ad
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,476 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "pgExecutivo",
+  "displayName": "Executivo",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#000000'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fundo_01_executivo.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fundo_01_executivo531d0177.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov05lineChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov07donutChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov08lineClusteredColumnComboCh",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivoslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivoslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov00card",
+      "target": "pgExecutivov04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov05lineChart",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov06clusteredBarChart",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov07donutChart",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov08lineClusteredColumnComboCh",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc0",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc1",
+      "target": "pgExecutivov00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov05lineChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov07donutChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov08lineClusteredColumnComboCh",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivoslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivoslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov01card",
+      "target": "pgExecutivov04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov05lineChart",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov06clusteredBarChart",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov07donutChart",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov08lineClusteredColumnComboCh",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc0",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc1",
+      "target": "pgExecutivov01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov05lineChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov07donutChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov08lineClusteredColumnComboCh",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivoslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivoslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov02card",
+      "target": "pgExecutivov04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov05lineChart",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov06clusteredBarChart",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov07donutChart",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov08lineClusteredColumnComboCh",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc0",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc1",
+      "target": "pgExecutivov02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov05lineChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov07donutChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov08lineClusteredColumnComboCh",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivoslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivoslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov03card",
+      "target": "pgExecutivov04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov05lineChart",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov06clusteredBarChart",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov07donutChart",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov08lineClusteredColumnComboCh",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc0",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc1",
+      "target": "pgExecutivov03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov05lineChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov07donutChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov08lineClusteredColumnComboCh",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivoslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivoslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov04card",
+      "target": "pgExecutivov03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgExecutivov05lineChart",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov06clusteredBarChart",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov07donutChart",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivov08lineClusteredColumnComboCh",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc0",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgExecutivoslc1",
+      "target": "pgExecutivov04card",
+      "type": "DataFilter"
+    }
+  ]
+}

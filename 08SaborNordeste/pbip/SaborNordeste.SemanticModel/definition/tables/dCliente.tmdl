@@ -1,0 +1,53 @@
+table dCliente
+	lineageTag: 186d9f07-db81-4ece-a1fd-30521b66a4c8
+
+	column ID_Cliente
+		dataType: string
+		lineageTag: 86f64efa-58ec-4b9b-b73c-0652b91ac25d
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+	column Cliente
+		dataType: string
+		lineageTag: 6c9fafe8-fa42-4527-8f16-da5aa445ab45
+		summarizeBy: none
+		sourceColumn: Cliente
+
+	column Segmento
+		dataType: string
+		lineageTag: 838cea95-b206-4550-a04e-ccf17652952c
+		summarizeBy: none
+		sourceColumn: Segmento
+
+	column Cidade
+		dataType: string
+		lineageTag: 6e471190-0b06-4a38-8655-dd4fe3e6484f
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column UF
+		dataType: string
+		lineageTag: 62d9a127-0a02-43aa-8fb5-662e20122fa6
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Regiao
+		dataType: string
+		lineageTag: a286785a-d015-4b99-8390-a25f319d882b
+		summarizeBy: none
+		sourceColumn: Regiao
+
+	partition dCliente = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="dCliente", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"ID_Cliente", "Cliente", "Segmento", "Cidade", "UF", "Regiao"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"ID_Cliente", type text}, {"Cliente", type text}, {"Segmento", type text}, {"Cidade", type text}, {"UF", type text}, {"Regiao", type text}})
+				in
+				    Tipos
+

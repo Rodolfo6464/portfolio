@@ -1,0 +1,106 @@
+table fVendas
+	lineageTag: d2d98311-a88a-44d8-bee3-8dad91e81a33
+
+	column ID_Venda
+		dataType: string
+		isHidden
+		lineageTag: 277826e7-0c24-43b1-bccb-d98bfcabf510
+		summarizeBy: none
+		sourceColumn: ID_Venda
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 25df660e-5b09-4671-9a6e-4dd0b82f0078
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ID_Cliente
+		dataType: string
+		isHidden
+		lineageTag: 01383b26-66f8-4a6d-b599-91f0dd74d0e6
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+	column ID_Produto
+		dataType: string
+		isHidden
+		lineageTag: 880d51ab-0c42-498b-a75f-45be4d52dfab
+		summarizeBy: none
+		sourceColumn: ID_Produto
+
+	column ID_Vendedor
+		dataType: string
+		isHidden
+		lineageTag: 38c111bf-934c-4966-87ee-56b5ee0ee946
+		summarizeBy: none
+		sourceColumn: ID_Vendedor
+
+	column Canal
+		dataType: string
+		lineageTag: 8330d73a-e5f9-4929-a280-a2bebf430c7c
+		summarizeBy: none
+		sourceColumn: Canal
+
+	column Quantidade
+		dataType: int64
+		lineageTag: 8f14353f-5764-484f-9116-0f9937e5a9bf
+		summarizeBy: sum
+		sourceColumn: Quantidade
+
+	column Preco_Unitario
+		dataType: double
+		lineageTag: 6c89bd4d-6649-4e41-a74b-3f5534ce0955
+		summarizeBy: sum
+		sourceColumn: Preco_Unitario
+
+	column Desconto_Pct
+		dataType: double
+		lineageTag: 926be6d9-2b69-45e8-b1f6-abeaaec07bd5
+		summarizeBy: sum
+		sourceColumn: Desconto_Pct
+
+	column Valor_Bruto
+		dataType: double
+		lineageTag: b6d47927-5c6b-46d6-a078-5609ccba31dd
+		summarizeBy: sum
+		sourceColumn: Valor_Bruto
+
+	column Valor_Liquido
+		dataType: double
+		lineageTag: 5dd778ad-43bc-45e7-b9b9-fe5af97dc14b
+		summarizeBy: sum
+		sourceColumn: Valor_Liquido
+
+	column Custo_Total
+		dataType: double
+		lineageTag: f1c679c2-8323-4ccb-be36-aaa155ccbc35
+		summarizeBy: sum
+		sourceColumn: Custo_Total
+
+	column Status
+		dataType: string
+		lineageTag: 6b8cefb3-1e0c-4bf6-be37-4a6a6d399aed
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Lucro
+		dataType: double
+		lineageTag: 1d6b295f-dea1-46e5-a349-e8dcd96a52ac
+		summarizeBy: sum
+		sourceColumn: Lucro
+
+	partition fVendas = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="fVendas", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"ID_Venda", "Data", "ID_Cliente", "ID_Produto", "ID_Vendedor", "Canal", "Quantidade", "Preco_Unitario", "Desconto_Pct", "Valor_Bruto", "Valor_Liquido", "Custo_Total", "Status", "Lucro"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"ID_Venda", type text}, {"Data", type date}, {"ID_Cliente", type text}, {"ID_Produto", type text}, {"ID_Vendedor", type text}, {"Canal", type text}, {"Quantidade", Int64.Type}, {"Preco_Unitario", type number}, {"Desconto_Pct", type number}, {"Valor_Bruto", type number}, {"Valor_Liquido", type number}, {"Custo_Total", type number}, {"Status", type text}, {"Lucro", type number}})
+				in
+				    Tipos
+

@@ -1,0 +1,42 @@
+table dVendedor
+	lineageTag: 9198a11e-a225-46dc-ac6d-2da51dcc3b71
+
+	column ID_Vendedor
+		dataType: string
+		lineageTag: afbce0d7-917e-4551-80a7-3c9edb8f8873
+		summarizeBy: none
+		sourceColumn: ID_Vendedor
+
+	column Vendedor
+		dataType: string
+		lineageTag: 815ca784-ed15-427a-b965-6c83ded45702
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+	column Regiao
+		dataType: string
+		lineageTag: fc29e932-63ca-4807-84c1-7a10390d799e
+		summarizeBy: none
+		sourceColumn: Regiao
+
+	column Data_Admissao
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 76cabeb9-07ea-44a5-aa59-f06250f36fda
+		summarizeBy: none
+		sourceColumn: Data_Admissao
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dVendedor = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents(CaminhoExcel), null, true),
+				    Aba = Fonte{[Item="dVendedor", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Colunas = Table.SelectColumns(Cabecalho, {"ID_Vendedor", "Vendedor", "Regiao", "Data_Admissao"}),
+				    Tipos = Table.TransformColumnTypes(Colunas, {{"ID_Vendedor", type text}, {"Vendedor", type text}, {"Regiao", type text}, {"Data_Admissao", type date}})
+				in
+				    Tipos
+

@@ -1,0 +1,93 @@
+/// Tabela de medidas
+table _Medidas
+	lineageTag: 6f3e29a1-0977-489f-81c9-20bf118572e9
+
+	measure Faturamento = CALCULATE ( SUM ( fVendas[Valor_Liquido] ), fVendas[Status] = "Entregue" )
+		formatString: \R$ #,0;-\R$ #,0;\R$ #,0
+		displayFolder: KPIs
+		lineageTag: c75d1c35-c0b7-4cac-96c9-b8987dc43767
+
+	measure Lucro = CALCULATE ( SUM ( fVendas[Lucro] ), fVendas[Status] = "Entregue" )
+		formatString: \R$ #,0;-\R$ #,0;\R$ #,0
+		displayFolder: KPIs
+		lineageTag: c8cb1d4e-dbe2-4323-9005-4e69d346a153
+
+	measure 'Margem %' = DIVIDE ( [Lucro], [Faturamento] )
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: fdaf409c-c170-4c90-8600-fbf303eeac90
+
+	measure 'Qtd Vendida' = CALCULATE ( SUM ( fVendas[Quantidade] ), fVendas[Status] = "Entregue" )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: 29c4db9a-11a1-4313-8c2e-d7338173e11c
+
+	measure 'Nº Pedidos' = DISTINCTCOUNT ( fVendas[ID_Venda] )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: 7e88964a-5426-425f-997d-f286c709e9b4
+
+	measure 'Ticket Médio' = DIVIDE ( [Faturamento], CALCULATE ( [Nº Pedidos], fVendas[Status] = "Entregue" ) )
+		formatString: \R$ #,0;-\R$ #,0;\R$ #,0
+		displayFolder: KPIs
+		lineageTag: 102be2cf-3e02-42d1-b0b7-743e1bc503d5
+
+	measure 'Nº Clientes Ativos' = CALCULATE ( DISTINCTCOUNT ( fVendas[ID_Cliente] ), fVendas[Status] = "Entregue" )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: e0dcd0f2-e72a-4768-9e9e-a4a27cd6f74f
+
+	measure 'Fat. Ano Anterior' = CALCULATE ( [Faturamento], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+		formatString: \R$ #,0;-\R$ #,0;\R$ #,0
+		displayFolder: Tempo
+		lineageTag: 71cb62a6-7097-4d67-a916-8ab1701c0306
+
+	measure 'Cresc. YoY %' = DIVIDE ( [Faturamento] - [Fat. Ano Anterior], [Fat. Ano Anterior] )
+		formatString: 0.0%
+		displayFolder: Tempo
+		lineageTag: 7081af65-d1db-4fba-b5c3-261147379253
+
+	measure 'Seta YoY' = IF ( [Cresc. YoY %] >= 0, "▲ ", "▼ " ) & FORMAT ( [Cresc. YoY %], "0.0%" )
+		displayFolder: Tempo
+		lineageTag: 8a95ca25-8eff-49c3-a07d-736567f98d8b
+
+	measure 'Desconto Médio %' = AVERAGE ( fVendas[Desconto_Pct] )
+		formatString: 0.0%
+		displayFolder: Qualidade
+		lineageTag: 3d627077-4be3-4c5b-90ca-d0a7fa7b251c
+
+	measure '% Devolução' = DIVIDE ( CALCULATE ( COUNTROWS ( fVendas ), fVendas[Status] = "Devolvido" ), COUNTROWS ( fVendas ) )
+		formatString: 0.0%
+		displayFolder: Qualidade
+		lineageTag: 6b77121b-1c16-421a-9535-80bedfc6de9e
+
+	measure '% Cancelamento' = DIVIDE ( CALCULATE ( COUNTROWS ( fVendas ), fVendas[Status] = "Cancelado" ), COUNTROWS ( fVendas ) )
+		formatString: 0.0%
+		displayFolder: Qualidade
+		lineageTag: 44b2646e-1775-444f-a926-d3c0f6ff1c19
+
+	measure Meta = SUM ( fMetas[Meta] )
+		formatString: \R$ #,0;-\R$ #,0;\R$ #,0
+		displayFolder: Metas
+		lineageTag: 6e41516f-9c90-4188-86b9-c681a6abb8eb
+
+	measure 'Atingimento Meta %' = DIVIDE ( [Faturamento], [Meta] )
+		formatString: 0.0%
+		displayFolder: Metas
+		lineageTag: 9bd73687-ddab-4048-a700-a0a75503e2e7
+
+	column Coluna
+		dataType: string
+		isHidden
+		lineageTag: 0eb543a7-c94d-469e-8f51-1e1cb083e4cf
+		summarizeBy: none
+		sourceColumn: Coluna
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Coluna = text], {})
+				in
+				    Fonte
+

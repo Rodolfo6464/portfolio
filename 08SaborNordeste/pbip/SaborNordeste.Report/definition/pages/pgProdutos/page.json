@@ -1,0 +1,426 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "pgProdutos",
+  "displayName": "Produtos",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#000000'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fundo_02_produtos.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fundo_02_produtos2f4da7bb.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv05pivotTable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv07scatterChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv00card",
+      "target": "pgProdutosv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv05pivotTable",
+      "target": "pgProdutosv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv06clusteredBarChart",
+      "target": "pgProdutosv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv07scatterChart",
+      "target": "pgProdutosv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc0",
+      "target": "pgProdutosv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc1",
+      "target": "pgProdutosv00card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv05pivotTable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv07scatterChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv01card",
+      "target": "pgProdutosv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv05pivotTable",
+      "target": "pgProdutosv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv06clusteredBarChart",
+      "target": "pgProdutosv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv07scatterChart",
+      "target": "pgProdutosv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc0",
+      "target": "pgProdutosv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc1",
+      "target": "pgProdutosv01card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv05pivotTable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv07scatterChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv02card",
+      "target": "pgProdutosv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv05pivotTable",
+      "target": "pgProdutosv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv06clusteredBarChart",
+      "target": "pgProdutosv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv07scatterChart",
+      "target": "pgProdutosv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc0",
+      "target": "pgProdutosv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc1",
+      "target": "pgProdutosv02card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv05pivotTable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv07scatterChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv03card",
+      "target": "pgProdutosv04card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv05pivotTable",
+      "target": "pgProdutosv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv06clusteredBarChart",
+      "target": "pgProdutosv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv07scatterChart",
+      "target": "pgProdutosv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc0",
+      "target": "pgProdutosv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc1",
+      "target": "pgProdutosv03card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv05pivotTable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv06clusteredBarChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv07scatterChart",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosslc0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosslc1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv00card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv01card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv02card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv04card",
+      "target": "pgProdutosv03card",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pgProdutosv05pivotTable",
+      "target": "pgProdutosv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv06clusteredBarChart",
+      "target": "pgProdutosv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosv07scatterChart",
+      "target": "pgProdutosv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc0",
+      "target": "pgProdutosv04card",
+      "type": "DataFilter"
+    },
+    {
+      "source": "pgProdutosslc1",
+      "target": "pgProdutosv04card",
+      "type": "DataFilter"
+    }
+  ]
+}
