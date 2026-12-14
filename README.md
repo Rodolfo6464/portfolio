@@ -1,6 +1,6 @@
 # Portfólio de dados · Rodolfo Ribeiro
 
-Seis projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
+Sete projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
 
 | # | Projeto | Ferramentas | Resultado principal |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Seis projetos de análise de dados, um por pasta. Cada pasta tem o próprio READ
 | 04 | [Previsão de demanda de diesel no RN](04PrevisaoDemandaDiesel) | Python | WAPE de 7,1% e estoque de segurança 21% menor |
 | 05 | [Simulador de estoque parado](05SimuladorEstoque) | Excel | 33% do estoque parado, R$ 168 mil |
 | 06 | [Voa no horário?](06VoaNoHorario) | Tableau, Python | 715.873 voos tratados e conciliados |
+| 07 | [Raio-X financeiro da Natura](07RaioXNatura) | Excel, Power Query | dívida líquida/EBITDA máxima de 1,4x em 2026–2028 |
 
 ## Cores
 
@@ -24,7 +25,7 @@ Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
 
 - Páginas AbraAqui.html: vinho `#7A2238`, texto `#241A17`, fundo creme `#F7EDE5`.
 - Power BI (03): tema Vinho Bege Verde, com vinho `#6B2737` nos títulos e verde `#2F4F3E` nos cartões.
-- Excel (05): fonte azul em fundo amarelo marca a célula de entrada; verde marca link entre abas.
+- Excel (05 e 07): fonte azul em fundo amarelo marca a célula de entrada; verde marca link entre abas.
 
 ## Formatos
 
@@ -33,9 +34,10 @@ Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
 | `.sql` | 01, 02 | PostgreSQL (Docker) e SQLite |
 | `.ipynb` e `.py` | 01, 02, 04, 05, 06 | Python (requirements.txt em 02 e 04) |
 | `.pbix` | 03 | Power BI Desktop |
-| `.xlsx` | 05 | Excel |
+| `.xlsx` | 05, 07 | Excel (07 com Power Query) |
 | `.twbx` | 06 | Tableau Public ou Desktop |
 | `.html` | 01, 02, 04, 05, 06 | qualquer navegador |
+| `.pdf` | 07 | resumos dos três cenários |
 | `.csv` e `.png` | todos | dados e imagens dos gráficos |
 
 ## Números
@@ -43,6 +45,7 @@ Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
 - Padrão brasileiro: vírgula no decimal e ponto no milhar (7,1% e 674.753).
 - Moeda: R$ sem centavos nos indicadores (R$ 168 mil).
 - Percentual com uma casa (33,0%); diferença entre percentuais em pontos percentuais.
+- Múltiplos com duas casas (1,84x); negativos entre parênteses nas planilhas, como (697).
 - Volumes grandes em mil (147,1 mil m³); meses como 11/2024 ou out–dez/2026.
 - Premissas hipotéticas e empresas fictícias (03 e 05) estão marcadas no README de cada projeto.
 
