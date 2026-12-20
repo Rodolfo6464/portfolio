@@ -1,0 +1,7 @@
+dados
+saida
+img
+mlruns
+mlflow.db
+tests
+*.ipynb

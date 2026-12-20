@@ -1,6 +1,6 @@
 # Portfólio de dados · Rodolfo Ribeiro
 
-Oito projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
+Nove projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
 
 | # | Projeto | Ferramentas | Resultado principal |
 |---|---|---|---|
@@ -12,10 +12,11 @@ Oito projetos de análise de dados, um por pasta. Cada pasta tem o próprio READ
 | 06 | [Voa no horário?](06VoaNoHorario) | Tableau, Python | 715.873 voos tratados e conciliados |
 | 07 | [Raio-X financeiro da Natura](07RaioXNatura) | Excel, Power Query | dívida líquida/EBITDA máxima de 1,4x em 2026–2028 |
 | 08 | [Sabor do Nordeste](08SaborNordeste) | Power BI, DAX, Power Query | faturamento +13,3% em 2025 com margem estável em 39% |
+| 09 | [Quem vai atrasar?](09QuemVaiAtrasar) | Python, scikit-learn, LightGBM, SHAP, MLflow, FastAPI | 10% de maior risco atrasam 2,5x a média |
 
 ## Cores
 
-Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
+Paleta dos gráficos em Python e Excel (projetos 01, 02, 04, 05 e 09):
 
 | Cor | Hex | Uso |
 |---|---|---|
@@ -34,7 +35,8 @@ Paleta dos gráficos em Python e Excel (projetos 01, 02, 04 e 05):
 | Formato | Onde | Como abrir |
 |---|---|---|
 | `.sql` | 01, 02 | PostgreSQL (Docker) e SQLite |
-| `.ipynb` e `.py` | 01, 02, 04, 05, 06 | Python (requirements.txt em 02 e 04) |
+| `.ipynb` e `.py` | 01, 02, 04, 05, 06, 09 | Python (requirements.txt em 02, 04 e 09) |
+| `.joblib` e API | 09 | modelo treinado, servido com FastAPI e Docker |
 | `.pbix` | 03, 08 | Power BI Desktop |
 | `.pbip` | 08 | Power BI Desktop, versão em pasta para o Git |
 | `.xlsx` | 05, 07 | Excel (07 com Power Query) |

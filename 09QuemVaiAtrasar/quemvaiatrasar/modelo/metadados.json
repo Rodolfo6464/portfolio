@@ -1,0 +1,64 @@
+{
+  "modelo": "combinado 3",
+  "tipo": "combinado",
+  "config": {
+    "C": 0.5,
+    "num_leaves": 15,
+    "learning_rate": 0.02,
+    "n_estimators": 400,
+    "min_child_samples": 400,
+    "colsample_bytree": 0.5,
+    "reg_lambda": 10
+  },
+  "limite alerta": 0.10249123620558195,
+  "faixa alerta": 0.1,
+  "premissas": {
+    "custo do atraso": 50.0,
+    "eficacia": 0.3
+  },
+  "variaveis": [
+    "uf_cliente",
+    "uf_vendedor",
+    "categoria",
+    "pagamento",
+    "prazo_prometido",
+    "prazo_vendedor",
+    "dia_semana",
+    "hora",
+    "mesma_uf",
+    "preco",
+    "frete",
+    "frete_razao",
+    "itens",
+    "vendedores",
+    "peso_g",
+    "volume_cm3",
+    "parcelas",
+    "vendedor_taxa",
+    "vendedor_entregas",
+    "vendedor_taxa_60d",
+    "rota_taxa_60d",
+    "rota_entregas_60d",
+    "rota_dias_60d",
+    "folga",
+    "folga_plataforma",
+    "plataforma_taxa_14d",
+    "plataforma_dias_14d"
+  ],
+  "categoricas": [
+    "uf_cliente",
+    "uf_vendedor",
+    "categoria",
+    "pagamento"
+  ],
+  "pedidos treino": 96203,
+  "dados ate": "2018-08-31",
+  "teste": {
+    "pr auc": 0.103,
+    "roc auc": 0.7207,
+    "brier": 0.041,
+    "lift top 10": 2.7143,
+    "precisao top 10": 0.1085,
+    "cobertura top 10": 0.2715
+  }
+}
