@@ -1,6 +1,6 @@
 # Portfólio de dados · Rodolfo Ribeiro
 
-Nove projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
+Dez projetos de análise de dados, um por pasta. Cada pasta tem o próprio README com o problema, o método, como abrir e a seção de cores, formatos e números.
 
 | # | Projeto | Ferramentas | Resultado principal |
 |---|---|---|---|
@@ -13,10 +13,11 @@ Nove projetos de análise de dados, um por pasta. Cada pasta tem o próprio READ
 | 07 | [Raio-X financeiro da Natura](07RaioXNatura) | Excel, Power Query | dívida líquida/EBITDA máxima de 1,4x em 2026–2028 |
 | 08 | [Sabor do Nordeste](08SaborNordeste) | Power BI, DAX, Power Query | faturamento +13,3% em 2025 com margem estável em 39% |
 | 09 | [Quem vai atrasar?](09QuemVaiAtrasar) | Python, scikit-learn, LightGBM, SHAP, MLflow, FastAPI | 10% de maior risco atrasam 2,5x a média |
+| 11 | [Pergunte à CVM](11PergunteCVM) | Python, scikit-learn, BM25, LSA, JavaScript | ranker acerta o trecho em 1º lugar em 80%, contra 29% do BM25 |
 
 ## Cores
 
-Paleta dos gráficos em Python e Excel (projetos 01, 02, 04, 05 e 09):
+Paleta dos gráficos em Python e Excel (projetos 01, 02, 04, 05, 09 e 11):
 
 | Cor | Hex | Uso |
 |---|---|---|
@@ -35,13 +36,13 @@ Paleta dos gráficos em Python e Excel (projetos 01, 02, 04, 05 e 09):
 | Formato | Onde | Como abrir |
 |---|---|---|
 | `.sql` | 01, 02 | PostgreSQL (Docker) e SQLite |
-| `.ipynb` e `.py` | 01, 02, 04, 05, 06, 09 | Python (requirements.txt em 02, 04 e 09) |
+| `.ipynb` e `.py` | 01, 02, 04, 05, 06, 09, 11 | Python (requirements.txt em 02, 04, 09 e 11) |
 | `.joblib` e API | 09 | modelo treinado, servido com FastAPI e Docker |
 | `.pbix` | 03, 08 | Power BI Desktop |
 | `.pbip` | 08 | Power BI Desktop, versão em pasta para o Git |
 | `.xlsx` | 05, 07 | Excel (07 com Power Query) |
 | `.twbx` | 06 | Tableau Public ou Desktop |
-| `.html` | 01, 02, 04, 05, 06 | qualquer navegador |
+| `.html` | 01, 02, 04, 05, 06, 09, 11 | qualquer navegador; em 09 e 11, com o modelo rodando na página |
 | `.pdf` | 07 | resumos dos três cenários |
 | `.csv` e `.png` | todos | dados e imagens dos gráficos |
 

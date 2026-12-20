@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pergunte à CVM · Abra aqui</title>
+<meta name="claude:search" content="Página de projeto de ciência de dados com um buscador de perguntas e respostas sobre relatórios de auditoria de empresas abertas brasileiras. A pessoa digita uma pergunta e vê a resposta com a fonte, a intenção detectada, a empresa e o ano reconhecidos e o ranking dos trechos com o peso de cada variável. Tem perguntas e respostas sobre o projeto e gráficos dos resultados, em tons de vinho sobre fundo creme.">
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Pergunte à CVM</h1>
+<p class="lede">Perguntas em português sobre os {{RELATORIOS}} relatórios dos auditores enviados à CVM de 2021 a 2025, com resposta e fonte. Em empresas que o modelo nunca viu, o ranker acerta o trecho certo em 1º lugar em {{ACERTO1}}% das perguntas, contra {{ACERTO1BM25}}% da busca comum.</p>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+</style>
+<div class="kpis">
+<div class="kpi"><b>{{ACERTO1}}%</b><span>trecho certo em 1º lugar, contra {{ACERTO1BM25}}% do BM25</span></div>
+<div class="kpi"><b>{{RESPOSTA}}%</b><span>respostas finais certas</span></div>
+<div class="kpi"><b>{{NAVAL}}</b><span>perguntas de avaliação, sobre {{EMPTESTE}} empresas fora do treino</span></div>
+<div class="kpi"><b>{{EMPRESAS}}</b><span>empresas e {{TRECHOS}} trechos no corpus</span></div>
+</div>
+
+<h2>Faça uma pergunta</h2>
+<style>
+.busca{display:flex;gap:8px;flex-wrap:wrap}
+.busca input{flex:1 1 320px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;background:#fff;color:var(--ink)}
+.busca input:focus,.busca button:focus-visible,.prontos button:focus-visible{outline:2px solid var(--wine);outline-offset:1px}
+.busca button{padding:12px 22px;border:0;border-radius:999px;background:var(--wine);color:#fff;font:600 16px inherit;cursor:pointer;min-height:44px}
+.busca button:hover{background:var(--wine2)}
+.prontos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.prontos button{border:1px solid var(--line);background:var(--soft);color:var(--wine2);border-radius:999px;padding:8px 12px;font:600 13px inherit;cursor:pointer;min-height:36px}
+.amostra{font-size:13px;color:var(--ink2);margin-top:10px}
+.amostra summary{cursor:pointer;color:var(--wine);font-weight:600}
+.resp{margin-top:16px}
+.resp .ab{font-size:19px;font-weight:600}
+.resp blockquote{margin:10px 0 0;padding:8px 14px;border-left:3px solid var(--wine);background:var(--soft);border-radius:0 8px 8px 0;color:var(--ink)}
+.fonte{margin-top:12px;font-size:14px;color:var(--ink2)}
+.fonte b{color:var(--wine2)}
+.etapas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.etapas h3{font-size:13px;margin:0 0 10px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+.lin{display:grid;grid-template-columns:150px 1fr 52px;gap:8px;align-items:center;font-size:14px;margin:5px 0}
+.lin .b{height:8px;border-radius:4px;background:var(--cool)}
+.lin .b.on{background:var(--wine)}
+.lin span:last-child{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.rank{margin-top:16px}
+.tr{border-top:1px solid var(--line);padding:12px 0}
+.tr:first-of-type{border-top:0}
+.tr .cab{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
+.tr .cab b{color:var(--wine2)}
+.contrib{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:8px 0 4px;background:var(--soft)}
+.contrib i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--ink2)}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.tr details summary{cursor:pointer;font-size:13px;color:var(--wine);margin-top:4px}
+.tr details p{font-size:14px;color:var(--ink2);margin:6px 0 0}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+@media(max-width:760px){.etapas{grid-template-columns:1fr}.lin{grid-template-columns:120px 1fr 48px}}
+</style>
+<div class="card">
+<form class="busca" id="form"><input id="q" aria-label="Pergunta" value="Quem auditou a Natura em 2024?" autocomplete="off"><button type="submit">Perguntar</button></form>
+<div class="prontos" id="prontos"></div>
+<details class="amostra"><summary>Empresas que esta página cobre ({{NDEMO}})</summary><p id="lista"></p></details>
+<div class="resp" id="resp"><p class="nota">Carregando o modelo...</p></div>
+</div>
+<div class="etapas">
+<div class="card"><h3>1. O que a pergunta quer</h3><div id="intencao"></div></div>
+<div class="card"><h3>2. Empresa e ano reconhecidos</h3><div id="empresa"></div></div>
+</div>
+<div class="card rank"><h3 style="font-size:13px;margin:0 0 6px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em">3. Trechos mais bem ranqueados</h3>
+<div class="leg" id="legenda"></div><div id="ranking"></div>
+<p class="nota">A barra de cada trecho mostra quanto cada variável somou à pontuação do ranker (regressão logística). Tudo roda aqui no navegador, com o mesmo modelo do Python, sobre {{NDEMO}} das maiores empresas e {{TDEMO}} trechos.</p>
+</div>
+
+<h2>Perguntas</h2>
+<style>
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+</style>
+<div class="qa">
+<details open><summary>Como funciona?</summary><p>Cinco passos: um classificador descobre o que a pergunta quer (auditor, opinião, principais assuntos, continuidade ou ênfase); a pergunta é ligada a uma empresa e a um ano; a busca BM25 e os vetores LSA medem a semelhança com cada trecho; um ranker treinado junta tudo e ordena os trechos; e a resposta é montada com frases do próprio relatório e a fonte.</p></details>
+<details><summary>Quanto acerta?</summary><p>Nas {{NAVAL}} perguntas de avaliação, sobre {{EMPTESTE}} empresas que ficaram fora do treino e escritas de outro jeito, o ranker põe um trecho certo em 1º lugar em {{ACERTO1}}% das vezes e entre os cinco primeiros em {{RECALL5}}%. A resposta final está certa em {{RESPOSTA}}%: {{AUDITOR}}% nas perguntas sobre o auditor e {{OPINIAO}}% nas de opinião, conferidas com o tipo de relatório informado pela própria CVM.</p></details>
+<details><summary>Por que treinar um ranker?</summary><p>Porque a busca comum se perde: os relatórios repetem quase o mesmo texto padrão, e o BM25 acerta em 1º lugar só {{ACERTO1BM25}}%. Regras fixas somando empresa, ano e seção chegam a {{ACERTO1REGRAS}}%. O ranker aprende os pesos e as combinações e chega a {{ACERTO1}}%. Ele aprendeu até a desconfiar do LSA: trecho muito parecido com qualquer pergunta costuma ser texto padrão.</p></details>
+<details><summary>E o LLM?</summary><p>O projeto tem um módulo que manda os trechos recuperados, numerados, para um LLM escrever a resposta com citações, e outro que usa um LLM como juiz da resposta. Os dois precisam de uma chave de API e não foram executados aqui; estão testados com um cliente simulado. Esta página usa a resposta extrativa, que não inventa nada: cada frase vem do relatório.</p></details>
+<details><summary>O que dá para perguntar?</summary><p>Quem auditou uma empresa, qual foi a opinião do auditor, quais os principais assuntos de auditoria, se há incerteza sobre a continuidade operacional e que ênfases o relatório traz. Diga a empresa e, se quiser, o ano; sem ano, vale o relatório mais recente.</p></details>
+<details><summary>Quais são os limites?</summary><p>A página cobre {{NDEMO}} empresas; o projeto completo, {{EMPRESAS}}. A intenção é uma de cinco: perguntas de outro tipo recebem a mais próxima. Nomes muito comuns, como "Energia" ou "Brasil", podem levar à empresa errada. O auditor vem da assinatura do relatório e às vezes não é identificado.</p></details>
+</div>
+
+<h2>O resultado</h2>
+<style>
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+</style>
+<figure><img src="{{IMG1}}" alt="Comparação dos métodos de busca"></figure>
+<figure><img src="{{IMG2}}" alt="Respostas certas por tipo de pergunta"></figure>
+<figure><img src="{{IMG3}}" alt="Pesos aprendidos pelo ranker"></figure>
+<figure><img src="{{IMG4}}" alt="Participação das firmas de auditoria"></figure>
+<figure><img src="{{IMG5}}" alt="Relatórios com incerteza sobre a continuidade"></figure>
+
+<h2>Como foi feito</h2>
+<style>
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+@media(max-width:600px){.passos li{padding-left:62px}.passos li::before{left:16px}}
+</style>
+<ol class="passos">
+<li><b>Corpus</b><p>{{RELATORIOS}} relatórios dos auditores, da DFP de 2021 a 2025, divididos em seções (opinião, base, continuidade, ênfase, principais assuntos e outros) e em {{TRECHOS}} trechos de cerca de 110 palavras. O texto padrão de responsabilidades fica de fora.</p></li>
+<li><b>Perguntas de treino e de avaliação</b><p>{{NTREINO}} perguntas de treino sobre 80% das empresas e {{NAVAL}} de avaliação sobre as outras {{EMPTESTE}}, com outras formas de perguntar e de escrever o nome.</p></li>
+<li><b>Modelos</b><p>Classificador de intenção (TF-IDF e regressão logística), BM25, LSA com 96 dimensões e um ranker de regressão logística sobre nove variáveis.</p></li>
+<li><b>Avaliação e testes</b><p>Cinco métodos comparados com as mesmas perguntas; testes em pytest, incluindo um que confere 120 respostas desta página contra o Python.</p></li>
+</ol>
+
+<h2>Para quem quer rodar o código</h2>
+<style>
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+</style>
+<div class="tec">Na pasta perguntecvm: <code>pip install -r requirements.txt</code>, depois <code>python avaliar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. Com uma chave da Anthropic em ANTHROPIC_API_KEY, <code>python llm.py "sua pergunta"</code> gera a resposta com um LLM.</div>
+<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+</div>
+<script>
+{{MOTOR}}
+{
+const D = {{DADOS}};
+const $ = id => document.getElementById(id);
+const M = montar(D);
+const ROT = {auditor: "auditor", opiniao: "opinião", paa: "assuntos de auditoria", continuidade: "continuidade", enfase: "ênfase"};
+const VARS = ["BM25", "LSA", "empresa", "ano", "seção", "primeiro trecho", "empresa x ano", "empresa x seção", "empresa x ano x seção"];
+const CORES = ["#7C8B99", "#B8C2CC", "#C98A93", "#D9B9A3", "#9C6B5E", "#E8DCD3", "#A33A4A", "#5E1620", "#7A1F2B"];
+const PRONTOS = ["Quem auditou a Natura em 2024?", "Quais os principais assuntos de auditoria da Petrobras em 2025?",
+  "A Americanas tem incerteza sobre continuidade operacional em 2023?", "Como foi a opinião do auditor sobre a Oi em 2022?",
+  "O auditor destacou alguma ênfase na Light em 2024?", "Quem auditou a Vale?"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const pct = x => (x * 100).toLocaleString("pt-BR", {maximumFractionDigits: 0}) + "%";
+const num = (x, c = 2) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+
+$("prontos").innerHTML = PRONTOS.map(q => `<button type="button">${esc(q)}</button>`).join("");
+$("prontos").addEventListener("click", e => { if (e.target.tagName === "BUTTON") { $("q").value = e.target.textContent; perguntar(); } });
+$("form").addEventListener("submit", e => { e.preventDefault(); perguntar(); });
+const nomesLista = [...new Set(Object.values(D.relatorios).map(r => r.empresa))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+$("lista").textContent = nomesLista.join(" · ");
+$("legenda").innerHTML = VARS.map((v, i) => `<span><i style="background:${CORES[i]}"></i>${v}</span>`).join("");
+
+function linhas(itens) {
+  const mx = Math.max(...itens.map(x => x[1]), 1e-9);
+  return itens.map(([r, v, on]) => `<div class="lin"><span>${esc(r)}</span><div class="b${on ? " on" : ""}" style="width:${Math.max(3, v / mx * 100)}%"></div><span>${pct(v)}</span></div>`).join("");
+}
+
+function perguntar() {
+  const q = $("q").value.trim();
+  if (!q) return;
+  const r = responder(M, q, 5);
+  $("resp").innerHTML = `<div class="ab">${esc(r.abertura)}</div>` + r.frases.map(f => `<blockquote>${esc(f)}</blockquote>`).join("") +
+    `<div class="fonte">Fonte: <b>${esc(r.fonte.empresa)}</b>, relatório do auditor de ${r.fonte.ano}, seção ${esc(r.trechos[0].secao)}. ` +
+    `Auditor: ${esc(r.fonte.auditor)}. Tipo informado à CVM: ${esc(r.fonte.tipo.toLowerCase())}.</div>`;
+  const top = INTENCOES[r.probabilidades.indexOf(Math.max(...r.probabilidades))];
+  $("intencao").innerHTML = linhas(INTENCOES.map((k, i) => [ROT[k], r.probabilidades[i], k === top]));
+  const sc = empresas(M, q).map((v, i) => [i, v]).sort((a, b) => b[1] - a[1]).slice(0, 3).filter(x => x[1] > 0);
+  const nomeE = i => D.empresas.nomes[i];
+  $("empresa").innerHTML = (sc.length ? linhas(sc.map(([i, v], j) => [nomeE(i), v, j === 0])) : `<p class="nota">Nenhuma empresa da amostra reconhecida.</p>`) +
+    `<p class="nota">Ano: ${r.ano ? r.ano : "não informado, vale o relatório mais recente"}.</p>`;
+  $("ranking").innerHTML = r.trechos.map((t, j) => {
+    const c = t.variaveis.map((v, i) => v * D.ranker.coef[i]);
+    const pos = c.map(x => Math.max(x, 0)), tot = pos.reduce((a, b) => a + b, 0) || 1;
+    return `<div class="tr"><div class="cab"><span><b>${j + 1}º</b> ${esc(t.empresa)} · ${t.ano} · ${esc(t.secao)}</span><span>pontuação ${num(t.pontuacao)}</span></div>` +
+      `<div class="contrib">${pos.map((x, i) => x > 0 ? `<i style="width:${x / tot * 100}%;background:${CORES[i]}" title="${VARS[i]}: +${num(x)}"></i>` : "").join("")}</div>` +
+      `<details><summary>Ver o trecho</summary><p>${esc(t.texto)}</p></details></div>`;
+  }).join("");
+}
+perguntar();
+}
+</script>
+</body></html>
