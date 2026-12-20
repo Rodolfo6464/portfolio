@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quem vai atrasar? · Abra aqui</title><style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.sim{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+label{display:block;font-size:13px;color:var(--ink2);font-weight:600}
+select,input{width:100%;margin-top:4px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font:15px inherit;color:var(--ink)}
+select:focus,input:focus{outline:2px solid var(--wine);outline-offset:0}
+.prontos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.prontos button{border:1px solid var(--line);background:var(--soft);color:var(--wine2);border-radius:999px;padding:6px 12px;font:600 13px inherit;cursor:pointer}
+.prontos button:hover{background:#EFD9CB}
+details.mais{margin-top:12px}
+details.mais summary{cursor:pointer;color:var(--wine);font-weight:600;font-size:14px}
+details.mais .campos{margin-top:10px}
+.rota{margin-top:12px;font-size:13px;color:var(--ink2);background:var(--soft);border-radius:8px;padding:8px 10px}
+.prob{font-size:54px;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--wine)}
+.vezes{color:var(--ink2);margin-top:6px}
+.selo{display:inline-block;margin-top:12px;padding:5px 12px;border-radius:999px;font-weight:600;font-size:14px}
+.selo.sim{background:var(--wine);color:#fff}.selo.nao{background:var(--soft);color:var(--ink2)}
+.escala{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#EDE3DC,var(--wine));margin:18px 0 4px}
+.escala i{position:absolute;top:-5px;width:4px;height:20px;background:var(--ink);border-radius:2px}
+.escala em{position:absolute;top:-5px;width:2px;height:20px;background:var(--cool)}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.fat h3{font-size:14px;margin:18px 0 6px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+@media(max-width:760px){.sim{grid-template-columns:1fr}.campos{grid-template-columns:1fr 1fr}.passos li{padding-left:62px}.passos li::before{left:16px}}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Quem vai atrasar?</h1>
+<p class="lede">Modelo que estima, na hora da compra, o risco de atraso de um pedido da Olist. Nos quatro meses de teste, os 10% de maior risco atrasaram {{PREC10}}%, {{LIFT10}} vezes a média de {{MEDIA}}%.</p>
+<div class="kpis">
+<div class="kpi"><b>{{LIFT10}}x</b><span>atraso dos 10% de maior risco frente à média</span></div>
+<div class="kpi"><b>{{COB10}}%</b><span>dos atrasos estão nesses 10% de pedidos</span></div>
+<div class="kpi"><b>{{ROC}}</b><span>ROC AUC nos meses de teste</span></div>
+<div class="kpi"><b>R$ {{CUSTO10}}</b><span>custo máximo da ação por pedido para se pagar (premissas hipotéticas)</span></div>
+</div>
+
+<h2>Simule um pedido</h2>
+<div class="sim">
+<div class="card">
+<div class="prontos" id="prontos"></div>
+<div class="campos">
+<label>UF do vendedor<select id="uf_vendedor"></select></label>
+<label>UF do cliente<select id="uf_cliente"></select></label>
+<label>Categoria<select id="categoria"></select></label>
+<label>Histórico do vendedor<select id="hist">
+<option value="novo">novo, sem entregas</option><option value="bom">bom, 2% de atraso</option>
+<option value="medio" selected>médio, 6% de atraso</option><option value="ruim">ruim, 15% de atraso</option></select></label>
+<label>Prazo prometido (dias)<input id="prazo_prometido" type="number" min="1" max="120" value="20"></label>
+<label>Preço (R$)<input id="preco" type="number" min="0" value="120"></label>
+<label>Frete (R$)<input id="frete" type="number" min="0" value="20"></label>
+<label>Peso (g)<input id="peso_g" type="number" min="0" value="1000"></label>
+</div>
+<details class="mais"><summary>Mais opções</summary><div class="campos">
+<label>Pagamento<select id="pagamento"><option value="credit_card">cartão de crédito</option><option value="boleto">boleto</option>
+<option value="debit_card">cartão de débito</option><option value="voucher">voucher</option></select></label>
+<label>Parcelas<input id="parcelas" type="number" min="1" max="24" value="3"></label>
+<label>Itens<input id="itens" type="number" min="1" max="20" value="1"></label>
+<label>Prazo para despachar (dias)<input id="prazo_vendedor" type="number" min="1" value="6"></label>
+<label>Dia da compra<select id="dia_semana"><option value="0">segunda</option><option value="1">terça</option><option value="2" selected>quarta</option>
+<option value="3">quinta</option><option value="4">sexta</option><option value="5">sábado</option><option value="6">domingo</option></select></label>
+<label>Hora da compra<input id="hora" type="number" min="0" max="23" value="14"></label>
+</div></details>
+<div class="rota" id="rota"></div>
+</div>
+<div class="card">
+<div style="font-size:13px;color:var(--ink2);font-weight:600">Probabilidade de atraso</div>
+<div class="prob" id="prob">-</div>
+<div class="vezes" id="vezes"></div>
+<div class="escala" id="escala"><em id="marcamedia"></em><i id="marca"></i></div>
+<div class="legenda"><span>0%</span><span>30% ou mais</span></div>
+<span class="selo" id="selo"></span>
+<div class="fat"><h3>Aumentam o risco</h3><div id="sobe"></div><h3>Reduzem o risco</h3><div id="desce"></div></div>
+<p class="nota">O cálculo roda aqui no navegador, com o mesmo modelo do Python. Rota e plataforma usam os históricos até {{DATAHIST}}.</p>
+</div>
+</div>
+
+<h2>Perguntas</h2>
+<div class="qa">
+<details open><summary>Quanto o modelo acerta?</summary><p>Nos quatro meses de teste (maio a agosto de 2018), os 10% de pedidos com maior risco atrasaram {{PREC10}}%, {{LIFT10}} vezes a média de {{MEDIA}}%, e concentraram {{COB10}}% de todos os atrasos. O ROC AUC foi {{ROC}}. Atraso depende muito de fatores que ninguém vê na hora da compra, então o objetivo é ordenar o risco, não acertar cada pedido.</p></details>
+<details><summary>Por que não usar só o LightGBM?</summary><p>Porque ele perdeu na validação: PR AUC de {{VALLGB}} no melhor LightGBM, contra {{VALLOG}} da regressão logística. Em fevereiro e março de 2018 o atraso passou de tudo o que o treino tinha visto, e árvores não extrapolam. A média dos dois teve {{VALESC}} e foi a escolhida. No teste, empatou com a logística ({{PRESC}} contra {{PRLOG}}).</p></details>
+<details><summary>Como garantir que o modelo não viu o futuro?</summary><p>O histórico de vendedor e rota conta só entregas concluídas antes de cada compra, e em cada mês o modelo treina só com pedidos já entregues antes dele. Um teste automatizado confere o histórico pedido a pedido.</p></details>
+<details><summary>Vale a pena agir nos alertas?</summary><p>Depende do custo da ação. Com premissas hipotéticas (um atraso custa R$ 50 e a ação evita 30% dele), agir nos 10% de maior risco se paga se a ação custar até R$ {{CUSTO10}} por pedido. Sem modelo, o limite seria R$ {{CUSTO0}}. Uma mensagem automática ao cliente cabe nesse valor; frete expresso, não.</p></details>
+<details><summary>O que mais pesa no risco?</summary><p>{{TOP1}}, {{TOP2}} e {{TOP3}}, pela média dos valores SHAP nos meses de teste. No simulador, a lista ao lado mostra o peso de cada fator no pedido simulado.</p></details>
+<details><summary>Como o simulador funciona?</summary><p>Os parâmetros dos dois modelos foram exportados do Python e o mesmo cálculo roda nesta página, inclusive o TreeSHAP. Um teste compara 300 pedidos e confirma probabilidades e contribuições iguais às do Python. O alerta marca probabilidades a partir de {{LIMITE}}%, o corte dos 10% de maior risco no último mês.</p></details>
+<details><summary>Quais são os limites?</summary><p>Só entram pedidos entregues, de 2017 e 2018. Custos e eficácia da ação são hipotéticos. Crises da plataforma inteira, como a de março de 2018, não aparecem na hora da compra: o modelo só reage a elas depois, pelo histórico recente.</p></details>
+</div>
+
+<h2>O resultado</h2>
+<figure><img src="{{IMG1}}" alt="Atraso real por decil de risco"></figure>
+<figure><img src="{{IMG2}}" alt="Custo máximo da ação por faixa de risco"></figure>
+<figure><img src="{{IMG4}}" alt="Lift por mês de teste"></figure>
+<figure><img src="{{IMG3}}" alt="O que mais pesa no risco"></figure>
+<figure><img src="{{IMG5}}" alt="Taxa de atraso por mês"></figure>
+
+<h2>Como foi feito</h2>
+<ol class="passos">
+<li><b>Base na hora da compra</b><p>{{PEDIDOS}} pedidos entregues, só com dados conhecidos na compra: prazo prometido, rota, frete, peso e histórico do vendedor e da rota.</p></li>
+<li><b>Backtest mensal</b><p>Fevereiro a abril de 2018 escolhem o modelo entre nove candidatos, registrados no MLflow; maio a agosto ficam só para o teste.</p></li>
+<li><b>Decisão por custo e explicação</b><p>Alerta para os 10% de maior risco de cada mês e valores SHAP para cada previsão.</p></li>
+<li><b>API e testes</b><p>FastAPI com Dockerfile e 17 testes em pytest, incluindo o que compara esta página com o Python.</p></li>
+</ol>
+
+<h2>O que tem na pasta quemvaiatrasar</h2>
+<table><thead><tr><th>Arquivo</th><th>O que é</th><th>Abre com</th></tr></thead><tbody>
+<tr><td><code>quemvaiatrasar.ipynb</code></td><td>A análise completa</td><td>Jupyter ou o próprio GitHub</td></tr>
+<tr><td><code>modelo.py</code></td><td>Base, histórico sem vazamento, modelos e métricas</td><td>Qualquer editor</td></tr>
+<tr><td><code>treinar.py</code></td><td>Backtest, MLflow, modelo final e gráficos</td><td>Python</td></tr>
+<tr><td><code>api.py</code></td><td>API de previsão</td><td>Python ou Docker</td></tr>
+<tr><td><code>motor.js</code> e <code>gerarpagina.py</code></td><td>O simulador desta página</td><td>Qualquer editor</td></tr>
+<tr><td><code>saida/</code> e <code>img/</code></td><td>Tabelas de resultado e gráficos</td><td>Excel e visualizador de imagem</td></tr>
+<tr><td><code>tests/</code></td><td>Os 17 testes</td><td>pytest</td></tr>
+</tbody></table>
+
+<h2>Para quem quer rodar o código</h2>
+<div class="tec">Na pasta quemvaiatrasar: <code>pip install -r requirements.txt</code>, depois <code>python treinar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. A API sobe com <code>uvicorn api:app</code> ou <code>docker compose up</code>, com a documentação em localhost:8000/docs.</div>
+
+<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+</div>
+<script>
+{{MOTOR}}
+const D = {{DADOS}};
+const $ = id => document.getElementById(id);
+const UFS = Object.keys(D.hist.rotas).map(r => r.split(">")[0]).filter((v, i, a) => a.indexOf(v) === i);
+const HIST = {
+  novo: [D.hist.plataforma_taxa_14d, 0], bom: [0.02, 300], medio: [0.06, 300], ruim: [0.15, 300]
+};
+const PRONTOS = [
+  ["SP para SP, prazo folgado", {uf_vendedor: "SP", uf_cliente: "SP", prazo_prometido: 15, frete: 12, hist: "bom"}],
+  ["SP para RJ, prazo curto", {uf_vendedor: "SP", uf_cliente: "RJ", prazo_prometido: 10, frete: 20, hist: "medio"}],
+  ["SP para MA, vendedor ruim", {uf_vendedor: "SP", uf_cliente: "MA", prazo_prometido: 18, frete: 45, hist: "ruim"}],
+  ["PR para BA, prazo longo", {uf_vendedor: "PR", uf_cliente: "BA", prazo_prometido: 35, frete: 30, hist: "medio"}]
+];
+const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+const nomeCat = c => c.replace(/_/g, " ");
+
+function preencher() {
+  for (const id of ["uf_vendedor", "uf_cliente"])
+    $(id).innerHTML = UFS.map(u => `<option>${u}</option>`).join("");
+  $("uf_vendedor").value = "SP"; $("uf_cliente").value = "RJ";
+  $("categoria").innerHTML = D.categorias.map(c => `<option value="${c}">${nomeCat(c)}</option>`).join("");
+  $("categoria").value = D.categorias.includes("cama_mesa_banho") ? "cama_mesa_banho" : D.categorias[0];
+  $("prontos").innerHTML = PRONTOS.map((p, i) => `<button data-i="${i}">${p[0]}</button>`).join("");
+  $("prontos").addEventListener("click", e => {
+    const i = e.target.dataset.i; if (i === undefined) return;
+    for (const [k, v] of Object.entries(PRONTOS[i][1])) $(k).value = v;
+    calcular();
+  });
+  document.querySelectorAll("select,input").forEach(el => el.addEventListener("input", calcular));
+}
+
+function entrada() {
+  const v = id => $(id).value;
+  const [taxa, entregas] = HIST[v("hist")];
+  return {
+    uf_cliente: v("uf_cliente"), uf_vendedor: v("uf_vendedor"), categoria: v("categoria"), pagamento: v("pagamento"),
+    prazo_prometido: +v("prazo_prometido"), prazo_vendedor: +v("prazo_vendedor"), dia_semana: +v("dia_semana"),
+    hora: +v("hora"), preco: +v("preco"), frete: +v("frete"), itens: +v("itens"), vendedores: 1,
+    peso_g: v("peso_g") === "" ? null : +v("peso_g"), volume_cm3: null, parcelas: +v("parcelas"),
+    vendedor_taxa: taxa, vendedor_entregas: entregas, vendedor_taxa_60d: taxa
+  };
+}
+
+function fatores(c, sinal) {
+  const lista = Object.entries(c).filter(([, x]) => sinal > 0 ? x > 0.01 : x < -0.01)
+    .sort((a, b) => sinal * (b[1] - a[1])).slice(0, sinal > 0 ? 4 : 3);
+  if (!lista.length) return `<div class="f"><span style="color:var(--ink2)">nenhum fator relevante</span></div>`;
+  const max = Math.max(...Object.values(c).map(Math.abs));
+  return lista.map(([k, x]) => `<div class="f"><span>${D.nomes[k] || k}</span>` +
+    `<div class="b ${sinal > 0 ? "up" : "dn"}" style="width:${Math.max(6, Math.abs(x) / max * 90)}px"></div></div>`).join("");
+}
+
+function calcular() {
+  const x = completar(D, entrada());
+  const r = prever(D, x);
+  $("prob").textContent = br(r.p * 100) + "%";
+  $("vezes").textContent = `${br(r.p / D.media)}x a média de ${br(D.media * 100)}% nos meses de teste`;
+  const alerta = r.p >= D.limite;
+  $("selo").className = "selo " + (alerta ? "sim" : "nao");
+  $("selo").textContent = alerta ? "Entra no alerta: 10% de maior risco" : "Fora do alerta";
+  $("marca").style.left = `calc(${Math.min(r.p / 0.3, 1) * 100}% - 2px)`;
+  $("marcamedia").style.left = `${D.media / 0.3 * 100}%`;
+  $("sobe").innerHTML = fatores(r.contrib, 1);
+  $("desce").innerHTML = fatores(r.contrib, -1);
+  const rota = D.hist.rotas[`${x.uf_vendedor}>${x.uf_cliente}`];
+  $("rota").textContent = rota[1] > 0
+    ? `Rota ${x.uf_vendedor} para ${x.uf_cliente}: ${rota[1].toLocaleString("pt-BR")} entregas nos 60 dias até ${D.hist.data}, média de ${br(rota[2])} dias e ${br(rota[0] * 100)}% de atraso.`
+    : `Rota ${x.uf_vendedor} para ${x.uf_cliente}: sem entregas nos 60 dias até ${D.hist.data}; o modelo usa a média geral.`;
+}
+
+preencher(); calcular();
+</script>
+</body></html>
