@@ -1,0 +1,28 @@
+{
+  "comentarios": 40882,
+  "reclamacoes": 10886,
+  "treino": 23119,
+  "validacao": 6431,
+  "teste": 11332,
+  "texto novo no teste": 0.9444934698199788,
+  "motivo escolhido": "regras ou modelo",
+  "f1 escolha": {
+    "regras": 0.7338709677419355,
+    "modelo": 0.7241379310344828,
+    "regras ou modelo": 0.7410358565737052
+  },
+  "atraso geral": 0.09670307132236067,
+  "logistica roc auc": 0.9635050276917994,
+  "logistica pr auc": 0.8635128831832237,
+  "logistica f1": 0.8282229965156794,
+  "media roc auc": 0.9584256334870627,
+  "media pr auc": 0.8407098275703713,
+  "media f1": 0.814865094179535,
+  "gru roc auc": 0.9650925260458264,
+  "gru pr auc": 0.8644827796780632,
+  "gru f1": 0.8359416212414278,
+  "logistica texto novo roc auc": 0.9623064224829906,
+  "media texto novo roc auc": 0.9570437084320771,
+  "gru texto novo roc auc": 0.9636931666157021,
+  "discordancia gru logistica": 0.035386516060713025
+}

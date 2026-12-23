@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Por que o cliente reclama? · Abra aqui</title>
+<meta name="claude:search" content="Página de projeto de ciência de dados com um analisador de comentários de clientes de e-commerce. A pessoa escreve uma avaliação e vê a chance de nota baixa, o peso de cada palavra na decisão de uma rede neural e os motivos de reclamação detectados. Tem perguntas e respostas sobre o projeto e gráficos dos resultados, em tons de vinho sobre fundo creme.">
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Por que o cliente reclama?</h1>
+<p class="lede">Uma rede neural reconhece pelo texto quando um comentário da Olist vem com nota baixa, e regras com um modelo separam as {{RECLAMACOES}} reclamações (notas 1 e 2) por motivo. {{ENTREGA}}% delas falam de atraso ou não entrega; nesses pedidos, {{ENTATRASO}}% dos entregues chegaram atrasados, contra {{ATRASOGERAL}}% entre todos os pedidos entregues com comentário.</p>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+</style>
+<div class="kpis">
+<div class="kpi"><b>{{ENTREGA}}%</b><span>das reclamações falam de atraso ou não entrega</span></div>
+<div class="kpi"><b>{{ATEND}}%</b><span>falam de atendimento, troca ou reembolso</span></div>
+<div class="kpi"><b>{{F1GRU}}</b><span>F1 da BiGRU ao apontar nota baixa, contra {{F1LOG}} da regressão logística</span></div>
+<div class="kpi"><b>{{F1MOT}}</b><span>F1 dos motivos em 200 comentários rotulados à mão</span></div>
+</div>
+
+<h2>Escreva um comentário</h2>
+<style>
+.ent textarea{width:100%;min-height:96px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px/1.5 inherit;background:#fff;color:var(--ink);resize:vertical}
+.ent textarea:focus,.prontos button:focus-visible{outline:2px solid var(--wine);outline-offset:1px}
+.prontos{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.prontos button{border:1px solid var(--line);background:var(--soft);color:var(--wine2);border-radius:999px;padding:8px 12px;font:600 13px inherit;cursor:pointer;min-height:36px;text-align:left}
+.amostra{font-size:12px;color:var(--ink2);margin-top:6px}
+.res{display:grid;grid-template-columns:1fr 1.3fr;gap:16px;margin-top:16px}
+.res h3{font-size:13px;margin:0 0 10px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+.prob{font-size:54px;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--wine)}
+.selo{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;font-weight:600;font-size:14px}
+.selo.sim{background:var(--wine);color:#fff}.selo.nao{background:var(--soft);color:var(--ink2)}
+.pal{line-height:2.1;font-size:17px}
+.pal span{padding:2px 4px;border-radius:5px;margin-right:2px}
+.pal span.desc{text-decoration:underline dotted var(--cool)}
+.mot{display:grid;gap:8px}
+.m{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;font-size:15px}
+.m i{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);margin-top:2px}
+.m.on i{background:var(--wine);border-color:var(--wine)}
+.m small{display:block;color:var(--ink2);font-size:13px}
+.m.off{color:var(--ink2)}
+.nota{font-size:13px;color:var(--ink2);margin-top:12px}
+@media(max-width:760px){.res{grid-template-columns:1fr}}
+</style>
+<div class="card ent">
+<label for="txt" style="font-size:13px;font-weight:600;color:var(--ink2)">Comentário do cliente</label>
+<textarea id="txt">Comprei duas cadeiras e só chegou uma. Já mandei mensagem e até agora ninguém responde.</textarea>
+<div class="prontos" id="prontos"></div>
+<div class="amostra">Exemplos escritos para a demonstração; nenhum é comentário real.</div>
+</div>
+<div class="res">
+<div class="card"><h3>Chance de nota baixa (1 ou 2)</h3><div class="prob" id="prob">-</div><span class="selo" id="selo"></span>
+<p class="nota">BiGRU com atenção, treinada em PyTorch. O alerta acende a partir de {{LIMITE}}%, limite escolhido na validação.</p></div>
+<div class="card"><h3>Onde a rede prestou atenção</h3><div class="pal" id="pal"></div>
+<p class="nota">Quanto mais escura a palavra, maior o peso de atenção que a rede deu a ela. Sublinhado pontilhado: palavra fora do vocabulário.</p></div>
+</div>
+<div class="card" style="margin-top:16px"><h3 style="font-size:13px;margin:0 0 10px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em">Motivos encontrados</h3><div class="mot" id="mot"></div>
+<p class="nota">Cada motivo é marcado pela regra de palavras-chave ou pelo modelo treinado com essas regras, com as palavras que mais pesaram. Tudo roda aqui no navegador, com os mesmos pesos do Python.</p></div>
+
+<h2>Perguntas</h2>
+<style>
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+</style>
+<div class="qa">
+<details open><summary>Do que os clientes mais reclamam?</summary><p>De entrega: {{ENTREGA}}% das reclamações falam de atraso ou de não ter recebido. Nesses pedidos, {{ENTATRASO}}% dos entregues chegaram depois do prazo e {{ENTNAO}}% nem foram entregues. Depois vêm atendimento, troca ou reembolso ({{ATEND}}%), produto errado, defeito e pedido incompleto. {{OUTRO}}% ficam sem motivo: comentários genéricos como "péssimo", elogios dados com nota baixa e queixas que as regras não pegam, como "n foi entregue".</p></details>
+<details><summary>Vale a pena usar deep learning aqui?</summary><p>Pouco. Para apontar nota baixa pelo texto, a BiGRU teve F1 de {{F1GRU}} e ROC AUC de {{AUCGRU}}; a regressão logística com TF-IDF, {{F1LOG}} e {{AUCLOG}}; a média de embeddings, {{F1MEDIA}}. Os dois melhores discordam em só {{DISC}}% dos comentários. O ganho da rede é a atenção, que mostra as palavras decisivas, não a precisão.</p></details>
+<details><summary>Como os motivos foram rotulados?</summary><p>Não há rótulo de motivo na base. Regras de palavras-chave, escritas olhando só reclamações do período de treino, dão um rótulo fraco; um modelo aprende com elas; e 300 reclamações do período de teste foram rotuladas uma a uma, com apoio de IA, para medir. Cem servem para escolher entre regras, modelo ou os dois juntos; as outras duzentas só medem: F1 de {{F1MOT}} com os dois juntos, {{F1REGRAS}} só com as regras e {{F1MODELO}} só com o modelo.</p></details>
+<details><summary>O modelo não decorou comentários repetidos?</summary><p>A divisão é por data: treino até fevereiro de 2018, validação em março e abril, teste de maio em diante. {{NOVO}}% dos comentários do teste não aparecem no treino, e neles o ROC AUC da BiGRU é {{AUCNOVO}}, quase igual ao do teste inteiro.</p></details>
+<details><summary>E o BERTimbau?</summary><p>Ficou de fora: ajustar um modelo pré-treinado como o BERTimbau pede GPU e acesso ao repositório de modelos, que este ambiente não tem. A BiGRU foi treinada do zero, em CPU, em menos de um minuto. Com o ganho pequeno sobre a regressão logística, o próximo passo mais útil é rotular mais reclamações à mão.</p></details>
+<details><summary>Quais são os limites?</summary><p>Comentários de 2016 a 2018, de uma única plataforma. Os rótulos de motivo são fracos e os 300 rotulados à mão são poucos. A rede vê só as 60 primeiras palavras e as 8.000 mais frequentes; ironia e erros de digitação ainda confundem.</p></details>
+</div>
+
+<h2>O resultado</h2>
+<style>
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+</style>
+<figure><img src="{{IMG1}}" alt="Parte das reclamações por motivo"></figure>
+<figure><img src="{{IMG2}}" alt="Atraso e não entrega por motivo"></figure>
+<figure><img src="{{IMG3}}" alt="Comparação dos modelos de nota baixa"></figure>
+<figure><img src="{{IMG4}}" alt="Avaliação dos motivos nos rótulos à mão"></figure>
+<figure><img src="{{IMG5}}" alt="Motivos por trimestre"></figure>
+
+<h2>Como foi feito</h2>
+<style>
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+@media(max-width:600px){.passos li{padding-left:62px}.passos li::before{left:16px}}
+</style>
+<ol class="passos">
+<li><b>Base</b><p>{{COMENTARIOS}} comentários com título e texto, ligados ao pedido para saber se atrasou ou não foi entregue. Divisão por data, com {{TESTE}} comentários de teste.</p></li>
+<li><b>Nota baixa</b><p>Três modelos comparados: TF-IDF com regressão logística, média de embeddings e BiGRU com atenção em PyTorch, com parada antecipada pela validação.</p></li>
+<li><b>Motivos</b><p>Regras de palavras-chave, um modelo treinado com elas e 300 rótulos à mão para escolher e medir.</p></li>
+<li><b>Página e testes</b><p>A BiGRU foi reescrita em JavaScript para rodar nesta página; um teste confere 300 comentários contra o PyTorch. Outros testes cobrem a divisão por data, as regras e a reprodutibilidade.</p></li>
+</ol>
+
+<h2>Para quem quer rodar o código</h2>
+<style>
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+</style>
+<div class="tec">Na pasta porquereclama: <code>pip install -r requirements.txt</code>, depois <code>python treinar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes.</div>
+<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+</div>
+<script>
+{{MOTOR}}
+{
+const D = {{DADOS}};
+const $ = id => document.getElementById(id);
+const M = montar(D);
+const EX = ["Comprei duas cadeiras e só chegou uma. Já mandei mensagem e até agora ninguém responde.",
+  "Chegou antes do prazo, bem embalado e igual à foto. Recomendo!",
+  "Já passou da data prevista e o produto não chegou.",
+  "Veio com defeito, não liga. Quero meu dinheiro de volta.",
+  "Pedi na cor azul e recebi rosa.",
+  "Entrega rápida, mas o tecido é bem fino. Esperava mais."];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const pct = x => (x * 100).toLocaleString("pt-BR", {maximumFractionDigits: 0}) + "%";
+$("prontos").innerHTML = EX.map(e => `<button type="button">${esc(e)}</button>`).join("");
+$("prontos").addEventListener("click", e => { if (e.target.tagName === "BUTTON") { $("txt").value = e.target.textContent; analisar(); } });
+let tempo; $("txt").addEventListener("input", () => { clearTimeout(tempo); tempo = setTimeout(analisar, 150); });
+
+function analisar() {
+  const t = $("txt").value;
+  if (!t.trim()) { $("prob").textContent = "-"; $("selo").className = "selo nao"; $("selo").textContent = "Escreva um comentário";
+    $("pal").innerHTML = ""; $("mot").innerHTML = ""; return; }
+  const g = gru(M, t);
+  $("prob").textContent = pct(g.p);
+  const al = g.p >= D.gru.limite;
+  $("selo").className = "selo " + (al ? "sim" : "nao");
+  $("selo").textContent = al ? "Provável reclamação" : "Provável avaliação boa";
+  const mx = Math.max(...g.atencao);
+  $("pal").innerHTML = g.tokens.map((w, i) => `<span class="${g.conhecida[i] ? "" : "desc"}" style="background:rgba(122,31,43,${(0.08 + 0.72 * g.atencao[i] / mx).toFixed(2)});color:${g.atencao[i] / mx > 0.55 ? "#fff" : "inherit"}" title="atenção ${pct(g.atencao[i])}">${esc(w)}</span>`).join(" ");
+  $("mot").innerHTML = motivos(M, t).map(m => {
+    const de = [m.regra ? "regra" : "", m.modelo ? `modelo ${pct(m.p)}` : ""].filter(Boolean).join(" e ");
+    const pal = m.palavras.length ? `; palavras: ${m.palavras.map(esc).join(", ")}` : "";
+    return `<div class="m ${m.sim ? "on" : "off"}"><i></i><div>${esc(D.motivos.rotulos[m.motivo])}<small>${m.sim ? "marcado pela " + de + pal : `não encontrado (modelo ${pct(m.p)})`}</small></div></div>`;
+  }).join("");
+}
+analisar();
+}
+</script>
+</body></html>
