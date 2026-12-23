@@ -87,14 +87,32 @@ h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
 
 <h2>O resultado</h2>
 <style>
-figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
-figure img{display:block;width:100%;height:auto;border-radius:6px}
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 14px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.lin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 56px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.lin .tr{position:relative;display:grid;gap:3px;cursor:default}
+.lin .b{height:14px;border-radius:4px;min-width:2px}
+.lin .tr:hover .b,.lin .tr:focus .b{filter:brightness(1.12)}
+.lin .tr:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.lin .v{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.ref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:260px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:300px;overflow:visible}
+@media(max-width:600px){.lin{grid-template-columns:minmax(0,120px) minmax(0,1fr) 48px;font-size:13px}}
 </style>
-<figure><img src="{{IMG1}}" alt="Parte das reclamações por motivo"></figure>
-<figure><img src="{{IMG2}}" alt="Atraso e não entrega por motivo"></figure>
-<figure><img src="{{IMG3}}" alt="Comparação dos modelos de nota baixa"></figure>
-<figure><img src="{{IMG4}}" alt="Avaliação dos motivos nos rótulos à mão"></figure>
-<figure><img src="{{IMG5}}" alt="Motivos por trimestre"></figure>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nas barras e nas linhas para ver os números.</p>
+<div class="gr"><h3 id="t1"></h3><p class="sub">Parte das reclamações (notas 1 e 2) com cada motivo; uma reclamação pode ter mais de um.</p><div id="g1"></div></div>
+<div class="gr"><h3 id="t2"></h3><p class="sub">Pedidos de cada motivo entregues com atraso (entre os entregues) e não entregues (entre todos). A linha tracejada é o atraso entre todos os pedidos entregues com comentário.</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>entregue com atraso</span><span><i style="background:#C98A93"></i>não entregue</span><span><i style="border-left:2px dashed var(--cool);width:0;border-radius:0"></i>atraso geral</span></div><div id="g2"></div></div>
+<div class="gr"><h3 id="t3"></h3><p class="sub">Teste de maio a agosto de 2018, com o limite de cada modelo escolhido na validação.</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>F1</span><span><i style="background:#C98A93"></i>PR AUC</span><span><i style="background:#B8C2CC"></i>ROC AUC</span></div><div id="g3"></div></div>
+<div class="gr"><h3 id="t4"></h3><p class="sub">F1 de cada método nas 200 reclamações rotuladas à mão que não foram usadas para escolher o método.</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>regras ou modelo</span><span><i style="background:#C98A93"></i>regras</span><span><i style="background:#B8C2CC"></i>modelo</span></div><div id="g4"></div></div>
+<div class="gr"><h3 id="t5"></h3><p class="sub">Parte das reclamações de cada trimestre com cada motivo.</p><div class="leg" id="l5"></div><svg class="lc" id="g5" role="img" aria-label="Motivos por trimestre"></svg></div>
 
 <h2>Como foi feito</h2>
 <style>
@@ -119,7 +137,13 @@ figure img{display:block;width:100%;height:auto;border-radius:6px}
 .rod{margin-top:40px;font-size:13px;color:var(--ink2)}
 </style>
 <div class="tec">Na pasta porquereclama: <code>pip install -r requirements.txt</code>, depois <code>python treinar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes.</div>
-<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+<style>
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+</style>
+<div class="zap"><a href="https://wa.me/5584996740093?text=Ol%C3%A1%2C%20Rodolfo%21%20Vi%20seu%20projeto%20Por%20que%20o%20cliente%20reclama%3F%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093 · contatoribeirodev@gmail.com</span></div>
 </div>
 <script>
 {{MOTOR}}
@@ -157,6 +181,85 @@ function analisar() {
   }).join("");
 }
 analisar();
+
+// gráficos com detalhes ao passar o mouse
+const G = D.graf, NM = G.nomes, ORD = ["entrega", "atendimento", "outro", "errado", "defeito", "incompleto"];
+const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+const inteiro = x => Math.round(x).toLocaleString("pt-BR");
+const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+function mover(x, y) {
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x + 14, innerWidth - w - 8) + "px";
+  tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+}
+function dica(el, html) {
+  el.tabIndex = 0;
+  el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+  el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+  el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+  el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+  el.addEventListener("blur", () => { tip.style.opacity = 0; });
+}
+addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+function barras(id, linhas, max) {
+  const box = $(id);
+  box.innerHTML = linhas.map((l, i) => `<div class="lin"><span>${esc(l.rotulo)}</span><div class="tr" data-i="${i}">` +
+    l.barras.map(b => `<div class="b" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+    (l.ref != null ? `<div class="ref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="v">${l.valor}</span></div>`).join("");
+  box.querySelectorAll(".tr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+}
+const mot = Object.fromEntries(G.motivos.map(r => [r.m, r]));
+const ord1 = [...G.motivos].sort((a, b) => b["parte das reclamacoes"] - a["parte das reclamacoes"]);
+$("t1").textContent = `${br(ord1[0]["parte das reclamacoes"] * 100, 0)}% das reclamações falam de ${NM[ord1[0].m]}`;
+barras("g1", ord1.map(r => ({rotulo: NM[r.m], valor: br(r["parte das reclamacoes"] * 100, 0) + "%",
+  barras: [{v: r["parte das reclamacoes"], cor: r.m === ord1[0].m ? "var(--wine)" : "#C98A93"}],
+  dica: `<b>${esc(NM[r.m])}</b>${br(r["parte das reclamacoes"] * 100)}% das reclamações<br>${inteiro(r.reclamacoes)} reclamações<br>nota média ${br(r["nota media"], 2)}`})),
+  Math.max(...ord1.map(r => r["parte das reclamacoes"])) * 1.05);
+const e = mot.entrega, ag = G["atraso geral"];
+$("t2").textContent = `Nas queixas de entrega, ${br(e["pedidos atrasados"] * 100, 0)}% atrasaram e ${br(e["pedidos nao entregues"] * 100, 0)}% nem foram entregues`;
+barras("g2", ORD.map(m => mot[m]).map(r => ({rotulo: NM[r.m], valor: br(r["pedidos atrasados"] * 100, 0) + "%", ref: ag,
+  barras: [{v: r["pedidos atrasados"], cor: "var(--wine)"}, {v: r["pedidos nao entregues"], cor: "#C98A93"}],
+  dica: `<b>${esc(NM[r.m])}</b>entregue com atraso: ${br(r["pedidos atrasados"] * 100)}%<br>não entregue: ${br(r["pedidos nao entregues"] * 100)}%<br>atraso geral: ${br(ag * 100)}%<br>${inteiro(r.reclamacoes)} reclamações`})), 0.6);
+const NMOD = {logistica: "TF-IDF + regressão logística", media: "média de embeddings", gru: "BiGRU com atenção"};
+const md = Object.fromEntries(G.modelos.map(r => [r.m, r]));
+$("t3").textContent = `A BiGRU supera a regressão logística por pouco: F1 de ${br(md.gru["teste f1"], 3)} contra ${br(md.logistica["teste f1"], 3)}`;
+barras("g3", ["gru", "logistica", "media"].map(m => md[m]).map(r => ({rotulo: NMOD[r.m], valor: br(r["teste f1"], 3),
+  barras: [{v: r["teste f1"], cor: "var(--wine)"}, {v: r["teste pr auc"], cor: "#C98A93"}, {v: r["teste roc auc"], cor: "#B8C2CC"}],
+  dica: `<b>${NMOD[r.m]}</b>F1: ${br(r["teste f1"], 3)}<br>PR AUC: ${br(r["teste pr auc"], 3)}<br>ROC AUC: ${br(r["teste roc auc"], 3)}<br>acurácia: ${br(r["teste acuracia"] * 100)}%<br>limite: ${br(r.limite * 100, 0)}%<br>ROC AUC em texto novo: ${br(r["texto novo roc auc"], 3)}`})), 1);
+const av = (m, met) => G.avaliacao.find(a => a.motivo === m && a.metodo === met);
+const tot = met => av("todos", met);
+$("t4").textContent = `Com regras e modelo juntos, o F1 nos rótulos à mão é ${br(tot("regras ou modelo").f1, 2)} (regras sozinhas: ${br(tot("regras").f1, 2)})`;
+const NMET = [["regras ou modelo", "var(--wine)"], ["regras", "#C98A93"], ["modelo", "#B8C2CC"]];
+barras("g4", ["todos", "entrega", "incompleto", "errado", "defeito", "atendimento"].map(m => ({rotulo: m === "todos" ? "todos os motivos" : NM[m],
+  valor: br(av(m, "regras ou modelo").f1, 2), barras: NMET.map(([met, cor]) => ({v: av(m, met).f1, cor})),
+  dica: `<b>${m === "todos" ? "todos os motivos" : esc(NM[m])}</b>` + NMET.map(([met]) => { const a = av(m, met);
+    return `${met}: F1 ${br(a.f1, 2)} · precisão ${br(a.precisao * 100, 0)}% · cobertura ${br(a.cobertura * 100, 0)}%`; }).join("<br>")})), 1);
+
+const T = G.trimestres, MS = ["entrega", "atendimento", "errado", "defeito", "incompleto"];
+const CL = {entrega: "#7A1F2B", atendimento: "#7C8B99", errado: "#C98A93", defeito: "#2A1F1B", incompleto: "#D9B9A3"};
+const pico = T.reduce((a, b) => b.entrega > a.entrega ? b : a);
+$("t5").textContent = `Queixas de entrega chegam a ${br(pico.entrega * 100, 0)}% das reclamações em ${pico.tri.replace("Q", " T")}`;
+$("l5").innerHTML = MS.map(m => `<span><i style="background:${CL[m]}"></i>${esc(NM[m])}</span>`).join("");
+const svg = $("g5");
+function linhas() {
+  const W = svg.clientWidth, H = 300, ml = 36, mr = 12, mt = 10, mb = 28, ymax = 0.55;
+  const x = i => ml + i * (W - ml - mr) / (T.length - 1), y = v => mt + (1 - v / ymax) * (H - mt - mb);
+  let s = "";
+  for (let v = 0; v <= 0.5; v += 0.1) s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${Math.round(v * 100)}%</text>`;
+  T.forEach((r, i) => { s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${r.tri.replace("Q", " T")}</text>`; });
+  for (const m of MS) {
+    s += `<polyline fill="none" stroke="${CL[m]}" stroke-width="2.5" points="${T.map((r, i) => `${x(i)},${y(r[m])}`).join(" ")}"/>`;
+    s += T.map((r, i) => `<circle cx="${x(i)}" cy="${y(r[m])}" r="3.5" fill="${CL[m]}"/>`).join("");
+  }
+  const lw = (W - ml - mr) / (T.length - 1);
+  s += T.map((r, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = s;
+  svg.querySelectorAll(".hit").forEach(el => dica(el, () => { const r = T[+el.dataset.i];
+    return `<b>${r.tri.replace("Q", "º trimestre de ").replace(/^(\d{4})º trimestre de (\d)$/, "$2º trimestre de $1")}</b>` +
+      [...MS, "outro"].map(m => `${esc(NM[m])}: ${br(r[m] * 100)}%`).join("<br>"); }));
+}
+const ro = new ResizeObserver(linhas); ro.observe(svg);
 }
 </script>
 </body></html>

@@ -166,7 +166,7 @@ def graficos(comp, av, escolhido, parte, cruz, tri, base_atraso, img):
     ax.axvline(base_atraso * 100, color=CINZA, ls="--", lw=1.2)
     ax.text(base_atraso * 100, len(c) - 0.4, f" atraso entre todos os pedidos entregues com comentário: {br(base_atraso * 100)}%", fontsize=8, color=ESCURO)
     ax.set_yticks(y); ax.set_yticklabels([Mt.NOME[m] for m in c.index]); ax.set_xlabel("% dos pedidos com esse motivo")
-    ax.legend(frameon=False, fontsize=9, loc="lower right")
+    ax.legend(frameon=False, fontsize=9, loc="upper center", bbox_to_anchor=(0.45, -0.13), ncol=2)
     e = c.loc["entrega"]
     estilo(ax, f"Nas queixas de entrega, {br(e['pedidos atrasados'] * 100, 0)}% atrasaram e {br(e['pedidos nao entregues'] * 100, 0)}% nem foram entregues")
     salvar(fig, img, "03atraso.png")

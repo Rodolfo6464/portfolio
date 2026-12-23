@@ -18,7 +18,7 @@ Os projetos [02](../02CustoDoAtraso) e [09](../09QuemVaiAtrasar) mediram o atras
 
 ## Como abrir
 
-Baixe e abra AbraAqui.html no navegador: escreva um comentário e veja a chance de nota baixa, as palavras em que a rede prestou atenção e os motivos encontrados. A análise completa está no notebook porquereclama/porquereclama.ipynb. Para rodar: instale porquereclama/requirements.txt e execute `python treinar.py` e `python gerarpagina.py` na pasta porquereclama; os dados vêm da pasta do projeto 02.
+Baixe e abra AbraAqui.html no navegador: escreva um comentário e veja a chance de nota baixa, as palavras em que a rede prestou atenção e os motivos encontrados. Nos gráficos da página, passe o mouse para ver os números, e o botão do fim leva direto ao WhatsApp. A análise completa está no notebook porquereclama/porquereclama.ipynb. Para rodar: instale porquereclama/requirements.txt e execute `python treinar.py` e `python gerarpagina.py` na pasta porquereclama; os dados vêm da pasta do projeto 02.
 
 ## Imagens
 
@@ -36,7 +36,7 @@ Baixe e abra AbraAqui.html no navegador: escreva um comentário e veja a chance 
 | `#eb6834` laranja | não entregue, modelo sozinho, produto errado |
 | `#1f3a5f` azul escuro | F1 da BiGRU, defeito, títulos |
 | `#b8c2cc` cinza | outros modelos e motivos, regras sozinhas |
-| `#7A1F2B` vinho sobre `#FBF6F1` creme | página AbraAqui.html |
+| `#7A1F2B` vinho, `#C98A93` rosa e `#B8C2CC` cinza sobre `#FBF6F1` creme | página AbraAqui.html, com gráficos que mostram os números ao passar o mouse |
 
 - Formatos: `.html` (página), `.js`, `.py`, `.ipynb`, `.csv`, `.json`, `.png`.
 - Números: 40.882 comentários, 10.886 reclamações; 44% por entrega, 26% por atendimento, troca ou reembolso, 14% produto errado, 13% defeito, 12% pedido incompleto e 21% sem motivo identificado (uma reclamação pode ter mais de um); BiGRU com F1 de 0,836 e ROC AUC de 0,965 no teste.

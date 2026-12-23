@@ -83,11 +83,16 @@ def principal(saida=os.path.join(AQUI, "..", "AbraAqui.html")):
             "ENTATRASO": br(mot.loc["entrega", "pedidos atrasados"] * 100), "ENTNAO": br(mot.loc["entrega", "pedidos nao entregues"] * 100),
             "ATRASOGERAL": br(r["atraso geral"] * 100, 1), "F1MOT": br(tot[r["motivo escolhido"]], 2), "F1REGRAS": br(tot["regras"], 2),
             "F1MODELO": br(tot["modelo"], 2), "LIMITE": br(comp.loc["gru", "limite"] * 100)}
+    tri = pd.read_csv(os.path.join(AQUI, "saida", "motivostrimestre.csv"))
+    dados["graf"] = {
+        "nomes": {**Mt.NOME},
+        "motivos": [{"m": m, **{k: (None if pd.isna(v) else float(v)) for k, v in mot.loc[m].items()}} for m in mot.index],
+        "modelos": [{"m": m, **{k: float(v) for k, v in comp.loc[m].items()}} for m in comp.index],
+        "avaliacao": av.to_dict(orient="records"), "escolhido": r["motivo escolhido"],
+        "trimestres": tri.to_dict(orient="records"), "atraso geral": r["atraso geral"]}
     html = open(os.path.join(AQUI, "pagina.html"), encoding="utf-8").read()
     for k, v in nums.items():
         html = html.replace("{{" + k + "}}", v)
-    for i, n in enumerate(["01motivos.png", "03atraso.png", "02modelos.png", "04avaliacaomotivos.png", "05trimestres.png"], 1):
-        html = html.replace("{{IMG%d}}" % i, imagem(n))
     html = html.replace("{{MOTOR}}", open(os.path.join(AQUI, "motor.js"), encoding="utf-8").read())
     html = html.replace("{{DADOS}}", json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     with open(saida, "w", encoding="utf-8") as f:
