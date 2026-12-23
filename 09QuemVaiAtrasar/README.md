@@ -38,6 +38,7 @@ Baixe e abra AbraAqui.html no navegador: tem o simulador, as perguntas e os grá
 | `#eb6834` laranja | média e sorteio de referência, meses de validação |
 | `#b8c2cc` cinza | regressão logística, demais decis, meses só de treino |
 | `#1f3a5f` azul escuro | títulos e eixos |
+| `#7A1F2B` vinho, `#C98A93` rosa e `#B8C2CC` cinza sobre `#FBF6F1` creme | página AbraAqui.html, com gráficos que mostram os números ao passar o mouse |
 
 - Formatos: `.html` (simulador), `.js`, `.py`, `.ipynb`, `.csv`, `.png`, `.joblib` (modelo), `.json` (metadados), `Dockerfile`, `compose.yml`.
 - Números: 96.203 pedidos entregues de 2017 a 2018, 6,8% atrasados; teste com 25.352 pedidos de maio a agosto de 2018; ROC AUC de 0,72 no teste; os 10% de maior risco atrasam 11,1% (2,5x a média) e concentram 25% dos atrasos.
