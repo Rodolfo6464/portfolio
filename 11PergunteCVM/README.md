@@ -20,7 +20,7 @@ Todo ano cada empresa aberta publica o relatório do auditor: quem auditou, se a
 
 ## Como abrir
 
-Baixe e abra AbraAqui.html no navegador: faça perguntas e veja a intenção, a empresa e o ranking de cada resposta, sem instalar nada. A análise completa está no notebook perguntecvm/perguntecvm.ipynb. Para rodar: instale perguntecvm/requirements.txt e execute `python avaliar.py` e `python gerarpagina.py` na pasta perguntecvm; os dados vêm da pasta do projeto 07.
+Baixe e abra AbraAqui.html no navegador: faça perguntas e veja a intenção, a empresa e o ranking de cada resposta, sem instalar nada. Nos gráficos, passe o mouse para ver os números; o botão do fim leva direto ao WhatsApp. A análise completa está no notebook perguntecvm/perguntecvm.ipynb. Para rodar: instale perguntecvm/requirements.txt e execute `python avaliar.py` e `python gerarpagina.py` na pasta perguntecvm; os dados vêm da pasta do projeto 07.
 
 ## Imagens
 
@@ -38,7 +38,7 @@ Baixe e abra AbraAqui.html no navegador: faça perguntas e veja a intenção, a 
 | `#1f3a5f` azul escuro | acerto entre os cinco primeiros, títulos |
 | `#eb6834` laranja | peso negativo no ranker, EY |
 | `#b8c2cc` cinza | métodos de comparação, anos anteriores, outras firmas |
-| `#7A1F2B` vinho sobre `#FBF6F1` creme | página AbraAqui.html |
+| `#7A1F2B` vinho, `#C98A93` rosa e `#7C8B99` cinza azulado sobre `#FBF6F1` creme | página AbraAqui.html, com gráficos que mostram os números ao passar o mouse |
 
 - Formatos: `.html` (página), `.js`, `.py`, `.ipynb`, `.csv`, `.json`, `.png`.
 - Números: 3.549 relatórios de 841 empresas; ranker com 80% de acerto em 1º lugar e 90% entre os cinco primeiros; 89% de respostas certas; as quatro grandes firmas assinam 67% dos relatórios de 2025; 8,3% dos relatórios de 2025 apontam incerteza sobre a continuidade operacional.

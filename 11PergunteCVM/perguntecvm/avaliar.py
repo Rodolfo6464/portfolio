@@ -135,7 +135,7 @@ def graficos(tab, por_int, coef, cota, cont, resumo, img):
     ax.bar(x - 0.2, tab["acerto 1"] * 100, 0.4, color=[AZUL if m == "ranker" else CINZA for m in tab.index], label="certo em 1º lugar")
     ax.bar(x + 0.2, tab["recall 5"] * 100, 0.4, color=[ESCURO if m == "ranker" else "#dde3ea" for m in tab.index], label="certo entre os 5 primeiros")
     ax.set_xticks(x); ax.set_xticklabels([MODOS[m] for m in tab.index]); ax.set_ylabel("% das perguntas de avaliação")
-    ax.legend(frameon=False, fontsize=9)
+    ax.set_xlabel("barra da esquerda: trecho certo em 1º lugar; da direita: entre os 5 primeiros")
     estilo(ax, f"O ranker acerta o trecho em 1º lugar em {br(tab.loc['ranker', 'acerto 1'] * 100, 0)}% das perguntas, "
                f"contra {br(tab.loc['bm25', 'acerto 1'] * 100, 0)}% do BM25")
     salvar(fig, img, "01comparativo.png")

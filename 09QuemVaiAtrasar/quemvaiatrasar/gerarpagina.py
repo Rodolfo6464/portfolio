@@ -114,11 +114,21 @@ def principal(saida=os.path.join(AQUI, "..", "AbraAqui.html")):
         "TOP3": m.NOMES[imp.index[2]], "PEDIDOS": br(len(d), 0), "DATAHIST": dados["hist"]["data"],
         "LIMITE": br(meta["limite alerta"] * 100),
     }
+    dec = pd.read_csv(os.path.join(AQUI, "saida", "decis.csv"))
+    fxa = pd.read_csv(os.path.join(AQUI, "saida", "faixas.csv"))
+    btt = pd.read_csv(os.path.join(AQUI, "saida", "backtest.csv"))
+    tm = pd.read_csv(os.path.join(AQUI, "saida", "taxamensal.csv"))
+    tm["periodo"] = ["teste" if f"{s[3:]}-{s[:2]}-01" in m.ORIGENS_TESTE else "validacao" if f"{s[3:]}-{s[:2]}-01" in m.ORIGENS_VALIDACAO
+                     else "treino" for s in tm.mes]
+    dados["graf"] = {"escolhido": meta["modelo"], "premissas": m.PREMISSAS, "decis": dec.to_dict(orient="records"),
+                     "faixas": fxa.to_dict(orient="records"), "backtest": btt[["modelo", "origem", "taxa real", "pedidos teste", "lift top 10",
+                                                                              "precisao top 10", "cobertura top 10", "pr auc", "roc auc"]].to_dict(orient="records"),
+                     "importancia": [{"v": k, "nome": m.NOMES.get(k, k), "shap": float(x)} for k, x in imp.head(12).items()],
+                     "mensal": tm.to_dict(orient="records")}
     html = open(os.path.join(AQUI, "pagina.html"), encoding="utf-8").read()
     for k, v in nums.items():
         html = html.replace("{{" + k + "}}", v)
-    for i, n in enumerate(["01decis.png", "02custoacao.png", "03shap.png", "04backtest.png", "05taxamensal.png"], 1):
-        html = html.replace("{{IMG%d}}" % i, imagem(n))
+    html = html.replace("{{GRAFICOS}}", open(os.path.join(AQUI, "graficos.js"), encoding="utf-8").read())
     html = html.replace("{{MOTOR}}", open(os.path.join(AQUI, "motor.js"), encoding="utf-8").read())
     html = html.replace("{{DADOS}}", json.dumps(dados, ensure_ascii=False, separators=(",", ":")))
     with open(saida, "w", encoding="utf-8") as f:

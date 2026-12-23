@@ -20,7 +20,7 @@ O projeto [02](../02CustoDoAtraso) mostrou que o atraso derruba a nota do client
 
 ## Como abrir
 
-Baixe e abra AbraAqui.html no navegador: tem o simulador, as perguntas e os gráficos, sem instalar nada. A análise completa está no notebook quemvaiatrasar/quemvaiatrasar.ipynb. Para rodar: instale quemvaiatrasar/requirements.txt e execute `python treinar.py` e `python gerarpagina.py` na pasta quemvaiatrasar; os dados vêm da pasta do projeto 02. Para a API: `uvicorn api:app` ou `docker compose up`, e abra localhost:8000/docs.
+Baixe e abra AbraAqui.html no navegador: tem o simulador, as perguntas e os gráficos, sem instalar nada. Nos gráficos, passe o mouse para ver os números; o botão do fim leva direto ao WhatsApp. A análise completa está no notebook quemvaiatrasar/quemvaiatrasar.ipynb. Para rodar: instale quemvaiatrasar/requirements.txt e execute `python treinar.py` e `python gerarpagina.py` na pasta quemvaiatrasar; os dados vêm da pasta do projeto 02. Para a API: `uvicorn api:app` ou `docker compose up`, e abra localhost:8000/docs.
 
 ## Imagens
 

@@ -98,15 +98,14 @@ h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
 </div>
 
 <h2>O resultado</h2>
-<style>
-figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
-figure img{display:block;width:100%;height:auto;border-radius:6px}
-</style>
-<figure><img src="{{IMG1}}" alt="Comparação dos métodos de busca"></figure>
-<figure><img src="{{IMG2}}" alt="Respostas certas por tipo de pergunta"></figure>
-<figure><img src="{{IMG3}}" alt="Pesos aprendidos pelo ranker"></figure>
-<figure><img src="{{IMG4}}" alt="Participação das firmas de auditoria"></figure>
-<figure><img src="{{IMG5}}" alt="Relatórios com incerteza sobre a continuidade"></figure>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div class="gr"><h3 id="t1"></h3><p class="sub">Cinco métodos de busca nas {{NAVAL}} perguntas de avaliação, sobre empresas fora do treino.</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>certo em 1º lugar</span><span><i style="background:#C98A93"></i>certo entre os 5 primeiros</span></div><div id="g1"></div></div>
+<div class="gr"><h3 id="t2"></h3><p class="sub">Respostas finais certas por tipo de pergunta, com o ranker.</p><div id="g2"></div></div>
+<div class="gr"><h3 id="t3"></h3><p class="sub">Pesos da regressão logística do ranker; à direita do centro, a variável ajuda o trecho a subir; à esquerda, a descer.</p><div id="g3"></div></div>
+<div class="gr"><h3 id="t4"></h3><p class="sub">Parte dos relatórios de cada ano assinada por cada firma, pela assinatura do relatório.</p>
+<div class="leg" id="l4"></div><div id="g4"></div></div>
+<div class="gr"><h3 id="t5"></h3><p class="sub">Parte dos relatórios de cada ano com a seção de incerteza relevante sobre a continuidade operacional.</p><div id="g5"></div></div>
 
 <h2>Como foi feito</h2>
 <style>
@@ -131,9 +130,16 @@ figure img{display:block;width:100%;height:auto;border-radius:6px}
 .rod{margin-top:40px;font-size:13px;color:var(--ink2)}
 </style>
 <div class="tec">Na pasta perguntecvm: <code>pip install -r requirements.txt</code>, depois <code>python avaliar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. Com uma chave da Anthropic em ANTHROPIC_API_KEY, <code>python llm.py "sua pergunta"</code> gera a resposta com um LLM.</div>
-<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+<style>
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+</style>
+<div class="zap"><a href="https://wa.me/5584996740093?text=Ol%C3%A1%2C%20Rodolfo%21%20Vi%20seu%20projeto%20Pergunte%20%C3%A0%20CVM%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093 · contatoribeirodev@gmail.com</span></div>
 </div>
 <script>
+{{GRAFICOS}}
 {{MOTOR}}
 {
 const D = {{DADOS}};
@@ -183,6 +189,36 @@ function perguntar() {
   }).join("");
 }
 perguntar();
+
+// gráficos com os números ao passar o mouse
+const G = D.graf, b = GR.br, pc = GR.pct;
+const MODOS = {bm25: "BM25", lsa: "LSA", hibrido: "BM25 + LSA", regras: "regras fixas", ranker: "ranker aprendido"};
+const cp = Object.fromEntries(G.comparativo.map(r => [r.modo, r]));
+$("t1").textContent = `O ranker acerta o trecho em 1º lugar em ${b(cp.ranker["acerto 1"] * 100, 0)}% das perguntas, contra ${b(cp.bm25["acerto 1"] * 100, 0)}% do BM25`;
+GR.barras($("g1"), ["ranker", "regras", "bm25", "hibrido", "lsa"].map(m => cp[m]).map(r => ({rotulo: MODOS[r.modo], valor: pc(r["acerto 1"], 0),
+  barras: [{v: r["acerto 1"], cor: "var(--wine)"}, {v: r["recall 5"], cor: "#C98A93"}],
+  dica: `<b>${MODOS[r.modo]}</b>certo em 1º lugar: ${pc(r["acerto 1"])}<br>certo entre os 5 primeiros: ${pc(r["recall 5"])}<br>MRR@10: ${b(r["mrr 10"], 3)}<br>relatório certo em 1º lugar: ${pc(r["documento certo"])}`})), 1);
+$("t2").textContent = `${b(G.resposta * 100, 0)}% das respostas finais estão certas nas empresas de teste`;
+GR.barras($("g2"), G.porintencao.map(r => ({rotulo: ROT[r.intencao], valor: pc(r["resposta certa"], 0), barras: [{v: r["resposta certa"], cor: "var(--wine)"}],
+  dica: `<b>Perguntas sobre ${ROT[r.intencao]}</b>resposta certa: ${pc(r["resposta certa"])}<br>trecho certo em 1º lugar: ${pc(r["acerto 1"])}<br>certo entre os 5 primeiros: ${pc(r["recall 5"])}<br>cerca de ${Math.round(G.naval / 5)} perguntas`})), 1);
+const NV = {bm25: "BM25", lsa: "LSA", empresa: "empresa citada", ano: "ano", secao: "seção da intenção", primeiro: "primeiro trecho",
+  "empresa ano": "empresa x ano", "empresa secao": "empresa x seção", "empresa ano secao": "empresa x ano x seção"};
+const ps = G.pesos;
+$("t3").textContent = `O ranker aprendeu a pesar mais ${NV[ps[0].v]}`;
+GR.divergentes($("g3"), ps.map(r => ({rotulo: NV[r.v], valor: (r.peso > 0 ? "+" : "") + b(r.peso, 2), v: r.peso, cor: r.peso > 0 ? "var(--wine)" : "#7C8B99",
+  dica: `<b>${NV[r.v]}</b>peso ${b(r.peso, 3)}<br>${r.peso > 0 ? "faz o trecho subir no ranking" : "faz o trecho descer no ranking"}`})));
+const au = G.auditores, FIR = ["PwC", "KPMG", "EY", "Deloitte", "outras"], CF = {PwC: "#7A1F2B", KPMG: "#2A1F1B", EY: "#C98A93", Deloitte: "#7C8B99", outras: "#D9CFC7"};
+const ult = au[au.length - 1];
+$("t4").textContent = `As quatro grandes assinam ${b((1 - ult.outras) * 100, 0)}% dos relatórios de ${ult.ano}`;
+$("l4").innerHTML = FIR.map(f => `<span><i style="background:${CF[f]}"></i>${f}</span>`).join("");
+GR.colunas($("g4"), {rotulos: au.map(r => String(r.ano)), max: 1, pilha: true, grade: [0, 0.25, 0.5, 0.75, 1], fy: v => Math.round(v * 100) + "%",
+  series: FIR.map(f => ({cor: CF[f], v: au.map(r => r[f])})),
+  dica: i => { const r = au[i]; return `<b>${r.ano}</b>` + FIR.map(f => `${f}: ${pc(r[f])}`).join("<br>") + `<br>quatro grandes: ${pc(1 - r.outras)}`; }});
+const ct = G.continuidade, uc = ct[ct.length - 1];
+$("t5").textContent = `${b(uc.continuidade * 100)}% dos relatórios de ${uc.ano} apontam incerteza sobre a continuidade`;
+GR.colunas($("g5"), {rotulos: ct.map(r => String(r.ano)), max: 0.1, grade: [0, 0.025, 0.05, 0.075, 0.1], fy: v => b(v * 100, 1) + "%",
+  series: [{v: ct.map(r => r.continuidade), cores: ct.map(r => r.ano === uc.ano ? "var(--wine)" : "#C98A93")}],
+  dica: i => { const r = ct[i]; return `<b>${r.ano}</b>${pc(r.continuidade)} dos relatórios<br>${Math.round(r.continuidade * r.relatorios)} de ${r.relatorios} relatórios`; }});
 }
 </script>
 </body></html>

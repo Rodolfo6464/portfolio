@@ -55,6 +55,7 @@ th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vert
 th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
 tr:last-child td{border-bottom:0}
 td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
 .tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
 .rod{margin-top:40px;font-size:13px;color:var(--ink2)}
 @media(max-width:760px){.sim{grid-template-columns:1fr}.campos{grid-template-columns:1fr 1fr}.passos li{padding-left:62px}.passos li::before{left:16px}}
@@ -121,11 +122,15 @@ td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
 </div>
 
 <h2>O resultado</h2>
-<figure><img src="{{IMG1}}" alt="Atraso real por decil de risco"></figure>
-<figure><img src="{{IMG2}}" alt="Custo máximo da ação por faixa de risco"></figure>
-<figure><img src="{{IMG4}}" alt="Lift por mês de teste"></figure>
-<figure><img src="{{IMG3}}" alt="O que mais pesa no risco"></figure>
-<figure><img src="{{IMG5}}" alt="Taxa de atraso por mês"></figure>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div class="gr"><h3 id="t1"></h3><p class="sub">Pedidos dos quatro meses de teste divididos em dez faixas de risco previsto, dentro de cada mês. A linha tracejada é a média.</p><div id="g1"></div></div>
+<div class="gr"><h3 id="t2"></h3><p class="sub">Custo por pedido até o qual a ação se paga ao agir nos k% de maior risco (premissas hipotéticas: atraso custa R$ 50 e a ação evita 30%).</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>logística + LightGBM</span><span><i style="background:#B8C2CC"></i>regressão logística</span><span><i class="traco"></i>sem modelo (sorteio)</span></div><svg class="lc" id="g2" role="img" aria-label="Custo máximo da ação por faixa de risco"></svg></div>
+<div class="gr"><h3 id="t3"></h3><p class="sub">Lift nos 10% de maior risco em cada mês de teste: quantas vezes a taxa de atraso desses pedidos supera a do mês. A linha tracejada é o sorteio (1x).</p>
+<div class="leg"><span><i style="background:var(--wine)"></i>logística + LightGBM</span><span><i style="background:#B8C2CC"></i>regressão logística</span></div><div id="g3"></div></div>
+<div class="gr"><h3 id="t4"></h3><p class="sub">Média do valor absoluto das contribuições SHAP nos meses de teste, em log-odds.</p><div id="g4"></div></div>
+<div class="gr"><h3 id="t5"></h3><p class="sub">Parte dos pedidos entregues com atraso, por mês de compra.</p>
+<div class="leg"><span><i style="background:#D9CFC7"></i>só treino</span><span><i style="background:#C98A93"></i>validação</span><span><i style="background:var(--wine)"></i>teste</span></div><div id="g5"></div></div>
 
 <h2>Como foi feito</h2>
 <ol class="passos">
@@ -149,7 +154,13 @@ td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
 <h2>Para quem quer rodar o código</h2>
 <div class="tec">Na pasta quemvaiatrasar: <code>pip install -r requirements.txt</code>, depois <code>python treinar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. A API sobe com <code>uvicorn api:app</code> ou <code>docker compose up</code>, com a documentação em localhost:8000/docs.</div>
 
-<p class="rod">Contato: o e-mail está no portfólio de Rodolfo Ribeiro.</p>
+<style>
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+</style>
+<div class="zap"><a href="https://wa.me/5584996740093?text=Ol%C3%A1%2C%20Rodolfo%21%20Vi%20seu%20projeto%20Quem%20vai%20atrasar%3F%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093 · contatoribeirodev@gmail.com</span></div>
 </div>
 <script>
 {{MOTOR}}
@@ -223,5 +234,52 @@ function calcular() {
 }
 
 preencher(); calcular();
+</script>
+<script>
+{{GRAFICOS}}
+{
+const G = D.graf, {br: b, pct} = GR, esc = GR.esc;
+const reais = x => "R$ " + b(x, 2);
+// 1. decis
+const dec = G.decis, tot = dec.reduce((a, r) => a + r.pedidos, 0), media = dec.reduce((a, r) => a + r.real * r.pedidos, 0) / tot;
+const d10 = dec[dec.length - 1];
+$("t1").textContent = `Os 10% de maior risco atrasam ${b(d10.real * 100)}%, ${b(d10.real / media)}x a média`;
+GR.colunas($("g1"), {rotulos: dec.map(r => r.decil + "º"), max: 0.12, grade: [0, 0.03, 0.06, 0.09, 0.12], fy: v => Math.round(v * 100) + "%", ref: media,
+  series: [{v: dec.map(r => r.real), cores: dec.map(r => r.decil === 10 ? "var(--wine)" : "#C98A93")}],
+  dica: i => { const r = dec[i]; return `<b>${r.decil}º decil de risco${r.decil === 10 ? " (maior risco)" : r.decil === 1 ? " (menor risco)" : ""}</b>atraso real: ${pct(r.real)}<br>risco previsto: ${pct(r.prevista)}<br>${r.pedidos.toLocaleString("pt-BR")} pedidos<br>média de todos: ${pct(media)}`; }});
+// 2. custo máximo
+const fx = G.faixas, esc1 = fx.filter(r => r.modelo === G.escolhido), lg = fx.filter(r => r.modelo === "logistica");
+const sorteio = media * G.premissas.eficacia * G.premissas["custo do atraso"];
+const f10 = esc1.find(r => Math.abs(r.faixa - 0.1) < 1e-9);
+$("t2").textContent = `Nos 10% de maior risco, a ação se paga se custar até ${reais(f10["custo maximo da acao"])} por pedido`;
+GR.linhas($("g2"), {rotulos: esc1.map(r => Math.round(r.faixa * 100) + "%"), ymin: 0, ymax: 3, passo: 0.5, fy: v => "R$ " + b(v, 1),
+  series: [{cor: "#B8C2CC", v: lg.map(r => r["custo maximo da acao"])}, {cor: "#7A1F2B", v: esc1.map(r => r["custo maximo da acao"])},
+           {cor: "#7C8B99", v: esc1.map(() => sorteio), tracejada: true}],
+  dica: i => { const r = esc1[i], l = lg[i]; return `<b>Ação nos ${Math.round(r.faixa * 100)}% de maior risco</b>` +
+    `logística + LightGBM: até ${reais(r["custo maximo da acao"])} por pedido<br>acerta ${pct(r.precisao)} dos alertas (${b(r.lift)}x) e pega ${pct(r.cobertura, 0)} dos atrasos<br>` +
+    `regressão logística: até ${reais(l["custo maximo da acao"])}<br>sem modelo: até ${reais(sorteio)}`; }});
+// 3. lift por mês
+const bt = G.backtest, meses = [...new Set(bt.map(r => r.origem))];
+const be = meses.map(mm => bt.find(r => r.origem === mm && r.modelo === G.escolhido)), bl = meses.map(mm => bt.find(r => r.origem === mm && r.modelo === "logistica"));
+const lm = be.reduce((a, r) => a + r["lift top 10"], 0) / be.length;
+$("t3").textContent = be.every(r => r["lift top 10"] > 1) ? `O modelo supera o sorteio em todos os ${be.length} meses de teste (lift médio ${b(lm)}x)` : `Lift médio de ${b(lm)}x nos meses de teste`;
+GR.colunas($("g3"), {rotulos: meses, max: 4, grade: [0, 1, 2, 3, 4], fy: v => v + "x", ref: 1,
+  series: [{cor: "#7A1F2B", v: be.map(r => r["lift top 10"])}, {cor: "#B8C2CC", v: bl.map(r => r["lift top 10"])}],
+  dica: i => { const r = be[i], l = bl[i]; return `<b>${r.origem}</b>${r["pedidos teste"].toLocaleString("pt-BR")} pedidos, ${pct(r["taxa real"])} atrasados<br>` +
+    `logística + LightGBM: lift ${b(r["lift top 10"])}x, acerta ${pct(r["precisao top 10"])} dos alertas, ROC AUC ${b(r["roc auc"], 3)}<br>` +
+    `regressão logística: lift ${b(l["lift top 10"])}x, ROC AUC ${b(l["roc auc"], 3)}`; }});
+// 4. SHAP
+const im = G.importancia, mx = im[0].shap, somaim = im.reduce((a, r) => a + r.shap, 0);
+$("t4").textContent = `${im[0].nome.charAt(0).toUpperCase() + im[0].nome.slice(1)} é o que mais pesa no risco`;
+GR.barras($("g4"), im.map((r, i) => ({rotulo: r.nome, valor: b(r.shap, 2), barras: [{v: r.shap, cor: i === 0 ? "var(--wine)" : "#C98A93"}],
+  dica: `<b>${esc(r.nome)}</b>média do |SHAP|: ${b(r.shap, 3)} log-odds<br>${i + 1}º lugar entre as variáveis<br>${pct(r.shap / somaim, 0)} do peso das 12 primeiras`})), mx * 1.05);
+// 5. taxa mensal
+const ms = G.mensal, pico = ms.reduce((a, r) => r.taxa > a.taxa ? r : a);
+$("t5").textContent = `O atraso muda muito de um mês para outro: pico de ${b(pico.taxa * 100)}% em ${pico.mes}`;
+const NP = {treino: "só treino", validacao: "validação", teste: "teste"}, CP = {treino: "#D9CFC7", validacao: "#C98A93", teste: "var(--wine)"};
+GR.colunas($("g5"), {rotulos: ms.map(r => r.mes.slice(0, 3) + r.mes.slice(5)), max: 0.2, grade: [0, 0.05, 0.1, 0.15, 0.2], fy: v => Math.round(v * 100) + "%", girar: true,
+  series: [{v: ms.map(r => r.taxa), cores: ms.map(r => CP[r.periodo])}],
+  dica: i => { const r = ms[i]; return `<b>${r.mes}</b>${pct(r.taxa)} dos pedidos atrasaram<br>${r.pedidos.toLocaleString("pt-BR")} pedidos entregues<br>período: ${NP[r.periodo]}`; }});
+}
 </script>
 </body></html>

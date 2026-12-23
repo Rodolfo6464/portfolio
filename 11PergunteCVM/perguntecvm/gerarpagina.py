@@ -92,11 +92,17 @@ def principal(saida=os.path.join(AQUI, "..", "AbraAqui.html")):
             "NAVAL": br(res["perguntas avaliacao"]), "NTREINO": br(res["perguntas treino"]),
             "EMPTESTE": br(res["empresas teste"]), "NDEMO": br(len(bus.cnpjs)), "TDEMO": br(len(bus.t)),
             "OPINIAO": br(por.loc["opiniao", "resposta certa"] * 100), "AUDITOR": br(por.loc["auditor", "resposta certa"] * 100)}
+    ler = lambda n, **k: pd.read_csv(os.path.join(AQUI, "saida", n), **k)
+    dados["graf"] = {"comparativo": ler("comparativo.csv").to_dict(orient="records"),
+                     "porintencao": ler("porintencao.csv").to_dict(orient="records"),
+                     "pesos": [{"v": k, "peso": float(x)} for k, x in ler("pesosranker.csv", index_col=0).peso.items()],
+                     "auditores": ler("auditores.csv").to_dict(orient="records"),
+                     "continuidade": ler("continuidade.csv").to_dict(orient="records"),
+                     "resposta": res["resposta certa"], "naval": res["perguntas avaliacao"]}
     html = open(os.path.join(AQUI, "pagina.html"), encoding="utf-8").read()
     for k, v in nums.items():
         html = html.replace("{{" + k + "}}", v)
-    for i, n in enumerate(["01comparativo.png", "02porintencao.png", "03pesos.png", "04auditores.png", "05continuidade.png"], 1):
-        html = html.replace("{{IMG%d}}" % i, imagem(n))
+    html = html.replace("{{GRAFICOS}}", open(os.path.join(AQUI, "graficos.js"), encoding="utf-8").read())
     html = html.replace("{{MOTOR}}", open(os.path.join(AQUI, "motor.js"), encoding="utf-8").read())
     html = html.replace("{{DADOS}}", json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     with open(saida, "w", encoding="utf-8") as f:
