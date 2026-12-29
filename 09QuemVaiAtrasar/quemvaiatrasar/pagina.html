@@ -115,10 +115,11 @@ td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
 <details open><summary>Quanto o modelo acerta?</summary><p>Nos quatro meses de teste (maio a agosto de 2018), os 10% de pedidos com maior risco atrasaram {{PREC10}}%, {{LIFT10}} vezes a média de {{MEDIA}}%, e concentraram {{COB10}}% de todos os atrasos. O ROC AUC foi {{ROC}}. Atraso depende muito de fatores que ninguém vê na hora da compra, então o objetivo é ordenar o risco, não acertar cada pedido.</p></details>
 <details><summary>Por que não usar só o LightGBM?</summary><p>Porque ele perdeu na validação: PR AUC de {{VALLGB}} no melhor LightGBM, contra {{VALLOG}} da regressão logística. Em fevereiro e março de 2018 o atraso passou de tudo o que o treino tinha visto, e árvores não extrapolam. A média dos dois teve {{VALESC}} e foi a escolhida. No teste, empatou com a logística ({{PRESC}} contra {{PRLOG}}).</p></details>
 <details><summary>Como garantir que o modelo não viu o futuro?</summary><p>O histórico de vendedor e rota conta só entregas concluídas antes de cada compra, e em cada mês o modelo treina só com pedidos já entregues antes dele. Um teste automatizado confere o histórico pedido a pedido.</p></details>
-<details><summary>Vale a pena agir nos alertas?</summary><p>Depende do custo da ação. Com premissas hipotéticas (um atraso custa R$ 50 e a ação evita 30% dele), agir nos 10% de maior risco se paga se a ação custar até R$ {{CUSTO10}} por pedido. Sem modelo, o limite seria R$ {{CUSTO0}}. Uma mensagem automática ao cliente cabe nesse valor; frete expresso, não.</p></details>
+<details><summary>Vale a pena agir nos alertas?</summary><p>Depende do custo da ação. Com premissas hipotéticas (um atraso custa R$ 50 e a ação evita 30% dele), agir nos 10% de maior risco se paga se a ação custar até R$ {{CUSTO10}} por pedido, com o mês inteiro ordenado. No dia a dia, com o limite móvel, até R$ {{CUSTODIA}}. Sem modelo, o limite seria R$ {{CUSTO0}}. Uma mensagem automática ao cliente cabe nesse valor; frete expresso, não.</p></details>
+<details><summary>O alerta marca sempre 10% dos pedidos?</summary><p>Quase. Um limite fixo falha, porque o risco da plataforma muda de um mês para outro: nos meses de teste ele marcaria de {{FMIN}}% a {{FMAX}}% dos pedidos. Por isso o limite é recalculado todo dia com os pedidos dos {{JANELA}} dias anteriores, e a parte em alerta fica entre {{AMIN}}% e {{AMAX}}%. Os pedidos em alerta atrasaram {{PRECDIA}}%, {{LIFTDIA}} vezes a média, um pouco menos que com o mês inteiro ordenado, o que só dá para fazer depois que ele acaba.</p></details>
 <details><summary>O que mais pesa no risco?</summary><p>{{TOP1}}, {{TOP2}} e {{TOP3}}, pela média dos valores SHAP nos meses de teste. No simulador, a lista ao lado mostra o peso de cada fator no pedido simulado.</p></details>
-<details><summary>Como o simulador funciona?</summary><p>Os parâmetros dos dois modelos foram exportados do Python e o mesmo cálculo roda nesta página, inclusive o TreeSHAP. Um teste compara 300 pedidos e confirma probabilidades e contribuições iguais às do Python. O alerta marca probabilidades a partir de {{LIMITE}}%, o corte dos 10% de maior risco no último mês.</p></details>
-<details><summary>Quais são os limites?</summary><p>Só entram pedidos entregues, de 2017 e 2018. Custos e eficácia da ação são hipotéticos. Crises da plataforma inteira, como a de março de 2018, não aparecem na hora da compra: o modelo só reage a elas depois, pelo histórico recente.</p></details>
+<details><summary>Como o simulador funciona?</summary><p>Os parâmetros dos dois modelos foram exportados do Python e o mesmo cálculo roda nesta página, inclusive o TreeSHAP. Um teste compara 300 pedidos e confirma probabilidades e contribuições iguais às do Python. O alerta marca probabilidades a partir de {{LIMITE}}%, o limite calculado em {{DATALIM}} com os últimos pedidos da base.</p></details>
+<details><summary>Quais são os limites?</summary><p>Só entram pedidos entregues, de 2017 e 2018. Em agosto o modelo perdeu força: {{LIFTAGO}} vezes a média, contra cerca de 3 nos outros meses. No topo ele exagera a probabilidade: previu {{PREV10}}% e o atraso real foi {{PREC10}}%, então vale mais a ordem do que o número. Custos e eficácia da ação são hipotéticos. Crises da plataforma inteira, como a de março de 2018, não aparecem na hora da compra: o modelo só reage a elas depois, pelo histórico recente.</p></details>
 </div>
 
 <h2>O resultado</h2>
@@ -136,8 +137,8 @@ td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
 <ol class="passos">
 <li><b>Base na hora da compra</b><p>{{PEDIDOS}} pedidos entregues, só com dados conhecidos na compra: prazo prometido, rota, frete, peso e histórico do vendedor e da rota.</p></li>
 <li><b>Backtest mensal</b><p>Fevereiro a abril de 2018 escolhem o modelo entre nove candidatos, registrados no MLflow; maio a agosto ficam só para o teste.</p></li>
-<li><b>Decisão por custo e explicação</b><p>Alerta para os 10% de maior risco de cada mês e valores SHAP para cada previsão.</p></li>
-<li><b>API e testes</b><p>FastAPI com Dockerfile e 17 testes em pytest, incluindo o que compara esta página com o Python.</p></li>
+<li><b>Decisão por custo e explicação</b><p>Alerta para cerca de 10% dos pedidos, com limite recalculado todo dia, e valores SHAP para cada previsão.</p></li>
+<li><b>API e testes</b><p>FastAPI com Dockerfile e 21 testes em pytest, incluindo o que compara esta página com o Python.</p></li>
 </ol>
 
 <h2>O que tem na pasta quemvaiatrasar</h2>
@@ -148,7 +149,7 @@ td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
 <tr><td><code>api.py</code></td><td>API de previsão</td><td>Python ou Docker</td></tr>
 <tr><td><code>motor.js</code> e <code>gerarpagina.py</code></td><td>O simulador desta página</td><td>Qualquer editor</td></tr>
 <tr><td><code>saida/</code> e <code>img/</code></td><td>Tabelas de resultado e gráficos</td><td>Excel e visualizador de imagem</td></tr>
-<tr><td><code>tests/</code></td><td>Os 17 testes</td><td>pytest</td></tr>
+<tr><td><code>tests/</code></td><td>Os 21 testes</td><td>pytest</td></tr>
 </tbody></table>
 
 <h2>Para quem quer rodar o código</h2>
@@ -222,7 +223,7 @@ function calcular() {
   $("vezes").textContent = `${br(r.p / D.media)}x a média de ${br(D.media * 100)}% nos meses de teste`;
   const alerta = r.p >= D.limite;
   $("selo").className = "selo " + (alerta ? "sim" : "nao");
-  $("selo").textContent = alerta ? "Entra no alerta: 10% de maior risco" : "Fora do alerta";
+  $("selo").textContent = alerta ? "Entra no alerta" : "Fora do alerta";
   $("marca").style.left = `calc(${Math.min(r.p / 0.3, 1) * 100}% - 2px)`;
   $("marcamedia").style.left = `${D.media / 0.3 * 100}%`;
   $("sobe").innerHTML = fatores(r.contrib, 1);

@@ -30,6 +30,9 @@ FIM = pd.Timestamp("2018-09-01")
 
 # premissas hipotéticas: quanto custa um atraso e quanto dele a ação preventiva evita
 PREMISSAS = {"custo do atraso": 50.0, "eficacia": 0.30}
+FAIXA_ALERTA = 0.10  # parte dos pedidos que a operação consegue tratar
+JANELAS_LIMITE = [3, 7, 14, 30]  # dias de pedidos recentes que definem o limite; a validação escolhe
+MINIMO_LIMITE = 300  # com menos pedidos que isso na janela, ela recua até completar
 FAIXAS_RISCO = [0.02, 0.05, 0.10, 0.20]  # agir nos k% de pedidos de maior risco
 
 CATEGORICAS = ["uf_cliente", "uf_vendedor", "categoria", "pagamento"]
@@ -265,6 +268,34 @@ def topk(y, p, k):
 def custo_maximo(precisao, premissas=PREMISSAS):
     """Custo por pedido até o qual a ação se paga: precisão x eficácia x custo do atraso."""
     return precisao * premissas["eficacia"] * premissas["custo do atraso"]
+
+
+def limite_recente(p, faixa=FAIXA_ALERTA):
+    """Corte que separa os `faixa` pedidos de maior risco entre os recentes. Não usa o alvo."""
+    return float(np.quantile(np.asarray(p, dtype=float), 1 - faixa))
+
+
+def recentes(compra, ate, dias, minimo=MINIMO_LIMITE):
+    """Posições dos pedidos feitos nos `dias` antes de `ate`, ou dos últimos `minimo` se a janela tiver menos."""
+    c = ns(compra)
+    ordem = np.argsort(c, kind="stable")
+    c = c[ordem]
+    ate = pd.Timestamp(ate)
+    fim = np.searchsorted(c, ns([ate])[0], side="left")
+    ini = np.searchsorted(c, ns([ate - pd.Timedelta(days=dias)])[0], side="left")
+    return ordem[max(min(ini, fim - minimo), 0):fim]
+
+
+def limite_movel(compra, p, inicio, dias, faixa=FAIXA_ALERTA):
+    """Limite de cada pedido a partir de `inicio`, recalculado por dia com os riscos previstos dos pedidos feitos
+    nos `dias` anteriores. Só olha para trás, então pode ser usado no momento da compra."""
+    p = np.asarray(p, dtype=float)
+    dia = pd.DatetimeIndex(compra).normalize()
+    lim = {}
+    for a in dia[dia >= pd.Timestamp(inicio)].unique():
+        antes = p[recentes(compra, a, dias)]
+        lim[a] = limite_recente(antes, faixa) if len(antes) else np.inf
+    return np.array([lim.get(a, np.nan) for a in dia])
 
 
 class ModeloCombinado:

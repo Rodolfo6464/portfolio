@@ -1,4 +1,4 @@
-import os, sys
+import json, os, sys
 import numpy as np
 import pandas as pd
 import pytest
@@ -114,3 +114,33 @@ def test_treino_reprodutivel(base):
     p1 = m.ModeloLGBM(n_estimators=80).fit(base, base[m.ALVO].values).predict_proba(X)[:, 1]
     p2 = m.ModeloLGBM(n_estimators=80).fit(base, base[m.ALVO].values).predict_proba(X)[:, 1]
     assert np.array_equal(p1, p2)
+
+
+def test_limite_movel_so_olha_para_tras():
+    """Mudar o risco dos pedidos de um dia não muda o limite daquele dia nem dos anteriores, só dos seguintes."""
+    compra = pd.Series(pd.date_range("2018-01-01", periods=4000, freq="6min"))
+    p = np.random.default_rng(0).random(4000)
+    lim = m.limite_movel(compra, p, "2018-01-06", 3)
+    dia = compra.dt.normalize()
+    q = np.where(dia == "2018-01-10", 0.99, p)
+    lim2 = m.limite_movel(compra, q, "2018-01-06", 3)
+    antes = ((dia >= "2018-01-06") & (dia <= "2018-01-10")).values
+    assert np.isnan(lim[(dia < "2018-01-06").values]).all()
+    assert np.array_equal(lim[antes], lim2[antes])
+    assert (lim2[(dia == "2018-01-11").values] > lim[(dia == "2018-01-11").values]).all()
+
+
+def test_janela_do_limite_recua_quando_ha_poucos_pedidos():
+    compra = pd.Series(pd.to_datetime(["2018-01-01"] * 50 + ["2018-01-20"] * 5))
+    assert len(m.recentes(compra, "2018-01-21", 3, minimo=5)) == 5
+    assert len(m.recentes(compra, "2018-01-21", 3, minimo=40)) == 40
+    assert len(m.recentes(compra, "2018-01-21", 3, minimo=900)) == 55
+    assert len(m.recentes(compra, "2018-01-20", 3, minimo=5)) == 5  # o próprio dia não entra
+
+
+def test_alerta_salvo_fica_perto_de_dez_por_cento():
+    a = pd.read_csv(os.path.join("saida", "alerta.csv"))
+    meta = json.load(open(os.path.join("modelo", "metadados.json"), encoding="utf-8"))
+    mov = a[a.regra == f"movel {meta['janela do limite em dias']}"]
+    assert len(mov) == 7 and mov["parte em alerta"].between(0.07, 0.13).all()
+    assert meta["pedidos no limite"] >= m.MINIMO_LIMITE

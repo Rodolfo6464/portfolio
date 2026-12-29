@@ -10,8 +10,21 @@
     "colsample_bytree": 0.5,
     "reg_lambda": 10
   },
-  "limite alerta": 0.10249123620558195,
+  "limite alerta": 0.04570536654877163,
   "faixa alerta": 0.1,
+  "janela do limite em dias": 3,
+  "limite calculado em": "2018-09-01",
+  "pedidos no limite": 300,
+  "alerta no teste": {
+    "menor parte": 0.086128,
+    "maior parte": 0.1181,
+    "menor parte com limite fixo": 0.030389,
+    "maior parte com limite fixo": 0.51252,
+    "precisao": 0.095497,
+    "lift": 2.1713,
+    "cobertura": 0.220628,
+    "custo maximo da acao": 1.432453
+  },
   "premissas": {
     "custo do atraso": 50.0,
     "eficacia": 0.3
@@ -51,7 +64,7 @@
     "categoria",
     "pagamento"
   ],
-  "pedidos treino": 96203,
+  "pedidos treino": 96144,
   "dados ate": "2018-08-31",
   "teste": {
     "pr auc": 0.103,

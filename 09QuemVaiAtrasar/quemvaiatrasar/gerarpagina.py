@@ -104,6 +104,10 @@ def principal(saida=os.path.join(AQUI, "..", "AbraAqui.html")):
     imp = pd.read_csv(os.path.join(AQUI, "saida", "importancia.csv"), index_col=0).iloc[:, 0]
     br = lambda x, c=1: f"{x:,.{c}f}".replace(",", "X").replace(".", ",").replace("X", ".")
     t10 = fx.loc[0.10]
+    al = meta["alerta no teste"]
+    dec = pd.read_csv(os.path.join(AQUI, "saida", "decis.csv"))
+    btt = pd.read_csv(os.path.join(AQUI, "saida", "backtest.csv"))
+    ago = btt[(btt.modelo == meta["modelo"]) & (btt.origem == "08/2018")].iloc[0]
     nums = {
         "PREC10": br(t10.precisao * 100), "LIFT10": br(t10.lift), "COB10": br(t10.cobertura * 100, 0),
         "MEDIA": br(dados["media"] * 100), "CUSTO10": br(t10["custo maximo da acao"], 2),
@@ -112,11 +116,14 @@ def principal(saida=os.path.join(AQUI, "..", "AbraAqui.html")):
         "VALLOG": br(val.loc["logistica", "pr auc"], 3), "VALLGB": br(val.filter(like="lightgbm", axis=0)["pr auc"].max(), 3),
         "VALESC": br(val.loc[meta["modelo"], "pr auc"], 3), "TOP1": m.NOMES[imp.index[0]], "TOP2": m.NOMES[imp.index[1]],
         "TOP3": m.NOMES[imp.index[2]], "PEDIDOS": br(len(d), 0), "DATAHIST": dados["hist"]["data"],
-        "LIMITE": br(meta["limite alerta"] * 100),
+        "LIMITE": br(meta["limite alerta"] * 100), "JANELA": str(meta["janela do limite em dias"]),
+        "DATALIM": pd.Timestamp(meta["limite calculado em"]).strftime("%d/%m/%Y"),
+        "AMIN": br(al["menor parte"] * 100, 0), "AMAX": br(al["maior parte"] * 100, 0),
+        "FMIN": br(al["menor parte com limite fixo"] * 100, 0), "FMAX": br(al["maior parte com limite fixo"] * 100, 0),
+        "PRECDIA": br(al["precisao"] * 100), "LIFTDIA": br(al["lift"]), "CUSTODIA": br(al["custo maximo da acao"], 2),
+        "PREV10": br(dec.prevista.iloc[-1] * 100), "LIFTAGO": br(ago["lift top 10"]),
     }
-    dec = pd.read_csv(os.path.join(AQUI, "saida", "decis.csv"))
     fxa = pd.read_csv(os.path.join(AQUI, "saida", "faixas.csv"))
-    btt = pd.read_csv(os.path.join(AQUI, "saida", "backtest.csv"))
     tm = pd.read_csv(os.path.join(AQUI, "saida", "taxamensal.csv"))
     tm["periodo"] = ["teste" if f"{s[3:]}-{s[:2]}-01" in m.ORIGENS_TESTE else "validacao" if f"{s[3:]}-{s[:2]}-01" in m.ORIGENS_VALIDACAO
                      else "treino" for s in tm.mes]

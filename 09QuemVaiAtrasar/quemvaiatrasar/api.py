@@ -1,11 +1,11 @@
 """API de risco de atraso. Uso: uvicorn api:app --port 8000 (documentação em /docs)."""
 import json, os
-from typing import Optional
+from typing import Annotated, Optional
 
 import joblib
 import numpy as np
 import pandas as pd
-from fastapi import FastAPI
+from fastapi import FastAPI, Query
 from pydantic import BaseModel, Field
 
 import modelo as m
@@ -55,17 +55,33 @@ def montar(p: Pedido) -> pd.DataFrame:
     return pd.DataFrame([x])[m.VARIAVEIS]
 
 
+class Recentes(BaseModel):
+    """Riscos previstos dos pedidos dos últimos dias, na ordem que for."""
+    probabilidades: list[Annotated[float, Field(ge=0, le=1)]] = Field(min_length=m.MINIMO_LIMITE)
+
+
 @app.get("/saude")
 def saude():
-    return {"status": "ok", "modelo": META["modelo"], "dados ate": META["dados ate"], "limite alerta": META["limite alerta"]}
+    return {"status": "ok", "modelo": META["modelo"], "dados ate": META["dados ate"], "limite alerta": META["limite alerta"],
+            "limite calculado em": META["limite calculado em"], "janela do limite em dias": META["janela do limite em dias"]}
+
+
+@app.post("/limite")
+def limite_do_dia(recentes: Recentes):
+    """Recalcula o limite do alerta. Chame uma vez por dia com os riscos dos pedidos dos últimos dias
+    e passe o resultado em /prever?limite=..."""
+    return {"limite": m.limite_recente(recentes.probabilidades), "pedidos": len(recentes.probabilidades)}
 
 
 @app.post("/prever")
-def prever(pedido: Pedido):
+def prever(pedido: Pedido, limite: Optional[float] = Query(None, ge=0, le=1, description="limite do dia, vindo de /limite")):
     X = montar(pedido)
     p = float(MODELO.predict_proba(X)[0, 1])
     c = MODELO.shap(X).drop(columns="base").iloc[0].sort_values(ascending=False)
     motivos = [{"variavel": m.NOMES.get(k, k), "efeito": round(float(v), 3)} for k, v in c.head(3).items() if v > 0]
-    return {"probabilidade": round(p, 4), "alerta": p >= META["limite alerta"],
-            "regra": f"alerta para os {int(META['faixa alerta'] * 100)}% de maior risco do último mês",
+    corte = META["limite alerta"] if limite is None else limite
+    origem = f"limite de {META['limite calculado em']}; recalcule em /limite" if limite is None else "limite informado"
+    return {"probabilidade": round(p, 4), "alerta": p >= corte, "limite": round(corte, 4),
+            "regra": f"alerta para os {int(META['faixa alerta'] * 100)}% de maior risco dos últimos "
+                     f"{META['janela do limite em dias']} dias ({origem})",
             "motivos": motivos}

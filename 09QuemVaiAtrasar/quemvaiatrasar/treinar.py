@@ -85,6 +85,27 @@ def por_faixa(prev, ks):
     return pd.DataFrame(linhas)
 
 
+def testar_alerta(d, nome, origens, periodo):
+    """Parte dos pedidos que entra no alerta em cada mês, com limite fixo (calculado uma vez, nos 30 dias antes do mês)
+    e com limite móvel (recalculado todo dia)."""
+    linhas = []
+    for o in map(pd.Timestamp, origens):
+        tr, te = m.recorte(d, o)
+        mod = ajustar(nome, tr)
+        j = d[(d.compra >= o - pd.Timedelta(days=max(m.JANELAS_LIMITE))) & (d.compra <= te.compra.max())]
+        p = prever(nome, mod, j)
+        mes = (j.compra >= o).values
+        y = j[m.ALVO].values[mes]
+        limites = {"fixo": np.full(mes.sum(), m.limite_recente(p[~mes]))}
+        limites.update({f"movel {k}": m.limite_movel(j.compra, p, o, k)[mes] for k in m.JANELAS_LIMITE})
+        for regra, lim in limites.items():
+            a = p[mes] >= lim
+            linhas.append({"periodo": periodo, "mes": o.strftime("%m/%Y"), "regra": regra, "pedidos": len(y),
+                           "alertas": int(a.sum()), "parte em alerta": float(a.mean()), "atrasos": int(y.sum()),
+                           "atrasos em alerta": int(y[a].sum())})
+    return pd.DataFrame(linhas)
+
+
 def principal(pasta_dados=None, saida="saida", img="img", pasta_modelo="modelo", mlflow_uri="sqlite:///mlflow.db"):
     for p in (saida, img, pasta_modelo):
         os.makedirs(p, exist_ok=True)
@@ -130,14 +151,34 @@ def principal(pasta_dados=None, saida="saida", img="img", pasta_modelo="modelo",
     mensal["mes"] = mensal.mes.dt.strftime("%m/%Y")
     mensal.to_csv(os.path.join(saida, "taxamensal.csv"), index=False)
 
-    # 3. modelo final com todos os pedidos entregues; o alerta marca os 10% de maior risco do último mês
-    final = ajustar(escolhido, d)
-    recente = d[d.compra >= m.FIM - pd.Timedelta(days=30)]
-    limite = float(np.quantile(prever(escolhido, final, recente), 0.90))
+    # 3. limite do alerta: a validação escolhe a janela que mantém a parte em alerta mais perto de 10%
+    alerta = pd.concat([testar_alerta(d, escolhido, m.ORIGENS_VALIDACAO, "validacao"),
+                        testar_alerta(d, escolhido, m.ORIGENS_TESTE, "teste")], ignore_index=True)
+    alerta.to_csv(os.path.join(saida, "alerta.csv"), index=False)
+    v = alerta[(alerta.periodo == "validacao") & (alerta.regra != "fixo")]
+    desvio = (v["parte em alerta"] - m.FAIXA_ALERTA).abs().groupby(v.regra).mean()
+    janela = int(desvio.idxmin().split()[-1])
+    am = alerta[(alerta.periodo == "teste") & (alerta.regra == f"movel {janela}")]
+    af = alerta[(alerta.periodo == "teste") & (alerta.regra == "fixo")]
+    precisao = am["atrasos em alerta"].sum() / am.alertas.sum()
+    media = am.atrasos.sum() / am.pedidos.sum()
+
+    # 4. modelo final, como estaria em produção na data de corte: treina só com o que já tinha sido entregue
+    final = ajustar(escolhido, d[d.entrega < m.FIM])
+    recente = d.iloc[m.recentes(d.compra, m.FIM, janela)]
+    limite = m.limite_recente(prever(escolhido, final, recente))
     r = resumo(tg)
-    meta = {"modelo": escolhido, "tipo": CONFIGS[escolhido][0], "config": CONFIGS[escolhido][1], "limite alerta": limite, "faixa alerta": 0.10,
+    meta = {"modelo": escolhido, "tipo": CONFIGS[escolhido][0], "config": CONFIGS[escolhido][1], "limite alerta": limite, "faixa alerta": m.FAIXA_ALERTA,
+            "janela do limite em dias": janela, "limite calculado em": str(m.FIM.date()),
+            "pedidos no limite": int(len(recente)),
+            "alerta no teste": {"menor parte": round(float(am["parte em alerta"].min()), 6), "maior parte": round(float(am["parte em alerta"].max()), 4),
+                                "menor parte com limite fixo": round(float(af["parte em alerta"].min()), 6),
+                                "maior parte com limite fixo": round(float(af["parte em alerta"].max()), 6),
+                                "precisao": round(float(precisao), 6), "lift": round(float(precisao / media), 4),
+                                "cobertura": round(float(am["atrasos em alerta"].sum() / am.atrasos.sum()), 6),
+                                "custo maximo da acao": round(float(m.custo_maximo(precisao)), 6)},
             "premissas": m.PREMISSAS, "variaveis": m.VARIAVEIS, "categoricas": m.CATEGORICAS,
-            "pedidos treino": int(len(d)), "dados ate": str((m.FIM - pd.Timedelta(days=1)).date()),
+            "pedidos treino": int((d.entrega < m.FIM).sum()), "dados ate": str((m.FIM - pd.Timedelta(days=1)).date()),
             "teste": {k: round(float(v), 4) for k, v in r.items()}}
     joblib.dump(final, os.path.join(pasta_modelo, "modelo.joblib"))
     with open(os.path.join(pasta_modelo, "metadados.json"), "w", encoding="utf-8") as f:
@@ -148,7 +189,7 @@ def principal(pasta_dados=None, saida="saida", img="img", pasta_modelo="modelo",
 
     graficos(pg, fg, fl, decis, imp, teste, mensal, escolhido, img)
     return {"validacao": val, "teste": teste, "faixas": faixas, "decis": decis, "importancia": imp,
-            "escolhido": escolhido, "meta": meta, "base": d}
+            "escolhido": escolhido, "alerta": alerta, "meta": meta, "base": d}
 
 
 def estilo(ax, titulo):
