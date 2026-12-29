@@ -1,0 +1,13 @@
+grupo;regra;periodo;surtos;avisados (%);antecedencia (semanas);alarmes;alarmes certos (%);semanas acesas (%)
+Mais de 20 mil;Amarelo ou mais;2019 a 2026;38;73.68;2;116;22.41;8.18
+Mais de 20 mil;Transmissão sustentada;2019 a 2026;38;97.37;5;194;15.46;4.6
+Até 20 mil;Amarelo ou mais;2019 a 2026;259;16.99;1;114;36.84;1.94
+Até 20 mil;Transmissão sustentada;2019 a 2026;259;58.69;2;310;48.06;1.25
+Mais de 50 mil;Amarelo ou mais;2019 a 2026;14;100;4;55;23.64;14.27
+Mais de 50 mil;Transmissão sustentada;2019 a 2026;14;100;5.5;97;9.28;8.54
+Até 50 mil;Amarelo ou mais;2019 a 2026;283;20.49;1;175;31.43;2.34
+Até 50 mil;Transmissão sustentada;2019 a 2026;283;61.84;2;407;41.77;1.43
+Mais de 100 mil;Amarelo ou mais;2019 a 2026;6;100;6;28;17.86;17.53
+Mais de 100 mil;Transmissão sustentada;2019 a 2026;6;100;6.5;52;5.77;11.45
+Até 100 mil;Amarelo ou mais;2019 a 2026;291;22.68;1.5;202;31.19;2.63
+Até 100 mil;Transmissão sustentada;2019 a 2026;291;62.89;2;452;38.94;1.58

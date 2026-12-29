@@ -1,0 +1,21 @@
+limite;grupo;regra;periodo;surtos;avisados (%);antecedencia (semanas);alarmes;alarmes certos (%);semanas acesas (%)
+100;Até 30 mil habitantes;Amarelo ou mais;2019 a 2026;427;7.73;2;80;38.75;2.12
+100;Até 30 mil habitantes;Regra simples;2019 a 2026;427;0;;0;;1.32
+200;Até 30 mil habitantes;Amarelo ou mais;2019 a 2026;346;11.27;2;103;33.98;2.12
+200;Até 30 mil habitantes;Regra simples;2019 a 2026;346;4.91;1;24;66.67;1.32
+300;Até 30 mil habitantes;Amarelo ou mais;2019 a 2026;268;18.66;1;141;33.33;2.12
+300;Até 30 mil habitantes;Regra simples;2019 a 2026;268;16.04;1;78;55.13;1.32
+400;Até 30 mil habitantes;Amarelo ou mais;2019 a 2026;219;29.68;2;180;33.33;2.12
+400;Até 30 mil habitantes;Regra simples;2019 a 2026;219;28.77;1;123;49.59;1.32
+500;Até 30 mil habitantes;Amarelo ou mais;2019 a 2026;168;39.29;2;205;29.76;2.12
+500;Até 30 mil habitantes;Regra simples;2019 a 2026;168;35.71;2;149;39.6;1.32
+100;Mais de 30 mil habitantes;Amarelo ou mais;2019 a 2026;70;34.29;1.5;56;41.07;9.37
+100;Mais de 30 mil habitantes;Regra simples;2019 a 2026;70;91.43;3;130;42.31;8.23
+200;Mais de 30 mil habitantes;Amarelo ou mais;2019 a 2026;42;66.67;3;81;28.4;9.37
+200;Mais de 30 mil habitantes;Regra simples;2019 a 2026;42;92.86;4;136;22.06;8.23
+300;Mais de 30 mil habitantes;Amarelo ou mais;2019 a 2026;29;75.86;2.5;89;23.6;9.37
+300;Mais de 30 mil habitantes;Regra simples;2019 a 2026;29;89.66;5;137;14.6;8.23
+400;Mais de 30 mil habitantes;Amarelo ou mais;2019 a 2026;23;95.65;2.5;95;22.11;9.37
+400;Mais de 30 mil habitantes;Regra simples;2019 a 2026;23;95.65;6;138;10.14;8.23
+500;Mais de 30 mil habitantes;Amarelo ou mais;2019 a 2026;15;100;4;96;13.54;9.37
+500;Mais de 30 mil habitantes;Regra simples;2019 a 2026;15;100;6;139;6.47;8.23

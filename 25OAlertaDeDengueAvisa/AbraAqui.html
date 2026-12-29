@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O alerta de dengue avisa antes? · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.xs span{overflow:visible!important;white-space:nowrap!important;text-overflow:clip!important}</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>O alerta de dengue avisa antes?</h1>
+<p class="lede">Teste do InfoDengue, sistema da Fiocruz e da FGV, nos 167 municípios do Rio Grande do Norte. Quantos surtos ele avisou, com que antecedência e com quantos alarmes falsos.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo":"O alerta de dengue avisa antes?","resumo":"Teste do InfoDengue, sistema da Fiocruz e da FGV, nos 167 municípios do Rio Grande do Norte. Quantos surtos ele avisou, com que antecedência e com quantos alarmes falsos.","kpis":[["76%","dos surtos avisados pelo amarelo em cidades com mais de 30 mil habitantes"],["19%","nas cidades menores, onde estão nove em cada dez surtos"],["60%","nas menores, usando só o sinal de transmissão, que o sistema já calcula"],["66%","das semanas com esse sinal ligado ficaram verdes"]],"graficos":[{"tipo":"barras","titulo":"Nas cidades maiores, o alerta amarelo chega antes em 76% dos surtos","sub":"Surtos avisados de 1 a 8 semanas antes, de 2019 a 2026. São 29 surtos em 20 municípios com mais de 30 mil habitantes.","linhas":[{"rotulo":"Transmissão sustentada","valor":"97%","v":96.55,"cor":"#C98A93","dica":"<b>Transmissão sustentada<\/b>avisou 96,5% de 29 surtos<br>antecedência mediana: 5,0 semanas<br>de cada 100 alarmes, 14 certos<br>acesa em 5,6% das semanas"},{"rotulo":"Regra simples","valor":"90%","v":89.66,"cor":"#B8C2CC","dica":"<b>Regra simples<\/b>avisou 89,7% de 29 surtos<br>antecedência mediana: 5,0 semanas<br>de cada 100 alarmes, 15 certos<br>acesa em 8,2% das semanas"},{"rotulo":"Amarelo ou mais","valor":"76%","v":75.86,"cor":"#7A1F2B","dica":"<b>Amarelo ou mais<\/b>avisou 75,9% de 29 surtos<br>antecedência mediana: 2,5 semanas<br>de cada 100 alarmes, 24 certos<br>acesa em 9,4% das semanas"},{"rotulo":"Laranja ou mais","valor":"72%","v":72.41,"cor":"#B8C2CC","dica":"<b>Laranja ou mais<\/b>avisou 72,4% de 29 surtos<br>antecedência mediana: 2,0 semanas<br>de cada 100 alarmes, 33 certos<br>acesa em 6,4% das semanas"},{"rotulo":"Vermelho","valor":"59%","v":58.62,"cor":"#B8C2CC","dica":"<b>Vermelho<\/b>avisou 58,6% de 29 surtos<br>antecedência mediana: 2,0 semanas<br>de cada 100 alarmes, 30 certos<br>acesa em 6,1% das semanas"},{"rotulo":"Clima receptivo","valor":"38%","v":37.93,"cor":"#B8C2CC","dica":"<b>Clima receptivo<\/b>avisou 37,9% de 29 surtos<br>antecedência mediana: 6,0 semanas<br>de cada 100 alarmes, 5 certos<br>acesa em 8,6% das semanas"}]},{"tipo":"barras","titulo":"Nas cidades pequenas, só em 19%","sub":"Mesma conta para 268 surtos em 147 municípios com até 30 mil habitantes.","linhas":[{"rotulo":"Transmissão sustentada","valor":"60%","v":60.07,"cor":"#C98A93","dica":"<b>Transmissão sustentada<\/b>avisou 60,1% de 268 surtos<br>antecedência mediana: 2,0 semanas<br>de cada 100 alarmes, 46 certos<br>acesa em 1,3% das semanas"},{"rotulo":"Regra simples","valor":"16%","v":16.04,"cor":"#B8C2CC","dica":"<b>Regra simples<\/b>avisou 16,0% de 268 surtos<br>antecedência mediana: 1,0 semanas<br>de cada 100 alarmes, 55 certos<br>acesa em 1,3% das semanas"},{"rotulo":"Amarelo ou mais","valor":"19%","v":18.66,"cor":"#7A1F2B","dica":"<b>Amarelo ou mais<\/b>avisou 18,7% de 268 surtos<br>antecedência mediana: 1,0 semanas<br>de cada 100 alarmes, 33 certos<br>acesa em 2,1% das semanas"},{"rotulo":"Laranja ou mais","valor":"9%","v":9.33,"cor":"#B8C2CC","dica":"<b>Laranja ou mais<\/b>avisou 9,3% de 268 surtos<br>antecedência mediana: 1,0 semanas<br>de cada 100 alarmes, 71 certos<br>acesa em 1,1% das semanas"},{"rotulo":"Vermelho","valor":"8%","v":7.84,"cor":"#B8C2CC","dica":"<b>Vermelho<\/b>avisou 7,8% de 268 surtos<br>antecedência mediana: 1,0 semanas<br>de cada 100 alarmes, 70 certos<br>acesa em 1,1% das semanas"},{"rotulo":"Clima receptivo","valor":"28%","v":27.99,"cor":"#B8C2CC","dica":"<b>Clima receptivo<\/b>avisou 28,0% de 268 surtos<br>antecedência mediana: 4,0 semanas<br>de cada 100 alarmes, 16 certos<br>acesa em 3,0% das semanas"}]},{"tipo":"linhas","titulo":"Na cidade grande a cor muda perto do surto; na pequena, segue verde na maioria dos surtos","sub":"Parte dos surtos com alerta amarelo ou acima, por semana em relação ao começo do surto.","legenda":[["mais de 30 mil habitantes","#7A1F2B"],["até 30 mil habitantes","#B8C2CC"]],"rotulos":["8 antes","7 antes","6 antes","5 antes","4 antes","3 antes","2 antes","1 antes","surto","1 depois","2 depois","3 depois","4 depois","5 depois","6 depois"],"ymin":0,"ymax":100,"passo":25,"fmt":{"suf":"%"},"series":[{"cor":"#7A1F2B","v":[6.9,6.9,10.34,10.34,27.59,31.03,55.17,72.41,93.1,100,93.1,86.21,82.76,68.97,58.62]},{"cor":"#B8C2CC","v":[1.12,1.49,1.87,1.87,1.49,1.87,6.72,17.91,37.31,42.91,38.06,32.84,27.99,23.13,21.64]}],"dicas":["<b>8 semanas antes<\/b>maiores: 7%<br>pequenas: 1%","<b>7 semanas antes<\/b>maiores: 7%<br>pequenas: 1%","<b>6 semanas antes<\/b>maiores: 10%<br>pequenas: 2%","<b>5 semanas antes<\/b>maiores: 10%<br>pequenas: 2%","<b>4 semanas antes<\/b>maiores: 28%<br>pequenas: 1%","<b>3 semanas antes<\/b>maiores: 31%<br>pequenas: 2%","<b>2 semanas antes<\/b>maiores: 55%<br>pequenas: 7%","<b>1 semanas antes<\/b>maiores: 72%<br>pequenas: 18%","<b>semana do surto<\/b>maiores: 93%<br>pequenas: 37%","<b>1 semanas depois<\/b>maiores: 100%<br>pequenas: 43%","<b>2 semanas depois<\/b>maiores: 93%<br>pequenas: 38%","<b>3 semanas depois<\/b>maiores: 86%<br>pequenas: 33%","<b>4 semanas depois<\/b>maiores: 83%<br>pequenas: 28%","<b>5 semanas depois<\/b>maiores: 69%<br>pequenas: 23%","<b>6 semanas depois<\/b>maiores: 59%<br>pequenas: 22%"]},{"tipo":"colunas","titulo":"Natal em 2022: a cor mudou em março, cinco semanas antes de passar de mil casos por semana","sub":"Casos de dengue por semana. A cor é a do nível de alerta.","legenda":[["verde","#B8C2CC"],["amarelo","#C98A93"],["laranja","#A84A57"],["vermelho","#7A1F2B"]],"rotulos":["","jan","","","","","","fev","","","","","","mar","","","","","","mai","","","","","","jun","","","","","","jul","","","","","","set","","","","","","out","","","","","","dez","","",""],"max":1500,"grade":[0,500,1000,1500],"fmt":{"c":0},"series":[{"cor":"#B8C2CC","cores":["#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#A84A57","#A84A57","#A84A57","#A84A57","#A84A57","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#7A1F2B","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC","#B8C2CC"],"v":[5,20,21,23,23,28,44,56,73,112,175,203,260,369,460,710,1018,1217,1268,1178,1339,1204,1386,1228,1070,912,750,745,707,629,529,491,546,421,296,219,193,143,118,97,119,100,94,99,109,75,95,51,35,33,16,1,7]}],"dicas":["<b>semana de 26/12/2021<\/b>casos: 5<br>nível: verde","<b>semana de 02/01/2022<\/b>casos: 20<br>nível: verde","<b>semana de 09/01/2022<\/b>casos: 21<br>nível: verde","<b>semana de 16/01/2022<\/b>casos: 23<br>nível: verde","<b>semana de 23/01/2022<\/b>casos: 23<br>nível: verde","<b>semana de 30/01/2022<\/b>casos: 28<br>nível: verde","<b>semana de 06/02/2022<\/b>casos: 44<br>nível: verde","<b>semana de 13/02/2022<\/b>casos: 56<br>nível: verde","<b>semana de 20/02/2022<\/b>casos: 73<br>nível: verde","<b>semana de 27/02/2022<\/b>casos: 112<br>nível: verde","<b>semana de 06/03/2022<\/b>casos: 175<br>nível: verde","<b>semana de 13/03/2022<\/b>casos: 203<br>nível: laranja","<b>semana de 20/03/2022<\/b>casos: 260<br>nível: laranja","<b>semana de 27/03/2022<\/b>casos: 369<br>nível: laranja","<b>semana de 03/04/2022<\/b>casos: 460<br>nível: laranja","<b>semana de 10/04/2022<\/b>casos: 710<br>nível: laranja","<b>semana de 17/04/2022<\/b>casos: 1.018<br>nível: vermelho","<b>semana de 24/04/2022<\/b>casos: 1.217<br>nível: vermelho","<b>semana de 01/05/2022<\/b>casos: 1.268<br>nível: vermelho","<b>semana de 08/05/2022<\/b>casos: 1.178<br>nível: vermelho","<b>semana de 15/05/2022<\/b>casos: 1.339<br>nível: vermelho","<b>semana de 22/05/2022<\/b>casos: 1.204<br>nível: vermelho","<b>semana de 29/05/2022<\/b>casos: 1.386<br>nível: vermelho","<b>semana de 05/06/2022<\/b>casos: 1.228<br>nível: vermelho","<b>semana de 12/06/2022<\/b>casos: 1.070<br>nível: vermelho","<b>semana de 19/06/2022<\/b>casos: 912<br>nível: vermelho","<b>semana de 26/06/2022<\/b>casos: 750<br>nível: vermelho","<b>semana de 03/07/2022<\/b>casos: 745<br>nível: vermelho","<b>semana de 10/07/2022<\/b>casos: 707<br>nível: vermelho","<b>semana de 17/07/2022<\/b>casos: 629<br>nível: vermelho","<b>semana de 24/07/2022<\/b>casos: 529<br>nível: vermelho","<b>semana de 31/07/2022<\/b>casos: 491<br>nível: vermelho","<b>semana de 07/08/2022<\/b>casos: 546<br>nível: vermelho","<b>semana de 14/08/2022<\/b>casos: 421<br>nível: verde","<b>semana de 21/08/2022<\/b>casos: 296<br>nível: verde","<b>semana de 28/08/2022<\/b>casos: 219<br>nível: verde","<b>semana de 04/09/2022<\/b>casos: 193<br>nível: verde","<b>semana de 11/09/2022<\/b>casos: 143<br>nível: verde","<b>semana de 18/09/2022<\/b>casos: 118<br>nível: verde","<b>semana de 25/09/2022<\/b>casos: 97<br>nível: verde","<b>semana de 02/10/2022<\/b>casos: 119<br>nível: verde","<b>semana de 09/10/2022<\/b>casos: 100<br>nível: verde","<b>semana de 16/10/2022<\/b>casos: 94<br>nível: verde","<b>semana de 23/10/2022<\/b>casos: 99<br>nível: verde","<b>semana de 30/10/2022<\/b>casos: 109<br>nível: verde","<b>semana de 06/11/2022<\/b>casos: 75<br>nível: verde","<b>semana de 13/11/2022<\/b>casos: 95<br>nível: verde","<b>semana de 20/11/2022<\/b>casos: 51<br>nível: verde","<b>semana de 27/11/2022<\/b>casos: 35<br>nível: verde","<b>semana de 04/12/2022<\/b>casos: 33<br>nível: verde","<b>semana de 11/12/2022<\/b>casos: 16<br>nível: verde","<b>semana de 18/12/2022<\/b>casos: 1<br>nível: verde","<b>semana de 25/12/2022<\/b>casos: 7<br>nível: verde"]},{"tipo":"tabela","titulo":"O resultado é parecido nos dois períodos","sub":"Surtos avisados e, entre parênteses, quantos de cada 100 alarmes estavam certos.","cab":["Sinal","Maiores, 2011 a 2018","Maiores, 2019 a 2026","Pequenas, 2011 a 2018","Pequenas, 2019 a 2026"],"linhas":[["Transmissão sustentada","97% (12)","97% (14)","60% (48)","60% (46)"],["Regra simples","94% (15)","90% (15)","12% (51)","16% (55)"],["Amarelo ou mais","89% (31)","76% (24)","12% (48)","19% (33)"],["Laranja ou mais","86% (32)","72% (33)","6% (64)","9% (71)"]]}],"perguntas":[["O que conta como surto?","Quando os casos de quatro semanas passam de 300 por 100 mil habitantes, com pelo menos dez casos, depois de seis meses sem isso. É uma definição minha, não oficial. Testei de 100 a 500: o alerta sempre avisa muito mais nas cidades maiores."],["O gestor viu esse mesmo alerta na época?","Não dá para saber. O histórico público é recalculado por cerca de um ano, com os casos que chegaram depois. Este teste é o melhor cenário para o alerta. Na semana real, com dados incompletos, o aviso tende a ser pior."],["Qual é o achado principal?","O InfoDengue calcula um sinal de transmissão sustentada, que olha se os casos estão crescendo. Ele avisa 60% dos surtos das cidades pequenas, contra 19% do amarelo, e acerta mais por alarme (46 contra 33 em cada 100). Mas a cor final fica verde na maioria dessas semanas."],["Então é só trocar a cor pelo sinal?","Nas cidades maiores há um custo: o sinal avisa 97%, mas só 14 em cada 100 alarmes dão certo, contra 24 do amarelo. É uma troca entre avisar mais e alarmar menos."],["Uma regra simples faria melhor?","Usei \"pelo menos n casos em quatro semanas e o dobro das quatro anteriores\", com n ajustado só até 2018. Nas maiores ela avisa 90%, contra 76%, mas com mais alarmes falsos. São só 29 surtos, e a diferença pode ser acaso: vai de -7 a 34 pontos."],["O sistema é ruim?","Não. Ele cobre o país toda semana, e o amarelo também serve para avisar que o clima favorece o mosquito, não só surtos. O teste mostra onde a cor funciona sozinha e onde vale olhar o sinal de transmissão junto."],["Quais são os limites?","Casos notificados, não confirmados. Só o Rio Grande do Norte. Em cidade pequena, poucos casos já passam do limite, o que torna qualquer aviso mais difícil."]],"passos":[["Baixar o histórico","148 mil linhas da API: 167 municípios, 885 semanas, de 2010 a dezembro de 2026."],["Descobrir o que o dado é","A data da versão mostrou que o passado é recalculado. Isso mudou a pergunta do projeto."],["Definir surto sem usar o alerta","Só casos e população, para o sistema não ser juiz de si mesmo."],["Medir dos dois lados","Quantos surtos foram avisados e quantos alarmes estavam certos."],["Comparar com regras simples","Ajustadas até 2018 e medidas de 2019 em diante."]],"conferencia":[["Placar refeito em Python","mesmos surtos, avisos e alarmes"],["Definição de surto de 100 a 500 casos por 100 mil","a diferença entre cidades maiores e menores se mantém"],["Corte de 20, 50 e 100 mil habitantes","a conclusão é a mesma"],["Incerteza","2.000 sorteios de municípios inteiros"]],"arquivos":[["analise.R","Surtos, avisos, regras e incerteza","R"],["preparar.R, baixar.R","Buscam na API e juntam os municípios","R"],["dados/alerta.csv.gz","Histórico por município e semana","R"],["saida/","Placares e lista de surtos","Excel"],["tests/","Testes em R e conferência em Python","testthat"]],"rodar":"Na pasta alertadedengue, no R: <code>install.packages(c(\"data.table\", \"jsonlite\", \"testthat\"))<\/code>. Depois <code>Rscript analise.R<\/code> e <code>Rscript gerarpagina.R<\/code>. <code>Rscript tests/rodar.R<\/code> roda os testes.","fonte":"Fonte: <a href=\"https://info.dengue.mat.br/services/api\">InfoDengue<\/a>, Fiocruz e FGV, consulta em 29 de dezembro de 2026. Níveis explicados na <a href=\"https://info.dengue.mat.br/informacoes/\">página do sistema<\/a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
