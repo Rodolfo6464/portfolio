@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quanto volta para a conta · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Quanto volta para a conta</h1>
+<p class="lede">Quando falta luz além do limite, a distribuidora tem de devolver dinheiro na conta. Este projeto mede, em PostgreSQL, quanto volta, para quem e quanto dá por hora sem luz, de 2020 a 2026.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "Quanto volta para a conta", "resumo": "Quando falta luz além do limite, a distribuidora tem de devolver dinheiro na conta. Este projeto mede, em PostgreSQL, quanto volta, para quem e quanto dá por hora sem luz, de 2020 a 2026.", "kpis": [["R$ 1,02 bi", "devolvidos em 2025, somando consumidores e geradores"], ["R$ 0,64", "por hora sem luz, na média do país em 2025"], ["16%", "dos conjuntos elétricos concentram metade do dinheiro"], ["R$ 79 mi", "pagos em 2026 pela nova regra de emergência"]], "graficos": [{"tipo": "barras", "titulo": "Uma hora sem luz rende de R$ 0,28 a R$ 1,74 ao consumidor, conforme a distribuidora", "sub": "Compensação de 2025 dividida por todas as horas sem luz, em R$ por hora. Seis maiores e seis menores entre as que têm mais de 1 milhão de consumidores, e a Cosern. Média do país: R$ 0,64.", "linhas": [{"rotulo": "EMT", "valor": "R$ 1,74", "v": 1.738, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EMT</b>horas sem luz por consumidor: 18,6<br>devolvido por consumidor: R$ 32,37<br>total: R$ 54,1 mi"}, {"rotulo": "EQUATORIAL GO", "valor": "R$ 1,66", "v": 1.663, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EQUATORIAL GO</b>horas sem luz por consumidor: 19,0<br>devolvido por consumidor: R$ 31,56<br>total: R$ 111,3 mi"}, {"rotulo": "EDP ES", "valor": "R$ 1,07", "v": 1.069, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EDP ES</b>horas sem luz por consumidor: 9,9<br>devolvido por consumidor: R$ 10,55<br>total: R$ 18,7 mi"}, {"rotulo": "RGE SUL", "valor": "R$ 1,05", "v": 1.053, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>RGE SUL</b>horas sem luz por consumidor: 13,4<br>devolvido por consumidor: R$ 14,07<br>total: R$ 43,7 mi"}, {"rotulo": "EDP SP", "valor": "R$ 0,97", "v": 0.971, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EDP SP</b>horas sem luz por consumidor: 10,9<br>devolvido por consumidor: R$ 10,57<br>total: R$ 23,0 mi"}, {"rotulo": "CEMIG-D", "valor": "R$ 0,95", "v": 0.948, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>CEMIG-D</b>horas sem luz por consumidor: 14,4<br>devolvido por consumidor: R$ 13,61<br>total: R$ 128,3 mi"}, {"rotulo": "COSERN", "valor": "R$ 0,49", "v": 0.486, "ref": 0.64, "cor": "#7A1F2B", "dica": "<b>COSERN</b>horas sem luz por consumidor: 6,9<br>devolvido por consumidor: R$ 3,33<br>total: R$ 5,2 mi"}, {"rotulo": "Neoenergia PE", "valor": "R$ 0,38", "v": 0.378, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>Neoenergia PE</b>horas sem luz por consumidor: 16,1<br>devolvido por consumidor: R$ 6,08<br>total: R$ 23,0 mi"}, {"rotulo": "EQUATORIAL MA", "valor": "R$ 0,37", "v": 0.373, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EQUATORIAL MA</b>horas sem luz por consumidor: 20,9<br>devolvido por consumidor: R$ 7,78<br>total: R$ 22,0 mi"}, {"rotulo": "EQUATORIAL PI", "valor": "R$ 0,36", "v": 0.358, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EQUATORIAL PI</b>horas sem luz por consumidor: 31,1<br>devolvido por consumidor: R$ 11,13<br>total: R$ 17,2 mi"}, {"rotulo": "CELESC", "valor": "R$ 0,33", "v": 0.329, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>CELESC</b>horas sem luz por consumidor: 12,1<br>devolvido por consumidor: R$ 3,97<br>total: R$ 13,6 mi"}, {"rotulo": "EQUATORIAL PA", "valor": "R$ 0,31", "v": 0.309, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>EQUATORIAL PA</b>horas sem luz por consumidor: 27,9<br>devolvido por consumidor: R$ 8,60<br>total: R$ 26,1 mi"}, {"rotulo": "CEEE-D", "valor": "R$ 0,28", "v": 0.285, "ref": 0.64, "cor": "#B8C2CC", "dica": "<b>CEEE-D</b>horas sem luz por consumidor: 42,2<br>devolvido por consumidor: R$ 12,01<br>total: R$ 23,5 mi"}]}, {"tipo": "barras", "titulo": "Na cidade, casas e comércio recebem em média R$ 26 por compensação; a média tensão no campo, R$ 3.062", "sub": "Dinheiro pago a consumidores em 2025, em R$ milhões, por tipo de ligação. O valor acompanha a tarifa de uso da rede de cada um.", "linhas": [{"rotulo": "Casas e comércio na cidade", "valor": "470 mi", "v": 469.7, "cor": "#7A1F2B", "dica": "<b>Casas e comércio na cidade</b>18.202.814 compensações<br>média: R$ 25,81"}, {"rotulo": "Casas e comércio no campo", "valor": "259 mi", "v": 258.6, "cor": "#B8C2CC", "dica": "<b>Casas e comércio no campo</b>3.463.567 compensações<br>média: R$ 74,66"}, {"rotulo": "Média tensão no campo", "valor": "156 mi", "v": 156.5, "cor": "#B8C2CC", "dica": "<b>Média tensão no campo</b>51.109 compensações<br>média: R$ 3.061,61"}, {"rotulo": "Média tensão na cidade", "valor": "115 mi", "v": 114.8, "cor": "#B8C2CC", "dica": "<b>Média tensão na cidade</b>57.784 compensações<br>média: R$ 1.986,25"}, {"rotulo": "Alta tensão", "valor": "8 mi", "v": 7.7, "cor": "#B8C2CC", "dica": "<b>Alta tensão</b>4.364 compensações<br>média: R$ 1.761,30"}]}, {"tipo": "colunas", "titulo": "A nova compensação por emergência já devolveu R$ 79 milhões em 2026", "sub": "R$ milhões por mês. Desde 2026, quem passa mais de 24 horas sem luz na cidade ou 48 no campo recebe mesmo em emergência. Outubro e novembro ainda incompletos na base, fora do gráfico.", "pilha": true, "legenda": [["demais motivos", "#B8C2CC"], ["emergência", "#7A1F2B"]], "rotulos": ["jan 25", "fev 25", "mar 25", "abr 25", "mai 25", "jun 25", "jul 25", "ago 25", "set 25", "out 25", "nov 25", "dez 25", "jan 26", "fev 26", "mar 26", "abr 26", "mai 26", "jun 26", "jul 26", "ago 26", "set 26"], "girar": true, "max": 150, "grade": [0, 50, 100, 150], "fmt": {}, "series": [{"cor": "#B8C2CC", "v": [104.8, 98.9, 95.1, 81.9, 65.5, 59.5, 50.8, 60.4, 76.4, 97.6, 92.6, 133.7, 120.1, 98.1, 101.8, 78.9, 74.2, 60.7, 64.8, 79.2, 90.0]}, {"cor": "#7A1F2B", "v": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 5.2, 6.2, 2.8, 2.4, 2.4, 0.8, 16.0, 9.4, 30.0]}], "dicas": ["<b>jan 25</b>total: R$ 104,8 mi<br>emergência: R$ 0,0 mi", "<b>fev 25</b>total: R$ 98,9 mi<br>emergência: R$ 0,0 mi", "<b>mar 25</b>total: R$ 95,1 mi<br>emergência: R$ 0,0 mi", "<b>abr 25</b>total: R$ 81,9 mi<br>emergência: R$ 0,0 mi", "<b>mai 25</b>total: R$ 65,5 mi<br>emergência: R$ 0,0 mi", "<b>jun 25</b>total: R$ 59,5 mi<br>emergência: R$ 0,0 mi", "<b>jul 25</b>total: R$ 50,8 mi<br>emergência: R$ 0,0 mi", "<b>ago 25</b>total: R$ 60,4 mi<br>emergência: R$ 0,0 mi", "<b>set 25</b>total: R$ 76,4 mi<br>emergência: R$ 0,0 mi", "<b>out 25</b>total: R$ 97,6 mi<br>emergência: R$ 0,0 mi", "<b>nov 25</b>total: R$ 92,6 mi<br>emergência: R$ 0,0 mi", "<b>dez 25</b>total: R$ 133,7 mi<br>emergência: R$ 0,0 mi", "<b>jan 26</b>total: R$ 125,3 mi<br>emergência: R$ 5,2 mi", "<b>fev 26</b>total: R$ 104,3 mi<br>emergência: R$ 6,2 mi", "<b>mar 26</b>total: R$ 104,6 mi<br>emergência: R$ 2,8 mi", "<b>abr 26</b>total: R$ 81,3 mi<br>emergência: R$ 2,4 mi", "<b>mai 26</b>total: R$ 76,6 mi<br>emergência: R$ 2,4 mi", "<b>jun 26</b>total: R$ 61,5 mi<br>emergência: R$ 0,8 mi", "<b>jul 26</b>total: R$ 80,8 mi<br>emergência: R$ 16,0 mi", "<b>ago 26</b>total: R$ 88,6 mi<br>emergência: R$ 9,4 mi", "<b>set 26</b>total: R$ 120,0 mi<br>emergência: R$ 30,0 mi"]}, {"tipo": "tabela", "titulo": "Somar o arquivo como ele vem daria quase o dobro", "sub": "Compensações por ano, em R$ milhões. A maior parte das linhas aparece duas vezes no arquivo da ANEEL.", "cab": ["Ano", "Somando tudo", "Sem repetição", "Compensações (mi)", "Média (R$)"], "linhas": [["2020", "1.113", "640", "79,7", "8,03"], ["2021", "1.273", "731", "80,9", "9,03"], ["2022", "1.363", "773", "20,1", "38,41"], ["2023", "1.948", "1.093", "22,4", "48,86"], ["2024", "2.037", "1.134", "27,7", "40,99"], ["2025", "1.808", "1.017", "21,8", "46,56"], ["2026 até nov", "1.533", "855", "19,2", "44,61"]]}, {"tipo": "tabela", "titulo": "127 conjuntos estão há três anos entre os que mais devolvem por consumidor", "sub": "Os dez primeiros, entre conjuntos com mil consumidores ou mais. Valores médios de 2023 a 2025.", "cab": ["Conjunto", "Distribuidora", "Consumidores", "R$ por consumidor e ano"], "linhas": [["Rio Das Eguas", "COELBA", "2.374", "1.769"], ["Pamplona", "EQUATORIAL GO", "4.453", "1.081"], ["Montividiu T", "EQUATORIAL GO", "7.175", "871"], ["Vicentinopolis", "EQUATORIAL GO", "4.499", "766"], ["Roda Velha", "COELBA", "3.549", "610"], ["Campo Alegre De Goias", "EQUATORIAL GO", "3.705", "547"], ["Rio Branco", "COELBA", "11.939", "441"], ["Paraúna", "EQUATORIAL GO", "5.458", "424"], ["Sapezal_34,5Kv", "EMT", "4.241", "376"], ["Jatai S1", "EQUATORIAL GO", "7.482", "350"]]}], "perguntas": [["Preciso pedir para receber?", "Não. O valor vem como desconto na conta, depois da apuração. A regra olha o limite de cada endereço, não a média da cidade."], ["Por que varia tanto entre distribuidoras?", "Porque só recebe quem passa do limite individual, e o valor depende da tarifa de uso da rede e do tipo de ligação. Onde há muitas ligações em média tensão no campo, como em Goiás e Mato Grosso, o valor por hora sobe."], ["Hora sem luz não é a do DEC?", "Aqui entram todas as horas, inclusive as de emergência e dias críticos, que o DEC deixa de fora. É a mesma conta do projeto Horas sem luz, e os números dos dois batem."], ["Por que o número difere do divulgado?", "A ANEEL divulgou R$ 1,002 bilhão em 2025. A base tem R$ 1,017 bilhão porque inclui geradores e cooperativas. Só com consumidores das concessionárias, a diferença cai para 0,3%. Meu primeiro palpite, de que eram só as cooperativas, estava errado."], ["O que mudou em 2022?", "As compensações por trimestre e por ano acabaram. O número de pagamentos caiu de 81 para 20 milhões, e o valor médio subiu de R$ 9 para R$ 38."], ["Como está o Rio Grande do Norte?", "A Cosern devolveu R$ 5,2 milhões em 2025, R$ 3,33 por consumidor, com 6,9 horas sem luz em média."], ["Quais são os limites?", "Nas horas de 2025, o arquivo de indicadores é a referência. O ano de 2026 está incompleto. A média por hora mistura quem recebeu e quem não recebeu nada."]], "passos": [["Carregar sem julgar", "2,8 milhões de linhas entram como vieram, em uma área de chegada."], ["Medir e tirar a repetição", "O SQL conta as linhas repetidas antes de limpar. Nas poucas chaves com dois valores diferentes, fica o maior."], ["Traduzir as siglas", "PGUCMTNUDS vira valor pago, consumidor, média tensão, rural, emergência. Uma expressão regular separa as 96 siglas em colunas."], ["Modelar em estrela", "Chaves, restrições e índices no PostgreSQL. Se uma sigla nova não for entendida, a carga para."], ["Analisar", "Funções de janela, média móvel, participação acumulada, reincidência e uma função pronta para consultar qualquer distribuidora."]], "conferencia": [["Total pago a consumidores em 2024", "R$ 1.120,1 milhões e 27,3 milhões de compensações; <a href=\"https://cenarioenergia.com.br/2026/04/15/qualidade-do-fornecimento-melhora-no-brasil-mas-compensacoes-ainda-superam-r-1-bilhao-aponta-aneel/\">divulgado</a>: 1.122 e 27,3"], ["Total pago a consumidores em 2025", "R$ 1.005,4 milhões; divulgado: 1.002"], ["Mesmas somas em DuckDB", "iguais nos sete anos"], ["Horas sem luz contra o projeto 12", "cinco distribuidoras comparadas, diferença menor que 0,15 hora"]], "arquivos": [["sql/", "Os quatro arquivos SQL, em ordem", "Qualquer editor ou pgAdmin"], ["carregar.py", "Carrega os dados e roda o SQL", "Python e PostgreSQL"], ["compose.yml", "Sobe um PostgreSQL local", "Docker"], ["dados/", "Compensações e indicadores, com as repetições", "Qualquer programa que abra gz"], ["saida/", "Resultados", "Excel"], ["tests/", "Sete testes", "pytest"]], "rodar": "Com um PostgreSQL 14 ou mais novo (ou <code>docker compose up</code>), defina PGHOST, PGUSER e PGDATABASE e, na pasta quantovoltaparaaconta: <code>pip install -r requirements.txt</code> e <code>python carregar.py</code>. O programa recria os esquemas chegada e analise do banco escolhido. <code>python -m pytest -q</code> roda os testes. Exemplo de consulta: <code>select * from analise.devolucao('COSERN', 2025);</code>", "fonte": "Fonte: ANEEL, <a href=\"https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec\">indicadores e compensações de continuidade</a>, arquivo de dezembro de 2026. Regra de emergência: <a href=\"https://www.osetoreletrico.com.br/aneel-amplia-direitos-do-consumidor-em-interrupcoes-de-energia-em-situacoes-de-emergencia-por-eventos-climaticos/\">O Setor Elétrico</a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
