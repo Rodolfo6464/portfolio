@@ -1,0 +1,15 @@
+name: energia
+version: "1.0"
+profile: energia
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+vars:
+  tolerancia: 0.02      # diferença aceita entre geração e consumo, em parte da carga do dia
+  atraso: 4             # dias de atraso aceitos na publicação do ONS
+  hoje: "1900-01-01"    # preenchido pela rotina
+models:
+  energia:
+    +materialized: table
+flags:
+  send_anonymous_usage_stats: false

@@ -1,0 +1,45 @@
+{
+  "publicado em": "2026-12-29",
+  "dia": "2026-12-26",
+  "resumo": "Em 26/12/2026, vento e sol geraram o equivalente a 117% do consumo do Nordeste. A maior mudança foi em água: 16 GWh a menos que a média dos mesmos dias da semana nas quatro semanas anteriores (-19%).",
+  "dias corrigidos pelo ONS hoje": 0,
+  "dias em quarentena": 4,
+  "fontes": [
+    {
+      "fonte": "consumo",
+      "GWh": 373.5,
+      "media": 383.1,
+      "variacao": -2.5
+    },
+    {
+      "fonte": "vento",
+      "GWh": 316.8,
+      "media": 316.1,
+      "variacao": 0.2
+    },
+    {
+      "fonte": "energia enviada a outras regiões",
+      "GWh": 144.9,
+      "media": 150.6,
+      "variacao": -3.8
+    },
+    {
+      "fonte": "água",
+      "GWh": 66.7,
+      "media": 82.3,
+      "variacao": -18.9
+    },
+    {
+      "fonte": "sol",
+      "GWh": 121.0,
+      "media": 122.3,
+      "variacao": -1.0
+    },
+    {
+      "fonte": "térmicas",
+      "GWh": 13.8,
+      "media": 13.0,
+      "variacao": 6.5
+    }
+  ]
+}

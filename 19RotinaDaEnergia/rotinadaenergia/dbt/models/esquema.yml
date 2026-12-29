@@ -1,0 +1,53 @@
+version: 2
+sources:
+  - name: bruto
+    schema: bruto
+    tables:
+      - name: balanco
+        description: Balanço horário de energia por subsistema, como veio do ONS
+      - name: cargas
+        description: Assinatura e versão de cada dia carregado
+models:
+  - name: horario
+    description: Uma linha por subsistema e hora, em MWh
+    columns:
+      - name: instante
+        data_tests: [not_null]
+      - name: subsistema
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [N, NE, S, SE, SIN]
+      - name: carga
+        data_tests: [not_null]
+      - name: eolica
+        data_tests: [not_null]
+  - name: qualidade
+    description: Situação de cada dia. Só dias ok entram nas médias e no boletim
+    columns:
+      - name: dia
+        data_tests: [unique, not_null]
+      - name: situacao
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [ok, incompleto, não fecha]
+  - name: diario
+    description: Energia por dia e subsistema, em GWh
+    columns:
+      - name: dia
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('qualidade')
+                field: dia
+  - name: boletim
+    description: Último dia confiável do Nordeste contra as quatro semanas anteriores
+    columns:
+      - name: fonte
+        data_tests: [unique, not_null]
+      - name: referencia
+        data_tests: [not_null]
+  - name: mensal
+    description: Resumo do mês por subsistema, sem os dias em quarentena
