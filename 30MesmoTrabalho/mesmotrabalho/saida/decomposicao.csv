@@ -1,0 +1,17 @@
+grupo;parte;log
+mulher;diferença bruta;-0.0673
+mulher;idade e estudo;0.0666
+mulher;lugar;0.0144
+mulher;tipo de vínculo;0.0045
+mulher;setor;-0.0166
+mulher;ocupação;0.0204
+mulher;cor;0.0029
+mulher;não explicado;-0.1594
+negro;diferença bruta;-0.3768
+negro;idade e estudo;-0.0885
+negro;lugar;-0.084
+negro;tipo de vínculo;-0.0258
+negro;setor;-0.0021
+negro;ocupação;-0.1143
+negro;sexo;0.0067
+negro;não explicado;-0.0687

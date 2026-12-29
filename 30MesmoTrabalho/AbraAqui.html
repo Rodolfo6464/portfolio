@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quem ganha menos pelo mesmo trabalho · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Quem ganha menos pelo mesmo trabalho</h1>
+<p class="lede">Quanto da diferença de renda entre homens e mulheres, e entre brancos e negros, some ao comparar pessoas parecidas. Usa os microdados da PNAD Contínua do terceiro trimestre de 2026.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo":"Quem ganha menos pelo mesmo trabalho","resumo":"Quanto da diferença de renda entre homens e mulheres, e entre brancos e negros, some ao comparar pessoas parecidas. Usa os microdados da PNAD Contínua do terceiro trimestre de 2026.","kpis":[["15%","é o que a mulher ganha a menos por hora entre pessoas parecidas"],["7%","é a mesma conta para pretos e pardos contra brancos"],["21%","é a diferença na renda do mês entre homens e mulheres, que também inclui horas"],["221 mil","trabalhadores de 18 a 64 anos na amostra"]],"graficos":[{"tipo":"barras","titulo":"Entre pessoas parecidas, a mulher ganha 15% menos por hora; a conta simples mostra só 7%","sub":"Quanto a mulher ganha a menos que o homem por hora, mantendo iguais cada vez mais características.","linhas":[{"rotulo":"Sem ajuste","valor":"7%","v":6.5058,"cor":"#B8C2CC","dica":"<b>Sem ajuste<\/b>6,5% a menos por hora<br>margem: de 5,8% a 7,2%"},{"rotulo":"e mais idade, estudo e cor","valor":"20%","v":19.8161,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: idade, estudo e cor<\/b>19,8% a menos por hora<br>margem: de 19,2% a 20,4%"},{"rotulo":"e mais estado e zona","valor":"20%","v":20.3969,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: estado e zona<\/b>20,4% a menos por hora<br>margem: de 19,8% a 21,0%"},{"rotulo":"e mais tipo de vínculo","valor":"20%","v":19.8079,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: tipo de vínculo<\/b>19,8% a menos por hora<br>margem: de 19,2% a 20,4%"},{"rotulo":"e mais setor","valor":"20%","v":19.6686,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: setor<\/b>19,7% a menos por hora<br>margem: de 19,0% a 20,3%"},{"rotulo":"e mais ocupação","valor":"15%","v":14.7347,"cor":"#7A1F2B","dica":"<b>Mantendo iguais também: ocupação<\/b>14,7% a menos por hora<br>margem: de 14,0% a 15,5%"}]},{"tipo":"barras","titulo":"Entre negros e brancos, a diferença cai de 31% para 7% ao comparar pessoas parecidas","sub":"Quanto pretos e pardos ganham a menos que brancos por hora, com os mesmos passos.","linhas":[{"rotulo":"Sem ajuste","valor":"31%","v":31.3917,"cor":"#B8C2CC","dica":"<b>Sem ajuste<\/b>31,4% a menos por hora<br>margem: de 30,5% a 32,3%"},{"rotulo":"e mais idade, estudo e sexo","valor":"18%","v":17.5519,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: idade, estudo e sexo<\/b>17,6% a menos por hora<br>margem: de 16,8% a 18,3%"},{"rotulo":"e mais estado e zona","valor":"11%","v":10.6412,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: estado e zona<\/b>10,6% a menos por hora<br>margem: de 9,8% a 11,4%"},{"rotulo":"e mais tipo de vínculo","valor":"10%","v":9.9733,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: tipo de vínculo<\/b>10,0% a menos por hora<br>margem: de 9,2% a 10,8%"},{"rotulo":"e mais setor","valor":"10%","v":9.9265,"cor":"#B8C2CC","dica":"<b>Mantendo iguais também: setor<\/b>9,9% a menos por hora<br>margem: de 9,1% a 10,7%"},{"rotulo":"e mais ocupação","valor":"7%","v":6.6355,"cor":"#7A1F2B","dica":"<b>Mantendo iguais também: ocupação<\/b>6,6% a menos por hora<br>margem: de 5,9% a 7,4%"}]},{"tipo":"barras","titulo":"Sem ajuste, a diferença parece maior quanto maior o estudo; entre pessoas parecidas, fica entre 13% e 16% em todos os níveis","sub":"Quanto a mulher ganha a menos por hora que o homem com o mesmo estudo. Sem instrução ficou fora do gráfico: são poucos casos e a margem é larga.","legenda":[["só o mesmo estudo","#B8C2CC"],["tudo igual","#7A1F2B"]],"linhas":[{"rotulo":"Fundamental incompleto","valor":"14% e 16%","barras":[{"v":14.4253,"cor":"#B8C2CC"},{"v":15.8453,"cor":"#7A1F2B"}],"dica":"<b>Fundamental incompleto<\/b>só o mesmo estudo: 14,4%<br>tudo igual: 15,8% (de 13,5% a 18,1%)"},{"rotulo":"Fundamental completo","valor":"17% e 13%","barras":[{"v":17.3038,"cor":"#B8C2CC"},{"v":12.5809,"cor":"#7A1F2B"}],"dica":"<b>Fundamental completo<\/b>só o mesmo estudo: 17,3%<br>tudo igual: 12,6% (de 9,1% a 15,9%)"},{"rotulo":"Médio incompleto","valor":"16% e 14%","barras":[{"v":16.2845,"cor":"#B8C2CC"},{"v":14.249,"cor":"#7A1F2B"}],"dica":"<b>Médio incompleto<\/b>só o mesmo estudo: 16,3%<br>tudo igual: 14,2% (de 11,2% a 17,2%)"},{"rotulo":"Médio completo","valor":"18% e 15%","barras":[{"v":18.4034,"cor":"#B8C2CC"},{"v":14.8686,"cor":"#7A1F2B"}],"dica":"<b>Médio completo<\/b>só o mesmo estudo: 18,4%<br>tudo igual: 14,9% (de 13,6% a 16,1%)"},{"rotulo":"Superior incompleto","valor":"23% e 13%","barras":[{"v":23.0356,"cor":"#B8C2CC"},{"v":13.1568,"cor":"#7A1F2B"}],"dica":"<b>Superior incompleto<\/b>só o mesmo estudo: 23,0%<br>tudo igual: 13,2% (de 10,9% a 15,4%)"},{"rotulo":"Superior completo","valor":"23% e 15%","barras":[{"v":23.2556,"cor":"#B8C2CC"},{"v":15.1645,"cor":"#7A1F2B"}],"dica":"<b>Superior completo<\/b>só o mesmo estudo: 23,3%<br>tudo igual: 15,2% (de 13,7% a 16,6%)"}]},{"tipo":"tabela","titulo":"A mulher negra ganha 37% menos por hora que o homem branco, e 21% menos entre pessoas parecidas","sub":"Diferença para o homem branco. Entre parênteses, a margem de erro de 95%.","cab":["Grupo","Sem ajuste","Pessoas parecidas"],"linhas":[["Mulher branca","9,1% (7,9 a 10,2)","14,9% (13,7 a 16,0)"],["Homem negro","32,3% (31,2 a 33,4)","6,3% (5,4 a 7,3)"],["Mulher negra","37,1% (36,1 a 38,1)","21,1% (19,9 a 22,1)"]]},{"tipo":"barras","titulo":"No Rio Grande do Norte, a mulher ganha 13% menos entre pessoas parecidas","sub":"Diferença por hora entre pessoas parecidas, por estado: quatro maiores, RN e quatro menores. Com poucas entrevistas por estado, a margem é larga; veja ao passar o mouse.","linhas":[{"rotulo":"SE","valor":"21%","v":20.5495,"cor":"#B8C2CC","dica":"<b>SE<\/b>pessoas parecidas: 20,5%<br>margem: de 15,3% a 25,4%<br>sem ajuste: 3,7%"},{"rotulo":"BA","valor":"17%","v":17.0751,"cor":"#B8C2CC","dica":"<b>BA<\/b>pessoas parecidas: 17,1%<br>margem: de 14,1% a 20,0%<br>sem ajuste: 0,5%"},{"rotulo":"RO","valor":"17%","v":16.8928,"cor":"#B8C2CC","dica":"<b>RO<\/b>pessoas parecidas: 16,9%<br>margem: de 11,7% a 21,7%<br>sem ajuste: 10,3%"},{"rotulo":"MT","valor":"16%","v":15.5891,"cor":"#B8C2CC","dica":"<b>MT<\/b>pessoas parecidas: 15,6%<br>margem: de 12,3% a 18,8%<br>sem ajuste: 15,4%"},{"rotulo":"RN","valor":"13%","v":13.3071,"cor":"#7A1F2B","dica":"<b>RN<\/b>pessoas parecidas: 13,3%<br>margem: de 8,8% a 17,6%<br>sem ajuste: 2,7%"},{"rotulo":"TO","valor":"11%","v":10.8593,"cor":"#B8C2CC","dica":"<b>TO<\/b>pessoas parecidas: 10,9%<br>margem: de 5,8% a 15,6%<br>sem ajuste: 2,8%"},{"rotulo":"RR","valor":"10%","v":9.8618,"cor":"#B8C2CC","dica":"<b>RR<\/b>pessoas parecidas: 9,9%<br>margem: de 4,7% a 14,7%<br>sem ajuste: -1,6%"},{"rotulo":"AM","valor":"9%","v":9.291,"cor":"#B8C2CC","dica":"<b>AM<\/b>pessoas parecidas: 9,3%<br>margem: de 5,7% a 12,8%<br>sem ajuste: -3,0%"},{"rotulo":"AP","valor":"4%","v":4.4375,"cor":"#B8C2CC","dica":"<b>AP<\/b>pessoas parecidas: 4,4%<br>margem: de -1,3% a 9,8%<br>sem ajuste: -6,2%"}]}],"perguntas":[["Por que comparar pessoas parecidas aumentou a diferença das mulheres?","Porque elas estudam mais: 33% têm superior completo, contra 20% dos homens. Só pelo estudo, deveriam ganhar mais. A conta simples esconde isso."],["O que é \"parecidas\"?","Mesma idade, estudo, cor, estado, zona, tipo de vínculo, setor e ocupação, entre mais de 400 ocupações do IBGE."],["O que sobra é discriminação?","Não dá para afirmar. O que sobra pode ser discriminação, mas também coisas que a pesquisa não mede, como anos na empresa ou interrupção de carreira. Por outro lado, chegar menos a uma ocupação que paga bem também pode ser efeito de discriminação, e aqui isso conta como explicado."],["O que explica a diferença entre negros e brancos?","Principalmente ocupação, estudo e o lugar onde moram. Cada um responde por 30%, 23% e 22% da diferença. O que nada disso explica é 18%."],["Que erro comum o projeto evita?","Ignorar o peso da amostra. O IBGE entrevista mais gente em estados pequenos. Sem o peso, a diferença das mulheres apareceria como 2,7%, e não 6,5%."],["Por que por hora?","As mulheres trabalham em média 37 horas pagas por semana, e os homens, 41. No mês, a diferença é de 21%, e parte dela é tempo."],["Quais são os limites?","A renda é a que a pessoa declara. Quem não tem renda do trabalho fica fora. Amarelos e indígenas ficaram fora por serem poucos na amostra. As médias são geométricas, que pesam menos os salários muito altos."]],"passos":[["Ler os microdados","533 mil pessoas em arquivo de largura fixa; 238 mil com renda do trabalho."],["Conferir com o IBGE","Antes de qualquer modelo, a média tem de bater com a publicada."],["Comparar em seis passos","Regressão ponderada do logaritmo da renda por hora, com uma característica a mais por vez."],["Separar as causas","Decomposição de Gelbach, prima da Oaxaca-Blinder, que não muda com a ordem dos passos."],["Medir a margem de erro","Respeita o sorteio por conjuntos de domicílios, e não trata cada pessoa como independente."]],"conferencia":[["Renda média contra o publicado","R$ 3.676, R$ 4.038 dos homens e R$ 3.197 das mulheres, iguais à tabela 5436"],["Margem de erro da média","coeficiente de variação de 0,7%, 0,8% e 0,7%, igual ao publicado"],["Margem do modelo com os pesos replicados do IBGE","0,43 pontos contra 0,44 para as mulheres, no modelo completo"],["Regressão refeita com outros dois pacotes","survey, em dois estados: mesmo coeficiente e margem; fixest, na base toda: mesmo coeficiente"],["Decomposição","as partes somam a diferença total"]],"arquivos":[["analise.R","Modelos, decomposição e margens","R"],["preparar.R, baixar.R","Buscam e leem os microdados","R"],["conferir.R","Margem com os 200 pesos replicados","R"],["dados/trabalhadores.csv.gz","238 mil trabalhadores, sem identificação","R"],["saida/","Resultados","Excel"],["tests/","Testes","testthat"]],"rodar":"Na pasta mesmotrabalho, no R: <code>install.packages(c(\"data.table\", \"jsonlite\", \"testthat\", \"survey\", \"fixest\"))<\/code>. Depois <code>Rscript analise.R<\/code> (um minuto) e <code>Rscript gerarpagina.R<\/code>. <code>Rscript tests/rodar.R<\/code> roda os testes.","fonte":"Fonte: IBGE, <a href=\"https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Trimestral/Microdados/\">microdados da PNAD Contínua<\/a>, 3º trimestre de 2026, e <a href=\"https://sidra.ibge.gov.br/tabela/5436\">tabela 5436<\/a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>

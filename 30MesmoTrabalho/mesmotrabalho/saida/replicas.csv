@@ -1,0 +1,5 @@
+grupo;conta;coef;coef no fixest;erro da amostra;erro das replicas
+mulher;sem ajuste;-0.06727;-0.06727;0.00405;0.0043
+mulher;ajustada;-0.1594;-0.1594;0.00443;0.00427
+negro;sem ajuste;-0.37676;-0.37676;0.00693;0.00713
+negro;ajustada;-0.06866;-0.06866;0.00402;0.0044

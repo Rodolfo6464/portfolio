@@ -1,0 +1,29 @@
+grupo;instrucao;tipo;diferenca;baixo;alto;n
+mulher;Sem instrução;sem ajuste;-0.1983;-7.074;7.1861;3750
+mulher;Sem instrução;ajustada;-8.6522;-17.3435;0.9531;3750
+mulher;Fundamental incompleto;sem ajuste;-14.4253;-16.0939;-12.7235;39443
+mulher;Fundamental incompleto;ajustada;-15.8453;-18.087;-13.5423;39443
+mulher;Fundamental completo;sem ajuste;-17.3038;-19.6352;-14.9047;13712
+mulher;Fundamental completo;ajustada;-12.5809;-15.8958;-9.1353;13712
+mulher;Médio incompleto;sem ajuste;-16.2845;-18.591;-13.9127;13352
+mulher;Médio incompleto;ajustada;-14.249;-17.1611;-11.2345;13352
+mulher;Médio completo;sem ajuste;-18.4034;-19.3371;-17.4588;81094
+mulher;Médio completo;ajustada;-14.8686;-16.1008;-13.6183;81094
+mulher;Superior incompleto;sem ajuste;-23.0356;-25.1391;-20.873;14827
+mulher;Superior incompleto;ajustada;-13.1568;-15.3838;-10.8712;14827
+mulher;Superior completo;sem ajuste;-23.2556;-24.569;-21.9194;55169
+mulher;Superior completo;ajustada;-15.1645;-16.5689;-13.7363;55169
+negro;Sem instrução;sem ajuste;-28.3509;-34.6524;-21.4418;3750
+negro;Sem instrução;ajustada;-7.3715;-13.3037;-1.0333;3750
+negro;Fundamental incompleto;sem ajuste;-17.2328;-19.0161;-15.4102;39443
+negro;Fundamental incompleto;ajustada;-5.0004;-6.8375;-3.1272;39443
+negro;Fundamental completo;sem ajuste;-15.9752;-18.3833;-13.496;13712
+negro;Fundamental completo;ajustada;-3.3753;-6.0903;-0.5819;13712
+negro;Médio incompleto;sem ajuste;-14.9494;-17.5615;-12.2546;13352
+negro;Médio incompleto;ajustada;-3.0961;-5.8492;-0.2624;13352
+negro;Médio completo;sem ajuste;-16.3593;-17.4695;-15.2342;81094
+negro;Médio completo;ajustada;-4.7719;-5.8191;-3.713;81094
+negro;Superior incompleto;sem ajuste;-13.4868;-15.9889;-10.9102;14827
+negro;Superior incompleto;ajustada;-6.2343;-8.5638;-3.8455;14827
+negro;Superior completo;sem ajuste;-24.4189;-26.0385;-22.7638;55169
+negro;Superior completo;ajustada;-11.2337;-12.7541;-9.6867;55169
