@@ -1,0 +1,6 @@
+/// Pasta onde estão dFundo.csv, fMensal.csv e fCDI.csv, com a barra no final
+expression Pasta = "C:\ProjetosNovos\13RaioXFundos\raioxfundos\dados\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 6bca10fe-736e-5abb-9472-39c935193e8a
+
+	annotation PBI_ResultType = Text
+

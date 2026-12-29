@@ -1,0 +1,12 @@
+relationship fMensal_dFundo
+	fromColumn: fMensal.IdFundo
+	toColumn: dFundo.IdFundo
+
+relationship fMensal_dCalendario
+	fromColumn: fMensal.Data
+	toColumn: dCalendario.Data
+
+relationship fCDI_dCalendario
+	fromColumn: fCDI.Data
+	toColumn: dCalendario.Data
+

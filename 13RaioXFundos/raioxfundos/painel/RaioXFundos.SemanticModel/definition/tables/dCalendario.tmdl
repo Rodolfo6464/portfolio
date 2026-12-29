@@ -1,0 +1,67 @@
+/// Calendário diário de 2025 e 2026
+table dCalendario
+	lineageTag: 07db71f1-fefa-5163-9d8a-53c7874d9871
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: af1f6dac-8bd0-5494-88c2-0aba0c32aa2d
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c7aa4f5-f33a-5624-9030-9c065586e83a
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column MesNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c8390a20-19fe-5c8f-aa65-95cdc71143fa
+		summarizeBy: none
+		sourceColumn: MesNumero
+
+	column Mes
+		dataType: string
+		lineageTag: aaffe19d-f21f-51d3-a4ab-42629bb4ab26
+		summarizeBy: none
+		sourceColumn: Mes
+		sortByColumn: MesNumero
+
+	column AnoMesNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f0753933-72b0-574f-b295-fdcf1ee78122
+		summarizeBy: none
+		sourceColumn: AnoMesNumero
+
+	column AnoMes
+		dataType: string
+		lineageTag: 5be96be6-323c-5570-820b-7fad6a175f30
+		summarizeBy: none
+		sourceColumn: AnoMes
+		sortByColumn: AnoMesNumero
+
+	partition dCalendario = m
+		mode: import
+		source =
+				let
+				    Dias = List.Dates(#date(2025, 1, 1), Duration.Days(#date(2026, 12, 31) - #date(2025, 1, 1)) + 1, #duration(1, 0, 0, 0)),
+				    Tabela = Table.FromList(Dias, Splitter.SplitByNothing(), {"Data"}),
+				    Ano = Table.AddColumn(Tabela, "Ano", each Date.Year([Data])),
+				    MesNumero = Table.AddColumn(Ano, "MesNumero", each Date.Month([Data])),
+				    Mes = Table.AddColumn(MesNumero, "Mes", each Text.Start(Date.MonthName([Data], "pt-BR"), 3)),
+				    AnoMesNumero = Table.AddColumn(Mes, "AnoMesNumero", each [Ano] * 100 + [MesNumero]),
+				    AnoMes = Table.AddColumn(AnoMesNumero, "AnoMes", each [Mes] & "/" & Text.End(Text.From([Ano]), 2)),
+				    Tipos = Table.TransformColumnTypes(AnoMes, {{"Data", type date}, {"Ano", Int64.Type}, {"MesNumero", Int64.Type}, {"Mes", type text}, {"AnoMesNumero", Int64.Type}, {"AnoMes", type text}})
+				in
+				    Tipos
+

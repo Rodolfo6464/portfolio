@@ -1,0 +1,113 @@
+/// Fundos abertos ao público geral em 31/12/2024, com pelo menos R$ 10 milhões e 100 cotistas
+table dFundo
+	lineageTag: a3dcf1f1-dfd9-5015-a76e-6edb59451345
+
+	column IdFundo
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 88857c92-fb03-5356-86a5-81a30a0acb29
+		summarizeBy: none
+		sourceColumn: IdFundo
+
+	column CNPJ
+		dataType: string
+		lineageTag: 1c96a36f-ac95-53c9-921b-ea4caedf219e
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+	column Fundo
+		dataType: string
+		lineageTag: c4eb1576-d00d-5e7f-a8a2-3780317c0b84
+		summarizeBy: none
+		sourceColumn: Fundo
+
+	column Categoria
+		dataType: string
+		lineageTag: 2d5fcb27-82c0-513c-a350-63dccc7e70d9
+		summarizeBy: none
+		sourceColumn: Categoria
+
+	column Anbima
+		dataType: string
+		lineageTag: 924df7ea-0830-5a47-9542-3f339f73d08a
+		summarizeBy: none
+		sourceColumn: Anbima
+
+	/// Taxa de administração, em % ao ano, no extrato vigente em 31/12/2024
+	column TaxaAdm
+		dataType: double
+		formatString: 0.00
+		lineageTag: f9ce8319-2c59-51dd-8035-75d467080847
+		summarizeBy: none
+		sourceColumn: TaxaAdm
+
+	column FaixaTaxa
+		dataType: string
+		lineageTag: 5bf35ff0-0220-5441-a920-b315e0751a9b
+		summarizeBy: none
+		sourceColumn: FaixaTaxa
+
+	column TaxaPerformance
+		dataType: string
+		lineageTag: a8057de6-de3e-5324-9027-1c1a36632669
+		summarizeBy: none
+		sourceColumn: TaxaPerformance
+
+	/// Encerrado: parou de publicar cota antes de 30/11/2026
+	column Situacao
+		dataType: string
+		lineageTag: ac18c79d-9d39-5595-83f2-71b19fcdce43
+		summarizeBy: none
+		sourceColumn: Situacao
+
+	column UltimaCota
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 9c80eeaf-65c4-5035-a3f9-11c71bd2f3b9
+		summarizeBy: none
+		sourceColumn: UltimaCota
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PatrimonioInicial
+		dataType: double
+		formatString: #,0
+		lineageTag: 4776bd57-95e3-5e56-895d-fd8cad5153cf
+		summarizeBy: none
+		sourceColumn: PatrimonioInicial
+
+	column CotistasInicial
+		dataType: int64
+		formatString: #,0
+		lineageTag: d582fe1d-a226-580f-97c5-6b93e654fb91
+		summarizeBy: none
+		sourceColumn: CotistasInicial
+
+	/// Desvio padrão anualizado dos retornos diários
+	column Volatilidade
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 68804be9-f211-517f-b1a4-af6fedac1181
+		summarizeBy: none
+		sourceColumn: Volatilidade
+
+	/// Maior queda desde um pico, com cotas diárias
+	column PiorQueda
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 2a587849-2734-5f05-8d1d-0d944c819957
+		summarizeBy: none
+		sourceColumn: PiorQueda
+
+	partition dFundo = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "dFundo.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdFundo", Int64.Type}, {"CNPJ", type text}, {"Fundo", type text}, {"Categoria", type text}, {"Anbima", type text}, {"TaxaAdm", type number}, {"FaixaTaxa", type text}, {"TaxaPerformance", type text}, {"Situacao", type text}, {"UltimaCota", type date}, {"PatrimonioInicial", type number}, {"CotistasInicial", Int64.Type}, {"Volatilidade", type number}, {"PiorQueda", type number}}, "en-US")
+				in
+				    Tipos
+

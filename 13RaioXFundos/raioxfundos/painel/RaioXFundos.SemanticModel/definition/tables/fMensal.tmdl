@@ -1,0 +1,74 @@
+/// Uma linha por fundo e mês: fator de retorno da cota e do CDI nos mesmos dias
+table fMensal
+	lineageTag: 2d59dab2-66e9-5736-b2fb-a6584a7c6848
+
+	column IdFundo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4080f198-cf81-5166-9e79-919fa13d7596
+		summarizeBy: none
+		sourceColumn: IdFundo
+
+	column Data
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: aac61b0c-5773-5c59-a7b6-f7a46f9611d1
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Fator
+		dataType: double
+		isHidden
+		lineageTag: 51ad3ea6-c7e5-5023-bbb7-51926775a266
+		summarizeBy: none
+		sourceColumn: Fator
+
+	column FatorCDI
+		dataType: double
+		isHidden
+		lineageTag: e50d3ea2-e758-5942-a52f-162cfb9f6eb5
+		summarizeBy: none
+		sourceColumn: FatorCDI
+
+	column Patrimonio
+		dataType: double
+		isHidden
+		lineageTag: 5458dafb-fed1-583c-a8d3-d5ebcb176841
+		summarizeBy: none
+		sourceColumn: Patrimonio
+
+	column Captacao
+		dataType: double
+		isHidden
+		lineageTag: e6054eec-7c75-5439-87ba-0ce09c760e91
+		summarizeBy: none
+		sourceColumn: Captacao
+
+	column Resgate
+		dataType: double
+		isHidden
+		lineageTag: d371684c-ea37-5db7-b663-31d396dbc816
+		summarizeBy: none
+		sourceColumn: Resgate
+
+	column Cotistas
+		dataType: int64
+		isHidden
+		lineageTag: 89a4a94b-5ce5-5f48-a6fa-cf145f57ec30
+		summarizeBy: none
+		sourceColumn: Cotistas
+
+	partition fMensal = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "fMensal.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdFundo", Int64.Type}, {"Data", type date}, {"Fator", type number}, {"FatorCDI", type number}, {"Patrimonio", type number}, {"Captacao", type number}, {"Resgate", type number}, {"Cotistas", Int64.Type}}, "en-US")
+				in
+				    Tipos
+

@@ -1,0 +1,127 @@
+/// Medidas do painel
+table Medidas
+	lineageTag: e104aec5-6d9f-5fc2-a376-4a2397c364fe
+
+	/// Fundos com cota no período
+	measure 'Fundos' = DISTINCTCOUNT ( fMensal[IdFundo] )
+		formatString: #,0
+		displayFolder: Contagem
+		lineageTag: 2d562a8d-5f94-596e-9b9c-666735636a6a
+
+	/// Compara cada fundo com o CDI dos mesmos dias em que ele teve cota
+	measure 'Fundos acima do CDI' =
+			SUMX (
+			    VALUES ( fMensal[IdFundo] ),
+			    VAR FatorFundo = CALCULATE ( PRODUCT ( fMensal[Fator] ) )
+			    VAR FatorCDI = CALCULATE ( PRODUCT ( fMensal[FatorCDI] ) )
+			    RETURN
+			        IF ( FatorFundo > FatorCDI, 1, 0 )
+			)
+		formatString: #,0
+		displayFolder: Contagem
+		lineageTag: f77837dd-341c-5a00-9210-b03a73b81dd9
+
+	/// Parte dos fundos que rendeu mais que o CDI
+	measure '% acima do CDI' = DIVIDE ( [Fundos acima do CDI], [Fundos] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: 07fca22b-848f-5ab9-ae96-624e1abbca0c
+
+	/// Retorno do fundo do meio. Com um fundo só, é o retorno dele
+	measure 'Retorno mediano' =
+			VAR Mediana =
+			    MEDIANX ( VALUES ( fMensal[IdFundo] ), CALCULATE ( PRODUCT ( fMensal[Fator] ) ) )
+			RETURN
+			    IF ( NOT ISBLANK ( Mediana ), Mediana - 1 )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: 32d93fa5-06c3-577f-9056-8fd2f9143545
+
+	/// Quanto o fundo do meio rendeu acima ou abaixo do CDI
+	measure 'Diferença para o CDI' =
+			VAR Mediana =
+			    MEDIANX (
+			        VALUES ( fMensal[IdFundo] ),
+			        DIVIDE ( CALCULATE ( PRODUCT ( fMensal[Fator] ) ), CALCULATE ( PRODUCT ( fMensal[FatorCDI] ) ) )
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( Mediana ), Mediana - 1 )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: a57e282d-089b-5bbb-ae77-fb35a24345af
+
+	/// CDI acumulado nos meses escolhidos
+	measure 'CDI do período' =
+			VAR Produto = PRODUCT ( fCDI[Fator] )
+			RETURN
+			    IF ( NOT ISBLANK ( Produto ), Produto - 1 )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: 843273fc-7cd2-51cc-8487-f46378da3a09
+
+	/// Do início do período escolhido até o mês do gráfico
+	measure 'Retorno mediano acumulado' =
+			VAR Fim = MAX ( fCDI[Data] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Fim ),
+			        CALCULATE ( [Retorno mediano], FILTER ( ALLSELECTED ( dCalendario ), dCalendario[Data] <= Fim ) )
+			    )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: bd9a9e54-d600-5c70-93d9-a34fed1a026c
+
+	/// Do início do período escolhido até o mês do gráfico
+	measure 'CDI acumulado' =
+			VAR Fim = MAX ( fCDI[Data] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Fim ),
+			        CALCULATE ( [CDI do período], FILTER ( ALLSELECTED ( dCalendario ), dCalendario[Data] <= Fim ) )
+			    )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: 48c6055c-146c-5e76-8424-3e44f03265c1
+
+	/// Patrimônio no último mês escolhido
+	measure 'Patrimônio (R$ bi)' =
+			VAR Fim = MAX ( fCDI[Data] )
+			RETURN
+			    DIVIDE ( CALCULATE ( SUM ( fMensal[Patrimonio] ), dCalendario[Data] = Fim ), 1000000000 )
+		formatString: #,0.0
+		displayFolder: Dinheiro
+		lineageTag: 99d6ad65-1b24-5352-863f-619130807d93
+
+	/// Aplicações menos resgates
+	measure 'Captação líquida (R$ bi)' = DIVIDE ( SUM ( fMensal[Captacao] ) - SUM ( fMensal[Resgate] ), 1000000000 )
+		formatString: #,0.0;-#,0.0;0.0
+		displayFolder: Dinheiro
+		lineageTag: 1284c423-d8c7-543d-8137-9bf1b3986647
+
+	/// Desvio padrão anualizado dos retornos diários. Com um fundo só, é o dele
+	measure 'Volatilidade média' = AVERAGE ( dFundo[Volatilidade] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Retorno
+		lineageTag: eff76fa3-6295-5518-8565-2f72ecf80635
+
+	/// Média simples da taxa de administração, em % ao ano
+	measure 'Taxa média' = AVERAGE ( dFundo[TaxaAdm] )
+		formatString: 0.00
+		displayFolder: Contagem
+		lineageTag: 1ae9ca7a-27fd-551a-ba1c-084d9e42203a
+
+	column Vazia
+		dataType: string
+		isHidden
+		lineageTag: c705f091-6437-51a7-b7f6-635760058fd6
+		summarizeBy: none
+		sourceColumn: Vazia
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Vazia = text], {})
+				in
+				    Fonte
+

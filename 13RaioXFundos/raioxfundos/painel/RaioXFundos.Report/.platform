@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "RaioXFundos"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ce899811-aed3-5af9-b513-9cb8b8e77a25"
+  }
+}
