@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horas sem luz · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Horas sem luz</h1>
+<p class="lede">Refiz do zero, em SQL, o indicador oficial de falta de energia a partir de 18,9 milhões de registros da ANEEL. O cálculo bate com o oficial e mostra o que ele não conta.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  return {barras, divergentes, colunas, linhas, esc, br, pct};
+})();
+
+const S = {"titulo": "Horas sem luz", "resumo": "Refiz do zero, em SQL, o indicador oficial de falta de energia a partir de 18,9 milhões de registros da ANEEL. O cálculo bate com o oficial e mostra o que ele não conta.", "kpis": [["9,2 h", "sem luz por consumidor em 2025 na regra do indicador (oficial: 9,3)"], ["17,1 h", "somando emergências, dias críticos e causas externas"], ["99,2%", "dos conjuntos e meses de 2025 iguais ao oficial, com até 3 minutos de diferença"], ["2x", "é quanto o resultado de 2025 dobraria sem tirar as linhas repetidas"]], "graficos": [{"tipo": "colunas", "titulo": "O consumidor médio ficou 17,1 horas sem luz em 2025, e 7,9 delas não entram no indicador", "sub": "Horas por consumidor no ano, por motivo registrado pela distribuidora.", "pilha": true, "legenda": [["conta no DEC", "#7A1F2B"], ["situação de emergência", "#C98A93"], ["dia crítico", "#B8C2CC"], ["origem externa", "#7C8B99"]], "rotulos": ["2024", "2025"], "max": 22, "grade": [0, 5, 10, 15, 20], "fmt": {"suf": " h"}, "series": [{"cor": "#7A1F2B", "v": [10.19, 9.23]}, {"cor": "#C98A93", "v": [7.98, 5.86]}, {"cor": "#B8C2CC", "v": [2.06, 1.68]}, {"cor": "#7C8B99", "v": [0.33, 0.35]}], "dicas": ["<b>2024: 20,56 horas</b>conta no DEC: 10,19<br>emergência: 7,98<br>dia crítico: 2,06<br>origem externa: 0,33", "<b>2025: 17,12 horas</b>conta no DEC: 9,23<br>emergência: 5,86<br>dia crítico: 1,68<br>origem externa: 0,35"]}, {"tipo": "barras", "titulo": "Entre as grandes, CEEE-D teve o maior tempo real sem luz em 2025", "sub": "Distribuidoras com mais de 1 milhão de consumidores. Horas por consumidor: o que conta no indicador e o total.", "legenda": [["conta no DEC", "#C98A93"], ["total sem luz", "#7A1F2B"]], "linhas": [{"rotulo": "CEEE-D", "valor": "42,6 h", "barras": [{"v": 9.84, "cor": "#C98A93"}, {"v": 42.6, "cor": "#7A1F2B"}], "dica": "<b>CEEE-D</b>conta no DEC: 9,84 h<br>total sem luz: 42,60 h<br>posição entre as 52: 38ª pelo DEC, 51ª pelo total (1ª é a melhor)<br>2,0 milhões de consumidores"}, {"rotulo": "EQUATORIAL PI", "valor": "31,2 h", "barras": [{"v": 17.38, "cor": "#C98A93"}, {"v": 31.25, "cor": "#7A1F2B"}], "dica": "<b>EQUATORIAL PI</b>conta no DEC: 17,38 h<br>total sem luz: 31,25 h<br>posição entre as 52: 47ª pelo DEC, 49ª pelo total (1ª é a melhor)<br>1,5 milhões de consumidores"}, {"rotulo": "EQUATORIAL PA", "valor": "28,7 h", "barras": [{"v": 15.84, "cor": "#C98A93"}, {"v": 28.69, "cor": "#7A1F2B"}], "dica": "<b>EQUATORIAL PA</b>conta no DEC: 15,84 h<br>total sem luz: 28,69 h<br>posição entre as 52: 45ª pelo DEC, 47ª pelo total (1ª é a melhor)<br>3,0 milhões de consumidores"}, {"rotulo": "EQUATORIAL MA", "valor": "22,0 h", "barras": [{"v": 13.2, "cor": "#C98A93"}, {"v": 22.02, "cor": "#7A1F2B"}], "dica": "<b>EQUATORIAL MA</b>conta no DEC: 13,20 h<br>total sem luz: 22,02 h<br>posição entre as 52: 41ª pelo DEC, 44ª pelo total (1ª é a melhor)<br>2,8 milhões de consumidores"}, {"rotulo": "EMS", "valor": "21,9 h", "barras": [{"v": 9.12, "cor": "#C98A93"}, {"v": 21.93, "cor": "#7A1F2B"}], "dica": "<b>EMS</b>conta no DEC: 9,12 h<br>total sem luz: 21,93 h<br>posição entre as 52: 34ª pelo DEC, 43ª pelo total (1ª é a melhor)<br>1,1 milhões de consumidores"}, {"rotulo": "ELETROPAULO", "valor": "21,2 h", "barras": [{"v": 6.83, "cor": "#C98A93"}, {"v": 21.18, "cor": "#7A1F2B"}], "dica": "<b>ELETROPAULO</b>conta no DEC: 6,83 h<br>total sem luz: 21,18 h<br>posição entre as 52: 21ª pelo DEC, 41ª pelo total (1ª é a melhor)<br>8,0 milhões de consumidores"}, {"rotulo": "EQUATORIAL AL", "valor": "20,3 h", "barras": [{"v": 13.86, "cor": "#C98A93"}, {"v": 20.31, "cor": "#7A1F2B"}], "dica": "<b>EQUATORIAL AL</b>conta no DEC: 13,86 h<br>total sem luz: 20,31 h<br>posição entre as 52: 42ª pelo DEC, 39ª pelo total (1ª é a melhor)<br>1,4 milhões de consumidores"}, {"rotulo": "COELBA", "valor": "20,1 h", "barras": [{"v": 9.39, "cor": "#C98A93"}, {"v": 20.11, "cor": "#7A1F2B"}], "dica": "<b>COELBA</b>conta no DEC: 9,39 h<br>total sem luz: 20,11 h<br>posição entre as 52: 37ª pelo DEC, 38ª pelo total (1ª é a melhor)<br>6,2 milhões de consumidores"}, {"rotulo": "EQUATORIAL GO", "valor": "19,1 h", "barras": [{"v": 12.66, "cor": "#C98A93"}, {"v": 19.07, "cor": "#7A1F2B"}], "dica": "<b>EQUATORIAL GO</b>conta no DEC: 12,66 h<br>total sem luz: 19,07 h<br>posição entre as 52: 40ª pelo DEC, 37ª pelo total (1ª é a melhor)<br>3,5 milhões de consumidores"}, {"rotulo": "EMT", "valor": "18,7 h", "barras": [{"v": 14.5, "cor": "#C98A93"}, {"v": 18.67, "cor": "#7A1F2B"}], "dica": "<b>EMT</b>conta no DEC: 14,50 h<br>total sem luz: 18,67 h<br>posição entre as 52: 43ª pelo DEC, 36ª pelo total (1ª é a melhor)<br>1,7 milhões de consumidores"}, {"rotulo": "ENEL RJ", "valor": "18,6 h", "barras": [{"v": 7.45, "cor": "#C98A93"}, {"v": 18.64, "cor": "#7A1F2B"}], "dica": "<b>ENEL RJ</b>conta no DEC: 7,45 h<br>total sem luz: 18,64 h<br>posição entre as 52: 23ª pelo DEC, 35ª pelo total (1ª é a melhor)<br>2,7 milhões de consumidores"}, {"rotulo": "COPEL-DIS", "valor": "17,0 h", "barras": [{"v": 6.58, "cor": "#C98A93"}, {"v": 16.99, "cor": "#7A1F2B"}], "dica": "<b>COPEL-DIS</b>conta no DEC: 6,58 h<br>total sem luz: 16,99 h<br>posição entre as 52: 20ª pelo DEC, 34ª pelo total (1ª é a melhor)<br>5,2 milhões de consumidores"}, {"rotulo": "Neoenergia PE", "valor": "16,1 h", "barras": [{"v": 10.36, "cor": "#C98A93"}, {"v": 16.1, "cor": "#7A1F2B"}], "dica": "<b>Neoenergia PE</b>conta no DEC: 10,36 h<br>total sem luz: 16,10 h<br>posição entre as 52: 39ª pelo DEC, 32ª pelo total (1ª é a melhor)<br>3,8 milhões de consumidores"}, {"rotulo": "ENEL CE", "valor": "15,9 h", "barras": [{"v": 8.65, "cor": "#C98A93"}, {"v": 15.93, "cor": "#7A1F2B"}], "dica": "<b>ENEL CE</b>conta no DEC: 8,65 h<br>total sem luz: 15,93 h<br>posição entre as 52: 28ª pelo DEC, 31ª pelo total (1ª é a melhor)<br>3,8 milhões de consumidores"}, {"rotulo": "ELEKTRO", "valor": "14,7 h", "barras": [{"v": 6.15, "cor": "#C98A93"}, {"v": 14.71, "cor": "#7A1F2B"}], "dica": "<b>ELEKTRO</b>conta no DEC: 6,15 h<br>total sem luz: 14,71 h<br>posição entre as 52: 18ª pelo DEC, 29ª pelo total (1ª é a melhor)<br>3,0 milhões de consumidores"}]}, {"tipo": "linhas", "titulo": "O que fica fora da conta varia com os temporais; o indicador quase não se mexe", "sub": "Horas por consumidor em cada mês, no Brasil.", "legenda": [["conta no DEC", "#C98A93"], ["fora da conta", "#7A1F2B"]], "rotulos": ["jan 24", "fev 24", "mar 24", "abr 24", "mai 24", "jun 24", "jul 24", "ago 24", "set 24", "out 24", "nov 24", "dez 24", "jan 25", "fev 25", "mar 25", "abr 25", "mai 25", "jun 25", "jul 25", "ago 25", "set 25", "out 25", "nov 25", "dez 25"], "ymin": 0, "ymax": 2, "passo": 0.5, "fmt": {"c": 1, "suf": " h"}, "series": [{"cor": "#C98A93", "v": [1.046, 0.955, 1.014, 0.824, 0.788, 0.694, 0.724, 0.767, 0.818, 0.893, 0.83, 0.838, 0.903, 0.812, 0.826, 0.804, 0.732, 0.675, 0.644, 0.699, 0.721, 0.783, 0.73, 0.904]}, {"cor": "#7A1F2B", "v": [1.727, 1.005, 1.202, 0.663, 1.326, 0.174, 0.115, 0.254, 0.531, 1.883, 0.438, 1.057, 1.159, 0.626, 0.55, 0.43, 0.329, 0.249, 0.434, 0.242, 0.768, 0.551, 0.806, 1.736]}], "dicas": ["<b>jan de 2024</b>conta no DEC: 1,05 h<br>fora da conta: 1,73 h", "<b>fev de 2024</b>conta no DEC: 0,95 h<br>fora da conta: 1,00 h", "<b>mar de 2024</b>conta no DEC: 1,01 h<br>fora da conta: 1,20 h", "<b>abr de 2024</b>conta no DEC: 0,82 h<br>fora da conta: 0,66 h", "<b>mai de 2024</b>conta no DEC: 0,79 h<br>fora da conta: 1,33 h", "<b>jun de 2024</b>conta no DEC: 0,69 h<br>fora da conta: 0,17 h", "<b>jul de 2024</b>conta no DEC: 0,72 h<br>fora da conta: 0,12 h", "<b>ago de 2024</b>conta no DEC: 0,77 h<br>fora da conta: 0,25 h", "<b>set de 2024</b>conta no DEC: 0,82 h<br>fora da conta: 0,53 h", "<b>out de 2024</b>conta no DEC: 0,89 h<br>fora da conta: 1,88 h", "<b>nov de 2024</b>conta no DEC: 0,83 h<br>fora da conta: 0,44 h", "<b>dez de 2024</b>conta no DEC: 0,84 h<br>fora da conta: 1,06 h", "<b>jan de 2025</b>conta no DEC: 0,90 h<br>fora da conta: 1,16 h", "<b>fev de 2025</b>conta no DEC: 0,81 h<br>fora da conta: 0,63 h", "<b>mar de 2025</b>conta no DEC: 0,83 h<br>fora da conta: 0,55 h", "<b>abr de 2025</b>conta no DEC: 0,80 h<br>fora da conta: 0,43 h", "<b>mai de 2025</b>conta no DEC: 0,73 h<br>fora da conta: 0,33 h", "<b>jun de 2025</b>conta no DEC: 0,68 h<br>fora da conta: 0,25 h", "<b>jul de 2025</b>conta no DEC: 0,64 h<br>fora da conta: 0,43 h", "<b>ago de 2025</b>conta no DEC: 0,70 h<br>fora da conta: 0,24 h", "<b>set de 2025</b>conta no DEC: 0,72 h<br>fora da conta: 0,77 h", "<b>out de 2025</b>conta no DEC: 0,78 h<br>fora da conta: 0,55 h", "<b>nov de 2025</b>conta no DEC: 0,73 h<br>fora da conta: 0,81 h", "<b>dez de 2025</b>conta no DEC: 0,90 h<br>fora da conta: 1,74 h"]}, {"tipo": "barras", "titulo": "Árvore, vento e falha de equipamento somam 58% das horas sem luz de 2025", "sub": "Parte do total de horas, já com as grafias diferentes da mesma causa unificadas.", "linhas": [{"rotulo": "Árvore ou vegetação", "valor": "19,6%", "v": 19.6, "cor": "#7A1F2B", "dica": "<b>Árvore ou vegetação</b>308 milhões de horas de consumidor<br>880.417 registros"}, {"rotulo": "Vento", "valor": "19,5%", "v": 19.5, "cor": "#7A1F2B", "dica": "<b>Vento</b>307 milhões de horas de consumidor<br>803.047 registros"}, {"rotulo": "Falha de material ou equipamento", "valor": "19,2%", "v": 19.2, "cor": "#7A1F2B", "dica": "<b>Falha de material ou equipamento</b>302 milhões de horas de consumidor<br>3.533.850 registros"}, {"rotulo": "Raio", "valor": "9,1%", "v": 9.1, "cor": "#B8C2CC", "dica": "<b>Raio</b>143 milhões de horas de consumidor<br>648.422 registros"}, {"rotulo": "Causa não identificada", "valor": "6,2%", "v": 6.2, "cor": "#B8C2CC", "dica": "<b>Causa não identificada</b>97 milhões de horas de consumidor<br>466.754 registros"}, {"rotulo": "Animais", "valor": "3,4%", "v": 3.4, "cor": "#B8C2CC", "dica": "<b>Animais</b>54 milhões de horas de consumidor<br>369.393 registros"}, {"rotulo": "Não classificada", "valor": "3,4%", "v": 3.4, "cor": "#B8C2CC", "dica": "<b>Não classificada</b>53 milhões de horas de consumidor<br>269.557 registros"}, {"rotulo": "Manutenção emergencial", "valor": "2,2%", "v": 2.2, "cor": "#B8C2CC", "dica": "<b>Manutenção emergencial</b>34 milhões de horas de consumidor<br>185.667 registros"}, {"rotulo": "Objeto na rede", "valor": "2,1%", "v": 2.1, "cor": "#B8C2CC", "dica": "<b>Objeto na rede</b>34 milhões de horas de consumidor<br>134.663 registros"}, {"rotulo": "Obra de melhoria", "valor": "2,0%", "v": 2.0, "cor": "#B8C2CC", "dica": "<b>Obra de melhoria</b>32 milhões de horas de consumidor<br>120.938 registros"}]}, {"tipo": "tabela", "titulo": "No Rio Grande do Norte, Serra Vermelha foi o conjunto com mais horas sem luz em 2025", "sub": "Dez conjuntos da Cosern com maior tempo total. O limite da ANEEL vale para o DEC, não para o total.", "cab": ["Conjunto", "Consumidores", "DEC (h)", "Limite (h)", "Total sem luz (h)"], "linhas": [["Serra Vermelha", "20.700", "13,3", "14", "13,7"], ["Cboa Cica", "29.535", "9,7", "11", "12,8"], ["São J Mipibu", "28.827", "10,0", "12", "12,4"], ["Santo Antonio", "16.205", "10,2", "15", "11,8"], ["Brejinho", "27.249", "9,8", "13", "10,8"], ["Lagoa Danta", "16.905", "10,7", "15", "10,7"], ["Goianinha", "35.235", "9,0", "10", "10,4"], ["Alm Afonso", "25.551", "8,8", "10", "10,4"], ["Tangara", "12.278", "9,6", "15", "10,1"], ["Eloi Souza", "16.225", "9,6", "13", "9,9"]]}], "perguntas": [["O que é o DEC?", "É o número de horas que cada consumidor ficou sem energia, em média. Soma-se consumidores atingidos vezes horas e divide-se pelo total de consumidores do conjunto elétrico. Só contam interrupções de 3 minutos ou mais."], ["A distribuidora está escondendo horas?", "Não. A regra da ANEEL permite separar emergências e dias críticos, e a própria ANEEL publica essas parcelas. O ponto é outro: quem olha só o DEC vê 9,2 horas, e o consumidor viveu 17,1."], ["Qual foi o erro na base oficial?", "O arquivo de 2025 traz 19,4 milhões de linhas, mas só 9,7 milhões são diferentes: todas aparecem em número par. Conferi no Parquet e no ZIP, e os dois vêm assim. O de 2024 não tem esse problema."], ["Onde o cálculo não bate?", "Em 9 meses de distribuidoras que têm DEC publicado e nenhum registro no arquivo, como Copel em junho e Enel RJ em novembro de 2025. Por isso o total dessas duas está subestimado. Sobram diferenças pontuais, como na Cooperaliança."], ["Quantos conjuntos passam do limite?", "Pelo DEC, 25,8% dos 3.093 conjuntos passaram do limite em 2025. Pelo tempo total seriam 76,3%, mas o limite não foi feito para essa conta: serve só de comparação."], ["As faltas são muitas ou poucas grandes?", "Poucas grandes. O 1% maior das interrupções responde por 35,9% das horas, e os 10% maiores, por 80,6%."], ["Como está o Rio Grande do Norte?", "Em 2025 a Cosern teve 6,1 horas pelo DEC e 6,9 no total, a 10ª melhor entre as 52 distribuidoras do arquivo. Nenhum dos 59 conjuntos passou do limite no ano."]], "passos": [["Ler e desconfiar", "O primeiro SQL conta as cópias de cada linha antes de qualquer soma. Foi assim que a duplicação de 2025 apareceu."], ["Limpar", "Duração em horas, corte de 3 minutos, motivo agrupado e causa padronizada: a mesma causa vem escrita com ponto e vírgula, hífen ou barra, com e sem acento."], ["Refazer o indicador", "Consumidores vezes horas, por conjunto e mês, dividido pelos consumidores do conjunto."], ["Comparar com o oficial", "Diferença por conjunto e mês, lista das distribuidoras que divergem e dos meses que faltam no arquivo."], ["Analisar", "Funções de janela para posição, concentração e causas; limite da ANEEL por conjunto."]], "conferencia": [["DEC do Brasil em 2024", "10,24 h na base, igual às <a href=\"https://www.folhape.com.br/economia/consumidores-ficaram-em-media-1024-horas-sem-energia-no-ano-de/401915/\">10,24 h divulgadas pela ANEEL</a>; 10,19 h refeito"], ["DEC do Brasil em 2025", "9,30 h na base, igual às <a href=\"https://mercadoeconsumo.com.br/15/04/2026/economia/consumidores-ficaram-93-horas-em-media-sem-energia-em-2025-diz-aneel/amp/\">9,3 h divulgadas pela ANEEL</a>; 9,23 h refeito"], ["Diferença de 2025 sem os meses que faltam", "0,10% no total de 36.829 conjuntos e meses"], ["Mesmo cálculo refeito em Polars", "igual ao SQL na amostra do Rio Grande do Norte, em teste automatizado"]], "arquivos": [["sql/", "Os cinco arquivos SQL, em ordem", "Qualquer editor"], ["rodar.py", "Executa o SQL no DuckDB", "Python"], ["baixar.py", "Baixa a base completa da ANEEL (780 MB)", "Python"], ["dados/amostra/", "Base do Rio Grande do Norte, pronta para rodar", "DuckDB ou Python"], ["saida/brasil/", "Resultados do Brasil", "Excel"], ["tests/", "Seis testes", "pytest"]], "rodar": "Na pasta horassemluz: <code>pip install -r requirements.txt</code> e <code>python rodar.py</code> roda a amostra do RN em segundos. Para o Brasil: <code>python baixar.py</code> e <code>python rodar.py completo</code>. <code>python -m pytest -q</code> roda os testes.", "fonte": "Fonte: ANEEL, <a href=\"https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao\">interrupções</a> e <a href=\"https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec\">indicadores de continuidade</a>, arquivos de novembro e dezembro de 2026."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
