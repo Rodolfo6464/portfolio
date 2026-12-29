@@ -1,0 +1,9 @@
+polars>=1.0
+lightgbm>=4.0
+numpy
+streamlit>=1.50
+altair>=5
+duckdb>=1.1
+pytest
+nbclient
+ipykernel

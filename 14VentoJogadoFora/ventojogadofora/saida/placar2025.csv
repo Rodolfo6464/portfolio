@@ -1,0 +1,5 @@
+metodo;erro por usina (MWh por dia);erro sobre o corte (%);erro no total do RN (GWh por dia);vies (%)
+Igual a ontem;207.366;51.549;8.788;-0.265
+Média de 7 dias;229.313;57.004;10.443;-0.411
+Média de 28 dias;240.522;59.791;11.088;-2.820
+LightGBM;195.309;48.552;8.418;-17.212

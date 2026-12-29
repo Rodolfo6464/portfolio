@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O vento jogado fora · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>O vento jogado fora</h1>
+<p class="lede">Quanto cada usina eólica do Rio Grande do Norte deixou de gerar por ordem do operador do sistema. Em 2026, até 27 de dezembro, foram 9,4 TWh: 26% do que o vento permitia.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  return {barras, divergentes, colunas, linhas, esc, br, pct};
+})();
+
+const S = {"titulo": "O vento jogado fora", "resumo": "Quanto cada usina eólica do Rio Grande do Norte deixou de gerar por ordem do operador do sistema. Em 2026, até 27 de dezembro, foram 9,4 TWh: 26% do que o vento permitia.", "kpis": [["26%", "da energia eólica possível do RN foi cortada em 2026"], ["5% a 52%", "é a diferença entre a usina menos e a mais cortada"], ["41%", "do corte vem de linhas que saem de uma só subestação"], ["R$ 1,6 bi", "é o valor do corte de 2025 e 2026 pelo custo marginal do sistema"]], "graficos": [{"tipo": "linhas", "titulo": "A perda saiu de quase zero em 2022 e passou de 40% nos piores meses", "sub": "Parte da energia possível das eólicas do RN que foi cortada em cada mês, desde 2022.", "rotulos": ["jan 22", "fev 22", "mar 22", "abr 22", "mai 22", "jun 22", "jul 22", "ago 22", "set 22", "out 22", "nov 22", "dez 22", "jan 23", "fev 23", "mar 23", "abr 23", "mai 23", "jun 23", "jul 23", "ago 23", "set 23", "out 23", "nov 23", "dez 23", "jan 24", "fev 24", "mar 24", "abr 24", "mai 24", "jun 24", "jul 24", "ago 24", "set 24", "out 24", "nov 24", "dez 24", "jan 25", "fev 25", "mar 25", "abr 25", "mai 25", "jun 25", "jul 25", "ago 25", "set 25", "out 25", "nov 25", "dez 25", "jan 26", "fev 26", "mar 26", "abr 26", "mai 26", "jun 26", "jul 26", "ago 26", "set 26", "out 26", "nov 26", "dez 26"], "ymin": 0, "ymax": 50, "passo": 10, "fmt": {"suf": "%"}, "series": [{"cor": "#7A1F2B", "v": [0.0020475180949582456, 0.0017184504154446076, 0.003745053987374579, 0.0, 0.08297290150483462, 0.017011973870391568, 0.09951697304478736, 0.19494424189675694, 0.038962383532605914, 0.050913851850346956, 0.02047077678560871, 0.46111319150547075, 0.18655618441174418, 0.05100538608652675, 0.0836584349094324, 0.19933424471676936, 0.43855328764943546, 1.7175188622302262, 1.2421458360787658, 3.2967406373015677, 14.785448006224447, 6.883154207772784, 5.126385607465849, 4.256495165672854, 0.5209075661507291, 1.9360494132924075, 1.5334963795667238, 1.0351869621687306, 3.796786070048353, 11.929799396505347, 15.945615489884938, 18.467200592386746, 18.359548309595112, 10.134031863459494, 9.879362047814247, 7.919073302193152, 4.114233394638618, 5.502394307978418, 6.0118301531865175, 6.540414386853696, 13.869749032800344, 13.167607767323812, 22.719341012340784, 27.069991280018048, 32.076414761106705, 42.44739038431152, 27.95592209569412, 19.149001936102408, 21.041122293385094, 8.09148684612058, 10.571685210774795, 16.793993633404668, 17.56490249665639, 21.036860986859327, 35.61732011861429, 40.663177148968884, 36.65844087429581, 30.789417921908758, 25.32561760722662, 21.729770420950167]}], "dicas": ["<b>jan de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.427 GWh", "<b>fev de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.510 GWh", "<b>mar de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.278 GWh", "<b>abr de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.248 GWh", "<b>mai de 2022</b>perda: 0,1%<br>cortado: 1 GWh<br>gerado: 1.523 GWh", "<b>jun de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.364 GWh", "<b>jul de 2022</b>perda: 0,1%<br>cortado: 2 GWh<br>gerado: 2.440 GWh", "<b>ago de 2022</b>perda: 0,2%<br>cortado: 6 GWh<br>gerado: 2.865 GWh", "<b>set de 2022</b>perda: 0,0%<br>cortado: 1 GWh<br>gerado: 2.852 GWh", "<b>out de 2022</b>perda: 0,1%<br>cortado: 2 GWh<br>gerado: 2.949 GWh", "<b>nov de 2022</b>perda: 0,0%<br>cortado: 0 GWh<br>gerado: 1.983 GWh", "<b>dez de 2022</b>perda: 0,5%<br>cortado: 10 GWh<br>gerado: 2.138 GWh", "<b>jan de 2023</b>perda: 0,2%<br>cortado: 4 GWh<br>gerado: 2.222 GWh", "<b>fev de 2023</b>perda: 0,1%<br>cortado: 1 GWh<br>gerado: 2.167 GWh", "<b>mar de 2023</b>perda: 0,1%<br>cortado: 1 GWh<br>gerado: 1.601 GWh", "<b>abr de 2023</b>perda: 0,2%<br>cortado: 3 GWh<br>gerado: 1.281 GWh", "<b>mai de 2023</b>perda: 0,4%<br>cortado: 8 GWh<br>gerado: 1.883 GWh", "<b>jun de 2023</b>perda: 1,7%<br>cortado: 41 GWh<br>gerado: 2.361 GWh", "<b>jul de 2023</b>perda: 1,2%<br>cortado: 39 GWh<br>gerado: 3.124 GWh", "<b>ago de 2023</b>perda: 3,3%<br>cortado: 98 GWh<br>gerado: 2.868 GWh", "<b>set de 2023</b>perda: 14,8%<br>cortado: 465 GWh<br>gerado: 2.680 GWh", "<b>out de 2023</b>perda: 6,9%<br>cortado: 229 GWh<br>gerado: 3.092 GWh", "<b>nov de 2023</b>perda: 5,1%<br>cortado: 142 GWh<br>gerado: 2.632 GWh", "<b>dez de 2023</b>perda: 4,3%<br>cortado: 111 GWh<br>gerado: 2.493 GWh", "<b>jan de 2024</b>perda: 0,5%<br>cortado: 10 GWh<br>gerado: 1.915 GWh", "<b>fev de 2024</b>perda: 1,9%<br>cortado: 35 GWh<br>gerado: 1.751 GWh", "<b>mar de 2024</b>perda: 1,5%<br>cortado: 20 GWh<br>gerado: 1.300 GWh", "<b>abr de 2024</b>perda: 1,0%<br>cortado: 13 GWh<br>gerado: 1.243 GWh", "<b>mai de 2024</b>perda: 3,8%<br>cortado: 88 GWh<br>gerado: 2.231 GWh", "<b>jun de 2024</b>perda: 11,9%<br>cortado: 309 GWh<br>gerado: 2.280 GWh", "<b>jul de 2024</b>perda: 15,9%<br>cortado: 514 GWh<br>gerado: 2.708 GWh", "<b>ago de 2024</b>perda: 18,5%<br>cortado: 729 GWh<br>gerado: 3.219 GWh", "<b>set de 2024</b>perda: 18,4%<br>cortado: 749 GWh<br>gerado: 3.331 GWh", "<b>out de 2024</b>perda: 10,1%<br>cortado: 369 GWh<br>gerado: 3.272 GWh", "<b>nov de 2024</b>perda: 9,9%<br>cortado: 338 GWh<br>gerado: 3.084 GWh", "<b>dez de 2024</b>perda: 7,9%<br>cortado: 246 GWh<br>gerado: 2.863 GWh", "<b>jan de 2025</b>perda: 4,1%<br>cortado: 85 GWh<br>gerado: 1.976 GWh", "<b>fev de 2025</b>perda: 5,5%<br>cortado: 149 GWh<br>gerado: 2.561 GWh", "<b>mar de 2025</b>perda: 6,0%<br>cortado: 150 GWh<br>gerado: 2.342 GWh", "<b>abr de 2025</b>perda: 6,5%<br>cortado: 149 GWh<br>gerado: 2.127 GWh", "<b>mai de 2025</b>perda: 13,9%<br>cortado: 411 GWh<br>gerado: 2.554 GWh", "<b>jun de 2025</b>perda: 13,2%<br>cortado: 394 GWh<br>gerado: 2.596 GWh", "<b>jul de 2025</b>perda: 22,7%<br>cortado: 798 GWh<br>gerado: 2.716 GWh", "<b>ago de 2025</b>perda: 27,1%<br>cortado: 1.038 GWh<br>gerado: 2.797 GWh", "<b>set de 2025</b>perda: 32,1%<br>cortado: 1.324 GWh<br>gerado: 2.804 GWh", "<b>out de 2025</b>perda: 42,4%<br>cortado: 1.899 GWh<br>gerado: 2.575 GWh", "<b>nov de 2025</b>perda: 28,0%<br>cortado: 970 GWh<br>gerado: 2.499 GWh", "<b>dez de 2025</b>perda: 19,1%<br>cortado: 662 GWh<br>gerado: 2.796 GWh", "<b>jan de 2026</b>perda: 21,0%<br>cortado: 675 GWh<br>gerado: 2.532 GWh", "<b>fev de 2026</b>perda: 8,1%<br>cortado: 131 GWh<br>gerado: 1.492 GWh", "<b>mar de 2026</b>perda: 10,6%<br>cortado: 194 GWh<br>gerado: 1.644 GWh", "<b>abr de 2026</b>perda: 16,8%<br>cortado: 298 GWh<br>gerado: 1.476 GWh", "<b>mai de 2026</b>perda: 17,6%<br>cortado: 453 GWh<br>gerado: 2.125 GWh", "<b>jun de 2026</b>perda: 21,0%<br>cortado: 599 GWh<br>gerado: 2.250 GWh", "<b>jul de 2026</b>perda: 35,6%<br>cortado: 1.266 GWh<br>gerado: 2.288 GWh", "<b>ago de 2026</b>perda: 40,7%<br>cortado: 1.698 GWh<br>gerado: 2.478 GWh", "<b>set de 2026</b>perda: 36,7%<br>cortado: 1.417 GWh<br>gerado: 2.449 GWh", "<b>out de 2026</b>perda: 30,8%<br>cortado: 1.184 GWh<br>gerado: 2.662 GWh", "<b>nov de 2026</b>perda: 25,3%<br>cortado: 871 GWh<br>gerado: 2.569 GWh", "<b>dez de 2026</b>perda: 21,7%<br>cortado: 661 GWh<br>gerado: 2.380 GWh"]}, {"tipo": "barras", "titulo": "No mesmo estado, a perda vai de 5% a 52%", "sub": "As dez usinas ou conjuntos que mais perderam e as dez que menos perderam em 2026, até 27 de dezembro.", "linhas": [{"rotulo": "Olho d'Água", "valor": "51,5%", "v": 51.53905861541092, "cor": "#7A1F2B", "dica": "<b>Conj. Olho d'Água</b>perdeu 51,5% do que podia gerar<br>gerou 157 GWh e deixou de gerar 167<br>54% do corte por sobra de energia<br>conexão: J. CAMARA III - 500 kV (A)"}, {"rotulo": "Rei dos Ventos 1", "valor": "49,9%", "v": 49.856370257900245, "cor": "#7A1F2B", "dica": "<b>Rei dos Ventos 1</b>perdeu 49,9% do que podia gerar<br>gerou 73 GWh e deixou de gerar 73<br>66% do corte por sobra de energia<br>conexão: ACU II - 230 kV (A)"}, {"rotulo": "Santa Clara", "valor": "49,3%", "v": 49.29086764067094, "cor": "#7A1F2B", "dica": "<b>Conj. Santa Clara</b>perdeu 49,3% do que podia gerar<br>gerou 245 GWh e deixou de gerar 238<br>45% do corte por sobra de energia<br>conexão: JOAO CAMARA 269kVA"}, {"rotulo": "Cumaru", "valor": "48,4%", "v": 48.4371955050269, "cor": "#7A1F2B", "dica": "<b>Conj. Cumaru</b>perdeu 48,4% do que podia gerar<br>gerou 433 GWh e deixou de gerar 406<br>42% do corte por sobra de energia<br>conexão: J. CAMARA III230kVA"}, {"rotulo": "Rei dos Ventos 3", "valor": "45,9%", "v": 45.91697280002659, "cor": "#7A1F2B", "dica": "<b>Rei dos Ventos 3</b>perdeu 45,9% do que podia gerar<br>gerou 75 GWh e deixou de gerar 63<br>66% do corte por sobra de energia<br>conexão: ACU II - 230 kV (A)"}, {"rotulo": "Asa Branca", "valor": "45,7%", "v": 45.69042648497985, "cor": "#7A1F2B", "dica": "<b>Conj. Asa Branca</b>perdeu 45,7% do que podia gerar<br>gerou 243 GWh e deixou de gerar 204<br>49% do corte por sobra de energia<br>conexão: J. CAMARA III - 500 kV (A)"}, {"rotulo": "União dos Ventos", "valor": "45,5%", "v": 45.531270820665085, "cor": "#7A1F2B", "dica": "<b>Conj. União dos Ventos</b>perdeu 45,5% do que podia gerar<br>gerou 463 GWh e deixou de gerar 387<br>54% do corte por sobra de energia<br>conexão: J. CAMARA II - 230 kV (A)"}, {"rotulo": "Jandaíra III", "valor": "43,9%", "v": 43.92518963774294, "cor": "#7A1F2B", "dica": "<b>Conj. Jandaíra III</b>perdeu 43,9% do que podia gerar<br>gerou 153 GWh e deixou de gerar 120<br>40% do corte por sobra de energia<br>conexão: JANDAIRA II500kVA"}, {"rotulo": "Renascença V", "valor": "42,7%", "v": 42.69762009330333, "cor": "#7A1F2B", "dica": "<b>Conj. Renascença V</b>perdeu 42,7% do que podia gerar<br>gerou 129 GWh e deixou de gerar 96<br>45% do corte por sobra de energia<br>conexão: J. CAMARA III - 500 kV (A)"}, {"rotulo": "Campo dos Ventos", "valor": "42,5%", "v": 42.477660770211465, "cor": "#7A1F2B", "dica": "<b>Conj. Campo dos Ventos</b>perdeu 42,5% do que podia gerar<br>gerou 202 GWh e deixou de gerar 149<br>49% do corte por sobra de energia<br>conexão: J. CAMARA III - 500 kV (A)"}, {"rotulo": "Calango 3", "valor": "14,7%", "v": 14.684718178649677, "cor": "#B8C2CC", "dica": "<b>Conj. Calango 3</b>perdeu 14,7% do que podia gerar<br>gerou 286 GWh e deixou de gerar 49<br>94% do corte por sobra de energia<br>conexão: LAGOA NOVA II - 230 kV (A)"}, {"rotulo": "Acauã", "valor": "10,9%", "v": 10.883843245409, "cor": "#B8C2CC", "dica": "<b>Conj. Acauã</b>perdeu 10,9% do que podia gerar<br>gerou 402 GWh e deixou de gerar 49<br>87% do corte por sobra de energia<br>conexão: LAGOA NOVA II - 230 kV (A)"}, {"rotulo": "Santo Inácio", "valor": "10,7%", "v": 10.651908930104177, "cor": "#B8C2CC", "dica": "<b>Conj. Santo Inácio</b>perdeu 10,7% do que podia gerar<br>gerou 533 GWh e deixou de gerar 64<br>71% do corte por sobra de energia<br>conexão: MOSSORO IV - 230 kV (A)"}, {"rotulo": "Serra do Mel B", "valor": "10,5%", "v": 10.529472618642231, "cor": "#B8C2CC", "dica": "<b>Conj. Serra do Mel B</b>perdeu 10,5% do que podia gerar<br>gerou 1.779 GWh e deixou de gerar 209<br>80% do corte por sobra de energia<br>conexão: ACU III500kVA"}, {"rotulo": "Serra do Mel A", "valor": "10,4%", "v": 10.43812586928171, "cor": "#B8C2CC", "dica": "<b>Conj. Serra do Mel A</b>perdeu 10,4% do que podia gerar<br>gerou 1.979 GWh e deixou de gerar 231<br>78% do corte por sobra de energia<br>conexão: ACU III500kVA"}, {"rotulo": "Anemus", "valor": "10,1%", "v": 10.131476535970135, "cor": "#B8C2CC", "dica": "<b>Conj. Anemus</b>perdeu 10,1% do que podia gerar<br>gerou 488 GWh e deixou de gerar 55<br>93% do corte por sobra de energia<br>conexão: CURR NOVOS II230kVA"}, {"rotulo": "Santa Rosa Mundo Novo", "valor": "9,2%", "v": 9.221858553424491, "cor": "#B8C2CC", "dica": "<b>Conj. Santa Rosa Mundo Novo</b>perdeu 9,2% do que podia gerar<br>gerou 613 GWh e deixou de gerar 62<br>95% do corte por sobra de energia<br>conexão: PARAISO138kVA"}, {"rotulo": "Calango 1", "valor": "9,0%", "v": 9.014722171152133, "cor": "#B8C2CC", "dica": "<b>Conj. Calango 1</b>perdeu 9,0% do que podia gerar<br>gerou 185 GWh e deixou de gerar 18<br>88% do corte por sobra de energia<br>conexão: LAGOA NOVA II - 230 kV (A)"}, {"rotulo": "Calango 2", "valor": "8,8%", "v": 8.843088508546716, "cor": "#B8C2CC", "dica": "<b>Conj. Calango 2</b>perdeu 8,8% do que podia gerar<br>gerou 284 GWh e deixou de gerar 28<br>93% do corte por sobra de energia<br>conexão: LAGOA NOVA II - 230 kV (A)"}, {"rotulo": "Serra de Santana", "valor": "5,0%", "v": 5.0369760249524465, "cor": "#B8C2CC", "dica": "<b>Conj. Serra de Santana</b>perdeu 5,0% do que podia gerar<br>gerou 728 GWh e deixou de gerar 39<br>89% do corte por sobra de energia<br>conexão: LAGOA NOVA II - 230 kV (A)"}]}, {"tipo": "colunas", "titulo": "Perto do meio-dia, mais da metade da energia é cortada", "sub": "Parte perdida por hora do dia em 2026. Das 7h às 16h, quando o sol também gera, estão 61% do corte.", "rotulos": ["0h", "1h", "2h", "3h", "4h", "5h", "6h", "7h", "8h", "9h", "10h", "11h", "12h", "13h", "14h", "15h", "16h", "17h", "18h", "19h", "20h", "21h", "22h", "23h"], "max": 65, "grade": [0, 20, 40, 60], "fmt": {"suf": "%"}, "series": [{"cores": ["#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#C98A93", "#C98A93", "#7A1F2B", "#7A1F2B", "#7A1F2B", "#7A1F2B", "#C98A93", "#C98A93", "#C98A93", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC"], "v": [16.831071709325713, 16.216616176967463, 15.913071045445884, 15.020138554185394, 13.908931797486453, 12.693328107916741, 15.410525522342496, 30.945970306533166, 43.2189958826733, 50.95318855606089, 55.253952098108876, 56.078558322964305, 56.829292493767085, 48.669316604935986, 38.36424363630201, 30.474225546865082, 20.37450093920529, 10.016136558434791, 11.292830590142646, 15.235469882266157, 18.575269911301856, 19.882134162259366, 19.39223040918801, 17.98824853789255]}], "dicas": ["<b>0h às 1h</b>perda: 16,8%<br>cortado no ano: 260 GWh", "<b>1h às 2h</b>perda: 16,2%<br>cortado no ano: 241 GWh", "<b>2h às 3h</b>perda: 15,9%<br>cortado no ano: 229 GWh", "<b>3h às 4h</b>perda: 15,0%<br>cortado no ano: 210 GWh", "<b>4h às 5h</b>perda: 13,9%<br>cortado no ano: 189 GWh", "<b>5h às 6h</b>perda: 12,7%<br>cortado no ano: 167 GWh", "<b>6h às 7h</b>perda: 15,4%<br>cortado no ano: 190 GWh", "<b>7h às 8h</b>perda: 30,9%<br>cortado no ano: 419 GWh", "<b>8h às 9h</b>perda: 43,2%<br>cortado no ano: 644 GWh", "<b>9h às 10h</b>perda: 51,0%<br>cortado no ano: 747 GWh", "<b>10h às 11h</b>perda: 55,3%<br>cortado no ano: 771 GWh", "<b>11h às 12h</b>perda: 56,1%<br>cortado no ano: 743 GWh", "<b>12h às 13h</b>perda: 56,8%<br>cortado no ano: 745 GWh", "<b>13h às 14h</b>perda: 48,7%<br>cortado no ano: 658 GWh", "<b>14h às 15h</b>perda: 38,4%<br>cortado no ano: 550 GWh", "<b>15h às 16h</b>perda: 30,5%<br>cortado no ano: 472 GWh", "<b>16h às 17h</b>perda: 20,4%<br>cortado no ano: 332 GWh", "<b>17h às 18h</b>perda: 10,0%<br>cortado no ano: 166 GWh", "<b>18h às 19h</b>perda: 11,3%<br>cortado no ano: 189 GWh", "<b>19h às 20h</b>perda: 15,2%<br>cortado no ano: 259 GWh", "<b>20h às 21h</b>perda: 18,6%<br>cortado no ano: 316 GWh", "<b>21h às 22h</b>perda: 19,9%<br>cortado no ano: 337 GWh", "<b>22h às 23h</b>perda: 19,4%<br>cortado no ano: 323 GWh", "<b>23h às 24h</b>perda: 18,0%<br>cortado no ano: 289 GWh"]}, {"tipo": "barras", "titulo": "41% do corte vem do limite das linhas que saem de uma única subestação, Açu III", "sub": "Motivo escrito pelo operador em cada corte de 2026, agrupado.", "linhas": [{"rotulo": "Sobra de energia no país", "valor": "52%", "v": 51.58449876433195, "cor": "#B8C2CC", "dica": "<b>Sobra de energia no país</b>4.874 GWh cortados<br>51,6% do total"}, {"rotulo": "Linhas que saem de Açu III", "valor": "41%", "v": 41.362066372794736, "cor": "#7A1F2B", "dica": "<b>Linhas que saem de Açu III</b>3.908 GWh cortados<br>41,4% do total"}, {"rotulo": "Outras restrições de rede", "valor": "7%", "v": 7.0534348628733206, "cor": "#B8C2CC", "dica": "<b>Outras restrições de rede</b>666 GWh cortados<br>7,1% do total"}]}, {"tipo": "barras", "titulo": "Prever o corte de amanhã é difícil: o modelo erra só 9% menos que repetir o dia anterior", "sub": "Erro médio por usina em 2026, em MWh por dia. Cada mês foi previsto por um modelo que não o viu.", "linhas": [{"rotulo": "Igual a ontem", "valor": "272", "v": 271.993, "cor": "#B8C2CC", "dica": "<b>Igual a ontem</b>erro médio: 272 MWh por dia e usina<br>55% do corte real<br>viés: -0,1%"}, {"rotulo": "Média de 7 dias", "valor": "304", "v": 304.191, "cor": "#B8C2CC", "dica": "<b>Média de 7 dias</b>erro médio: 304 MWh por dia e usina<br>62% do corte real<br>viés: -0,2%"}, {"rotulo": "Média de 28 dias", "valor": "311", "v": 311.49, "cor": "#B8C2CC", "dica": "<b>Média de 28 dias</b>erro médio: 311 MWh por dia e usina<br>63% do corte real<br>viés: 0,1%"}, {"rotulo": "LightGBM", "valor": "247", "v": 246.754, "cor": "#7A1F2B", "dica": "<b>LightGBM</b>erro médio: 247 MWh por dia e usina<br>50% do corte real<br>viés: -10,6%"}]}], "perguntas": [["Por que se corta energia de graça?", "Por dois motivos. Ou há mais geração do que consumo no país, o que é comum ao meio-dia por causa do sol, ou as linhas não aguentam levar a energia do Nordeste para fora. O operador (ONS) manda reduzir para o sistema não cair."], ["Por que usinas vizinhas perdem tão diferente?", "Depende de onde cada uma se conecta. Olho d'Água liga na região de João Câmara e perdeu 52%; Serra de Santana, ligada em Lagoa Nova, perdeu 5%, quase só por sobra de energia, que atinge todas."], ["Os R$ são o prejuízo das usinas?", "Não. É a energia cortada vezes o custo marginal de operação do Nordeste em cada meia hora, um valor do sistema. A perda de receita depende do contrato de cada usina e de eventual ressarcimento."], ["Por que o modelo ajuda pouco?", "O corte de amanhã depende do vento e do consumo de amanhã, e a base do ONS não traz essas previsões. Só com o histórico, o erro cai 9% frente a repetir o dia anterior, e o modelo ainda prevê 11% menos corte do que o real. Serve de base para comparar, não para operar."], ["Já existe análise disso?", "Sim, <a href=\"https://github.com/CaioNepomuceno2/renewables-curtailment\">uma do país inteiro</a>, com previsão para o sistema todo. Esta olha usina por usina no RN e o motivo escrito em cada corte."], ["Quais são os limites?", "O corte é estimado pelo ONS: o que a usina geraria com aquele vento menos o que gerou. Uso o valor final, que desconta indisponibilidade; o bruto é maior. Entram só as usinas acompanhadas pelo operador, e conjuntos mudaram de nome ou foram unidos ao longo dos anos."]], "passos": [["Juntar 63 meses", "Dados de meia em meia hora, de outubro de 2021 a dezembro de 2026: 4,9 milhões de linhas do RN, com Polars."], ["Medir a perda", "Energia cortada dividida pela soma do que foi gerado e do que foi cortado, por usina, mês e hora."], ["Achar o motivo", "O texto livre do operador, disponível desde setembro de 2025, foi agrupado pelas linhas citadas."], ["Prever o dia seguinte", "LightGBM com o histórico até a véspera, testado mês a mês em 2026 contra três regras simples."], ["Mostrar", "Painel em Streamlit, com escolha de ano e usina."]], "conferencia": [["Corte por dois caminhos", "o valor publicado pelo ONS e a conta refeita (referência final menos geração) em DuckDB dão o mesmo total em todos os anos"], ["Soma das usinas, dos meses, das horas e dos motivos", "todas iguais ao total do estado: 9,45 TWh em 2026"], ["Previsão sem ver o futuro", "um teste altera os dados de um dia e confirma que nada muda nas variáveis daquele dia"], ["Duplicidade", "nenhuma usina repetida na mesma meia hora"]], "arquivos": [["ventojogadofora.ipynb", "A análise completa", "Jupyter ou o próprio GitHub"], ["app.py", "Painel interativo", "Streamlit"], ["preparar.py, analise.py, prever.py", "Preparo, contas e previsão", "Python"], ["dados/", "Tabelas resumidas por dia, hora e motivo", "Python ou DuckDB"], ["baixar.py", "Baixa os arquivos do ONS (215 MB)", "Python"], ["saida/", "Resultados", "Excel"], ["tests/", "Sete testes", "pytest"]], "rodar": "Na pasta ventojogadofora: <code>pip install -r requirements.txt</code> e <code>streamlit run app.py</code> abre o painel com os dados que já vêm na pasta. Para refazer do zero: <code>python baixar.py</code>, <code>python preparar.py</code>, <code>python analise.py</code>, <code>python prever.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes.", "fonte": "Fonte: ONS, <a href=\"https://dados.ons.org.br/dataset/restricao_coff_eolica_usi\">restrição de operação de usinas eólicas</a> e custo marginal de operação semi-horário. O ONS pode revisar os números depois da publicação."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
