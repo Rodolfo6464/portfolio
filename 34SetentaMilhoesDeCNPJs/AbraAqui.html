@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>70 milhões de empresas · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>70 milhões de empresas</h1>
+<p class="lede">Todo o cadastro de CNPJ do país processado em três camadas com PySpark: o que veio, o que passou nos testes e o que responde perguntas. Usa os arquivos públicos da Receita Federal de dezembro de 2026.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "70 milhões de empresas", "resumo": "Todo o cadastro de CNPJ do país processado em três camadas com PySpark: o que veio, o que passou nos testes e o que responde perguntas. Usa os arquivos públicos da Receita Federal de dezembro de 2026.", "kpis": [["198 mi", "de linhas lidas, em 21 arquivos"], ["71 mi", "empresas já registradas no país"], ["39%", "delas seguem ativas"], ["40 min", "para rodar tudo em 2 núcleos"]], "graficos": [{"tipo": "barras", "titulo": "De 71 milhões de empresas do cadastro, 28 milhões estão ativas, e só 13 milhões delas não são MEI", "sub": "Quantidade de empresas, contando só a matriz.", "linhas": [{"rotulo": "Empresas no cadastro", "valor": "71,5 mi", "v": 71.476368, "cor": "#B8C2CC", "dica": "<b>Empresas no cadastro</b>71.476.368 empresas<br>uma linha por empresa, só a matriz"}, {"rotulo": "Ainda ativas", "valor": "27,6 mi", "v": 27.608061, "cor": "#C98A93", "dica": "<b>Ainda ativas</b>27.608.061 empresas<br>situação cadastral ativa"}, {"rotulo": "Ativas que não são MEI", "valor": "13,5 mi", "v": 13.486657, "cor": "#7A1F2B", "dica": "<b>Ativas que não são MEI</b>13.486.657 empresas<br>ativas, sem o microempreendedor individual"}]}, {"tipo": "linhas", "titulo": "Em 2025, abriram 5,1 milhões de empresas e fecharam 2,8 milhões", "sub": "Milhões de empresas por ano. Fechamento é a baixa do CNPJ. 2026 vai até meados de dezembro.", "legenda": [["abriram", "#7A1F2B"], ["fecharam", "#C98A93"]], "rotulos": ["2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "ymin": 0, "ymax": 6, "passo": 2, "fmt": {"c": 0, "suf": " mi"}, "series": [{"cor": "#7A1F2B", "v": [1.457345, 1.634748, 2.239102, 1.886642, 1.938844, 2.048522, 2.581071, 2.291444, 2.665308, 3.168016, 3.916282, 4.022059, 3.859133, 3.864046, 4.719876, 5.065186, 5.603102]}, {"cor": "#C98A93", "v": [0.24267, 0.223998, 0.799182, 0.418674, 0.539811, 1.59358, 1.381194, 0.963639, 2.441314, 1.168481, 1.047615, 1.987518, 1.714859, 2.140984, 2.871795, 2.801527, 3.012862]}], "dicas": ["<b>2010</b>abriram: 1,46 mi<br>fecharam: 0,24 mi<br>das que abriram, 11% são MEI hoje", "<b>2011</b>abriram: 1,63 mi<br>fecharam: 0,22 mi<br>das que abriram, 11% são MEI hoje", "<b>2012</b>abriram: 2,24 mi<br>fecharam: 0,80 mi<br>das que abriram, 10% são MEI hoje", "<b>2013</b>abriram: 1,89 mi<br>fecharam: 0,42 mi<br>das que abriram, 14% são MEI hoje", "<b>2014</b>abriram: 1,94 mi<br>fecharam: 0,54 mi<br>das que abriram, 16% são MEI hoje", "<b>2015</b>abriram: 2,05 mi<br>fecharam: 1,59 mi<br>das que abriram, 24% são MEI hoje", "<b>2016</b>abriram: 2,58 mi<br>fecharam: 1,38 mi<br>das que abriram, 20% são MEI hoje", "<b>2017</b>abriram: 2,29 mi<br>fecharam: 0,96 mi<br>das que abriram, 27% são MEI hoje", "<b>2018</b>abriram: 2,67 mi<br>fecharam: 2,44 mi<br>das que abriram, 29% são MEI hoje", "<b>2019</b>abriram: 3,17 mi<br>fecharam: 1,17 mi<br>das que abriram, 32% são MEI hoje", "<b>2020</b>abriram: 3,92 mi<br>fecharam: 1,05 mi<br>das que abriram, 28% são MEI hoje", "<b>2021</b>abriram: 4,02 mi<br>fecharam: 1,99 mi<br>das que abriram, 33% são MEI hoje", "<b>2022</b>abriram: 3,86 mi<br>fecharam: 1,71 mi<br>das que abriram, 35% são MEI hoje", "<b>2023</b>abriram: 3,86 mi<br>fecharam: 2,14 mi<br>das que abriram, 39% são MEI hoje", "<b>2024</b>abriram: 4,72 mi<br>fecharam: 2,87 mi<br>das que abriram, 39% são MEI hoje", "<b>2025</b>abriram: 5,07 mi<br>fecharam: 2,80 mi<br>das que abriram, 51% são MEI hoje", "<b>2026</b>abriram: 5,60 mi<br>fecharam: 3,01 mi<br>das que abriram, 64% são MEI hoje"]}, {"tipo": "barras", "titulo": "No RN, a maior distância para cidades parecidas é a de mercado e mercadinho em Parnamirim", "sub": "Quantos existem a menos do que haveria com a taxa das 40 cidades do Nordeste de população mais próxima. Dez maiores casos.", "linhas": [{"rotulo": "Parnamirim: mercado e mercadinho", "valor": "274", "v": 274.4231, "cor": "#7A1F2B", "dica": "<b>Parnamirim, 273.952 moradores</b>Mercado e mercadinho: existem 415<br>em cidades parecidas haveria 689<br>das 40 parecidas, 3 têm menos por morador"}, {"rotulo": "Macaíba: mercado e mercadinho", "valor": "114", "v": 114.4579, "cor": "#B8C2CC", "dica": "<b>Macaíba, 87.634 moradores</b>Mercado e mercadinho: existem 150<br>em cidades parecidas haveria 264<br>das 40 parecidas, 4 têm menos por morador"}, {"rotulo": "Ceará-Mirim: material de construção", "valor": "47", "v": 46.5991, "cor": "#B8C2CC", "dica": "<b>Ceará-Mirim, 83.662 moradores</b>Material de construção: existem 74<br>em cidades parecidas haveria 121<br>das 40 parecidas, 0 têm menos por morador"}, {"rotulo": "São Gonçalo do Amarante: dentista", "valor": "38", "v": 37.7803, "cor": "#B8C2CC", "dica": "<b>São Gonçalo do Amarante, 125.691 moradores</b>Dentista: existem 22<br>em cidades parecidas haveria 60<br>das 40 parecidas, 3 têm menos por morador"}, {"rotulo": "Macaíba: material de construção", "valor": "35", "v": 35.3141, "cor": "#B8C2CC", "dica": "<b>Macaíba, 87.634 moradores</b>Material de construção: existem 87<br>em cidades parecidas haveria 122<br>das 40 parecidas, 4 têm menos por morador"}, {"rotulo": "Ielmo Marinho: mercado e mercadinho", "valor": "28", "v": 27.8617, "cor": "#B8C2CC", "dica": "<b>Ielmo Marinho, 11.877 moradores</b>Mercado e mercadinho: existem 13<br>em cidades parecidas haveria 41<br>das 40 parecidas, 1 têm menos por morador"}, {"rotulo": "Ceará-Mirim: dentista", "valor": "25", "v": 24.7795, "cor": "#B8C2CC", "dica": "<b>Ceará-Mirim, 83.662 moradores</b>Dentista: existem 15<br>em cidades parecidas haveria 40<br>das 40 parecidas, 4 têm menos por morador"}, {"rotulo": "Extremoz: dentista", "valor": "23", "v": 22.6402, "cor": "#B8C2CC", "dica": "<b>Extremoz, 70.452 moradores</b>Dentista: existem 11<br>em cidades parecidas haveria 34<br>das 40 parecidas, 1 têm menos por morador"}, {"rotulo": "Governador Dix-Sept Rosado: mercado e mercadinho", "valor": "22", "v": 21.8783, "cor": "#B8C2CC", "dica": "<b>Governador Dix-Sept Rosado, 12.223 moradores</b>Mercado e mercadinho: existem 19<br>em cidades parecidas haveria 41<br>das 40 parecidas, 3 têm menos por morador"}, {"rotulo": "Macaíba: farmácia", "valor": "21", "v": 21.3039, "cor": "#B8C2CC", "dica": "<b>Macaíba, 87.634 moradores</b>Farmácia: existem 33<br>em cidades parecidas haveria 54<br>das 40 parecidas, 1 têm menos por morador"}]}, {"tipo": "tabela", "titulo": "De 74,8 milhões de linhas, 1.086 foram barradas nos testes da camada prata", "sub": "Cada linha barrada fica guardada com o motivo. As outras quatro regras (dígito do CNPJ, situação, data de abertura e município) não barraram nenhuma.", "cab": ["Resultado", "Linhas"], "linhas": [["Passou em todos os testes", "74.790.767"], ["Situação mudou antes de abrir", "1.072"], ["Linha quebrada", "14"]]}], "perguntas": [["Por que PySpark?", "Porque são cerca de 26 GB de texto numa máquina com 8 GB de memória. O Spark divide o trabalho em partes e usa o disco quando a memória acaba. O mesmo código roda num conjunto de máquinas."], ["Precisava mesmo de Spark?", "Para um arquivo só por mês, não. Com as colunas certas já separadas, o DuckDB responde na mesma máquina em segundos, e foi assim que os totais foram conferidos. O Spark se paga quando o volume cresce ou já existe um conjunto de máquinas."], ["Que problema real os testes pegaram?", "Uma empresa estava duas vezes no cadastro, uma delas vazia. Sem o teste, seus 51 estabelecimentos seriam contados em dobro. Também havia 7 registros partidos em duas linhas."], ["O CNPJ com letras já aparece?", "Sim. A Receita passou a emitir CNPJ com letras em julho de 2026, e a base já traz 1. Sistema que guarda CNPJ como número vai falhar; aqui ele é texto, e o dígito é calculado pela regra nova."], ["Falta comércio quer dizer oportunidade?", "É uma pista, não uma prova. Parnamirim, Macaíba e Extremoz são vizinhas de Natal, e o morador pode comprar lá. Vale só o CNPJ e a atividade principal: quem vende sem registro não aparece. E, em qualquer lista de 41 cidades, alguém fica entre as últimas."], ["E os dados pessoais?", "Nome, endereço, telefone e email são barrados na leitura: não chegam nem à primeira camada."]], "passos": [["Bronze", "Lê o texto original, guarda só as colunas necessárias e confere a contagem de linhas."], ["Prata", "Seis regras. O que falha vai para a quarentena com o motivo."], ["Junção", "Liga estabelecimento, empresa e MEI, e para se alguma linha for criada ou perdida."], ["Ouro", "Tabelas pequenas, prontas para responder."], ["Comparação", "Cada cidade contra as 40 mais próximas em população, na mesma região."]], "conferencia": [["Contagem de cada arquivo", "linhas do texto iguais às da camada bronze, nos 21 arquivos"], ["Refeito com DuckDB, a partir de outra leitura", "mesmos números nas 5.572 cidades e 12 tipos de comércio, e em todos os anos desde 2010"], ["Única diferença", "7 estabelecimentos ativos, dos registros partidos, que aqui vão para a quarentena"], ["Dígito do CNPJ", "conferido em todas as linhas, com a regra nova, que aceita letras"], ["Defeitos plantados", "arquivos inventados com 13 linhas ruins de 6 tipos: todas pegas, com o motivo certo"]], "arquivos": [["camadas.py", "Leitura, regras e tipos de comércio", "PySpark"], ["rodar.py", "Executa as três camadas", "PySpark"], ["perguntas.py", "Compara as cidades", "Python"], ["miniatura.py", "Cria arquivos pequenos inventados para testar", "Python"], ["saida/", "Resultados", "Excel"], ["tests/", "Testes", "pytest"]], "rodar": "Na pasta setentamilhoesdecnpjs, com Java 17: <code>pip install -r requirements.txt</code>. Para ver funcionar em um minuto, <code>python miniatura.py mini</code> e <code>python rodar.py mini lago saidamini</code>. Com os arquivos da Receita, <code>python rodar.py PASTA lago</code>, <code>python perguntas.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes.", "fonte": "Fonte: Receita Federal, <a href=\"https://arquivos.receitafederal.gov.br/\">cadastro de CNPJ</a>, dezembro de 2026, e IBGE, <a href=\"https://sidra.ibge.gov.br/tabela/6579\">população estimada de 2026</a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
