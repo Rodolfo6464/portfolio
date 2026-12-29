@@ -1,0 +1,21 @@
+/// Reajuste simulado da folha, de 0% a 20%
+table pReajuste
+	lineageTag: 0fe4b877-21e8-5431-aff1-4373c727e0d5
+
+	column Reajuste
+		dataType: double
+		formatString: 0%
+		lineageTag: cfea0747-aacc-5274-9360-6bc78cb6d77b
+		summarizeBy: none
+		sourceColumn: Reajuste
+
+	partition pReajuste = m
+		mode: import
+		source =
+				let
+				    Lista = List.Transform({0..20}, each _ / 100),
+				    Tabela = Table.FromList(Lista, Splitter.SplitByNothing(), {"Reajuste"}),
+				    Tipos = Table.TransformColumnTypes(Tabela, {{"Reajuste", type number}})
+				in
+				    Tipos
+

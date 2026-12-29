@@ -1,0 +1,155 @@
+/// Medidas do painel
+table Medidas
+	lineageTag: 70392a73-816e-50f1-8893-80d57afb8015
+
+	/// Prefeituras com relatório utilizável
+	measure 'Prefeituras' = DISTINCTCOUNT ( fGestao[IdMunicipio] )
+		formatString: #,0
+		displayFolder: Contagem
+		lineageTag: 9cc9528c-4d50-50c7-8883-34881acd6998
+
+	/// Parte da receita corrente líquida ajustada que vai para pessoal
+	measure 'Gasto com pessoal' = DIVIDE ( SUM ( fGestao[Pessoal] ), SUM ( fGestao[Receita] ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Limite
+		lineageTag: 8cf6407f-ab83-5dc9-b7c9-300bdde93ed7
+
+	/// Gasto da prefeitura do meio
+	measure 'Mediana do gasto' = MEDIANX ( VALUES ( dMunicipio[IdMunicipio] ), [Gasto com pessoal] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Limite
+		lineageTag: baf40ec5-ea64-5aa7-893b-ef4abc2cf50c
+
+	/// Mais de 54% da receita, o máximo da lei
+	measure 'Acima do limite' =
+			COUNTROWS (
+			    FILTER (
+			        VALUES ( dMunicipio[IdMunicipio] ),
+			        VAR Parte = [Gasto com pessoal]
+			        RETURN
+			            Parte > 0.54
+			    )
+			) + 0
+		formatString: #,0
+		displayFolder: Limite
+		lineageTag: 16cbbd55-7465-57f3-9b45-7b8c385fcca1
+
+	/// De 51,3% a 54%: já não pode dar aumento nem contratar
+	measure 'Entre o prudencial e o limite' =
+			COUNTROWS (
+			    FILTER (
+			        VALUES ( dMunicipio[IdMunicipio] ),
+			        VAR Parte = [Gasto com pessoal]
+			        RETURN
+			            Parte > 0.513 && Parte <= 0.54
+			    )
+			) + 0
+		formatString: #,0
+		displayFolder: Limite
+		lineageTag: bbfaafd1-4cf6-5439-9498-fbbec0280728
+
+	/// De 48,6% a 51,3%: o tribunal de contas avisa
+	measure 'Entre o alerta e o prudencial' =
+			COUNTROWS (
+			    FILTER (
+			        VALUES ( dMunicipio[IdMunicipio] ),
+			        VAR Parte = [Gasto com pessoal]
+			        RETURN
+			            Parte > 0.486 && Parte <= 0.513
+			    )
+			) + 0
+		formatString: #,0
+		displayFolder: Limite
+		lineageTag: 18d0443e-aa98-5381-ab77-3222bd5b0f62
+
+	/// Faixa da Lei de Responsabilidade Fiscal
+	measure 'Situação' =
+			VAR Parte = [Gasto com pessoal]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( Parte ), BLANK (),
+			        Parte > 0.54, "Acima do limite",
+			        Parte > 0.513, "Prudencial",
+			        Parte > 0.486, "Alerta",
+			        "Abaixo do alerta"
+			    )
+		displayFolder: Limite
+		lineageTag: 81845f48-ecb4-547f-a470-d42f0d34ac1b
+
+	/// Quanto falta cortar para voltar ao limite
+	measure 'Acima do limite (R$ mi)' =
+			SUMX (
+			    VALUES ( dMunicipio[IdMunicipio] ),
+			    CALCULATE ( MAX ( 0, SUM ( fGestao[Pessoal] ) - 0.54 * SUM ( fGestao[Receita] ) ) )
+			) / 1000000
+		formatString: #,0.0
+		displayFolder: Limite
+		lineageTag: 0f537e59-ee58-544e-ab4b-0d8747336327
+
+	/// O mesmo indicador um ano antes
+	measure 'Gasto no ano anterior' =
+			VAR AnoAtual = MAX ( dAno[Ano] )
+			RETURN
+			    CALCULATE ( [Gasto com pessoal], REMOVEFILTERS ( dAno ), dAno[Ano] = AnoAtual - 1 )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Limite
+		lineageTag: 9826bc7e-5d79-524e-b634-8ca4f5dbbefe
+
+	/// Diferença para o ano anterior, em pontos percentuais
+	measure 'Mudança em pontos' =
+			VAR Antes = [Gasto no ano anterior]
+			RETURN
+			    IF ( NOT ISBLANK ( Antes ), ( [Gasto com pessoal] - Antes ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Limite
+		lineageTag: 7d00d1e0-d7cf-5c40-b577-a23aeab654c0
+
+	/// Despesa com pessoal em preços de novembro de 2026
+	measure 'Pessoal real (R$ mi)' = SUMX ( fGestao, fGestao[Pessoal] * fGestao[FatorIPCA] ) / 1000000
+		formatString: #,0
+		displayFolder: Dinheiro
+		lineageTag: b83a7187-ea29-5d3d-9f05-7bd722df527e
+
+	/// Receita corrente líquida em preços de novembro de 2026
+	measure 'Receita real (R$ mi)' = SUMX ( fGestao, fGestao[Receita] * fGestao[FatorIPCA] ) / 1000000
+		formatString: #,0
+		displayFolder: Dinheiro
+		lineageTag: 943b701d-2f30-5196-9d53-2a7695a2d0e2
+
+	/// Sem escolha, 5%
+	measure 'Reajuste escolhido' = SELECTEDVALUE ( pReajuste[Reajuste], 0.05 )
+		formatString: 0%
+		displayFolder: Simulação
+		lineageTag: 2805789f-e9f7-5836-872e-07e66fbdb661
+
+	/// Hipotético: a folha sobe e a receita não muda
+	measure 'Gasto com o reajuste' = [Gasto com pessoal] * ( 1 + [Reajuste escolhido] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Simulação
+		lineageTag: b9f1f28d-6f33-51ab-9d7d-8b5fe22e1b47
+
+	/// Quantas prefeituras passariam de 54%
+	measure 'Acima do limite com o reajuste' =
+			VAR Aumento = [Reajuste escolhido]
+			RETURN
+			    COUNTROWS ( FILTER ( VALUES ( dMunicipio[IdMunicipio] ), [Gasto com pessoal] * ( 1 + Aumento ) > 0.54 ) ) + 0
+		formatString: #,0
+		displayFolder: Simulação
+		lineageTag: e64b27ae-6c2a-5dac-9c1f-607b15d8a70d
+
+	column Vazia
+		dataType: string
+		isHidden
+		lineageTag: abf43a38-c7d2-5377-8725-f2c837016d67
+		summarizeBy: none
+		sourceColumn: Vazia
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Vazia = text], {})
+				in
+				    Fonte
+

@@ -1,0 +1,165 @@
+Municipio;Mesorregiao;Populacao;Data;percentual;antes;situacao;excesso;vezes
+Pureza;Leste Potiguar;9752;2026-08-31;72.4579;70.1221;Acima do limite;11.3700;6
+Rio do Fogo;Leste Potiguar;10692;2026-08-31;61.1012;54.0803;Acima do limite;5.1723;8
+Caicó;Central Potiguar;63338;2026-08-31;59.9065;58.3665;Acima do limite;15.8017;7
+Bento Fernandes;Agreste Potiguar;4911;2026-06-30;59.3293;50.9467;Acima do limite;2.0035;6
+Poço Branco;Agreste Potiguar;12565;2026-08-31;58.9450;58.4775;Acima do limite;3.3952;5
+São Rafael;Oeste Potiguar;7889;2026-06-30;57.9568;53.8993;Acima do limite;1.3772;0
+Patu;Oeste Potiguar;11215;2026-08-31;57.7074;56.1647;Acima do limite;1.9620;7
+Campo Redondo;Agreste Potiguar;10510;2026-08-31;57.5263;62.7219;Acima do limite;2.3455;5
+Lagoa Salgada;Agreste Potiguar;8657;2026-08-31;57.2930;53.2932;Acima do limite;1.5629;7
+Arez;Leste Potiguar;13681;2026-06-30;57.0408;51.6937;Acima do limite;2.3350;4
+Cerro Corá;Central Potiguar;11334;2026-08-31;56.0291;53.7437;Acima do limite;1.3192;2
+Várzea;Agreste Potiguar;5387;2026-08-31;55.8311;53.2730;Acima do limite;0.5872;1
+Ceará-Mirim;Leste Potiguar;83543;2026-08-31;54.8755;53.3869;Acima do limite;3.1699;4
+Carnaúba dos Dantas;Central Potiguar;8296;2026-06-30;54.8206;53.3062;Acima do limite;0.3523;5
+Ipanguaçu;Oeste Potiguar;14560;2026-08-31;53.4206;49.9017;Prudencial;0.0000;2
+Messias Targino;Oeste Potiguar;4410;2026-06-30;53.2857;53.8846;Prudencial;0.0000;0
+João Câmara;Agreste Potiguar;34849;2026-08-31;53.2359;53.2948;Prudencial;0.0000;5
+Januário Cicco;Agreste Potiguar;8843;2026-08-31;53.1830;53.6595;Prudencial;0.0000;0
+Doutor Severiano;Oeste Potiguar;7262;2026-08-31;53.0822;53.6856;Prudencial;0.0000;5
+Barcelona;Agreste Potiguar;4108;2026-06-30;52.8648;53.7821;Prudencial;0.0000;7
+Luís Gomes;Oeste Potiguar;9271;2026-08-31;51.5161;49.1446;Prudencial;0.0000;0
+Passa e Fica;Agreste Potiguar;11407;2026-08-31;51.4863;59.7836;Prudencial;0.0000;5
+São José de Mipibu;Leste Potiguar;50053;2026-08-31;51.2846;47.5976;Alerta;0.0000;0
+Pedra Preta;Central Potiguar;2495;2026-06-30;51.0325;51.2064;Alerta;0.0000;2
+Monte Alegre;Agreste Potiguar;23953;2026-08-31;50.9908;44.6069;Alerta;0.0000;1
+Taboleiro Grande;Oeste Potiguar;2409;2026-08-31;50.8763;47.0264;Alerta;0.0000;0
+São José do Campestre;Agreste Potiguar;11298;2026-06-30;50.8174;53.4256;Alerta;0.0000;4
+São Tomé;Agreste Potiguar;10161;2026-08-31;50.5208;41.7813;Alerta;0.0000;2
+Itaú;Oeste Potiguar;5447;2026-08-31;50.4084;48.9584;Alerta;0.0000;4
+Santana do Matos;Central Potiguar;12722;2026-08-31;50.2572;48.7924;Alerta;0.0000;5
+Lagoa d'Anta;Agreste Potiguar;6756;2026-08-31;50.0512;47.8067;Alerta;0.0000;3
+São Miguel do Gostoso;Leste Potiguar;10636;2026-08-31;50.0188;53.5138;Alerta;0.0000;1
+Jardim de Piranhas;Central Potiguar;14446;2026-06-30;49.9609;50.5387;Alerta;0.0000;1
+Taipu;Leste Potiguar;11708;2026-08-31;49.9567;44.0864;Alerta;0.0000;4
+Monte das Gameleiras;Agreste Potiguar;2345;2026-08-31;49.8531;53.4476;Alerta;0.0000;5
+Espírito Santo;Leste Potiguar;10951;2026-06-30;49.0023;49.8668;Alerta;0.0000;2
+Portalegre;Oeste Potiguar;7859;2026-06-30;48.3629;49.7117;Abaixo do alerta;0.0000;0
+Parelhas;Central Potiguar;22242;2026-08-31;48.1931;49.2691;Abaixo do alerta;0.0000;6
+Jardim de Angicos;Central Potiguar;2488;2026-06-30;48.1731;46.9379;Abaixo do alerta;0.0000;0
+Santa Cruz;Agreste Potiguar;39101;2026-08-31;48.0303;45.7592;Abaixo do alerta;0.0000;0
+Extremoz;Leste Potiguar;68584;2026-08-31;47.9250;48.7002;Abaixo do alerta;0.0000;0
+São Pedro;Agreste Potiguar;5890;2026-06-30;47.9108;53.3371;Abaixo do alerta;0.0000;1
+Tenente Ananias;Oeste Potiguar;10610;2026-08-31;47.5523;57.7035;Abaixo do alerta;0.0000;3
+São Francisco do Oeste;Oeste Potiguar;4319;2026-08-31;47.4117;45.3776;Abaixo do alerta;0.0000;4
+Baraúna;Oeste Potiguar;28415;2026-06-30;47.2969;46.1593;Abaixo do alerta;0.0000;5
+Passagem;Agreste Potiguar;3233;2026-06-30;47.1966;46.8986;Abaixo do alerta;0.0000;3
+Montanhas;Leste Potiguar;11785;2026-06-30;47.1154;50.3400;Abaixo do alerta;0.0000;3
+Goianinha;Leste Potiguar;28422;2026-06-30;47.0906;48.6652;Abaixo do alerta;0.0000;6
+Parnamirim;Leste Potiguar;271713;2026-08-31;47.0039;44.1654;Abaixo do alerta;0.0000;1
+São Fernando;Central Potiguar;3606;2026-06-30;46.8698;44.3159;Abaixo do alerta;0.0000;3
+Caiçara do Norte;Central Potiguar;6479;2026-06-30;46.7614;45.7543;Abaixo do alerta;0.0000;4
+Touros;Leste Potiguar;34767;2026-08-31;46.6365;;Abaixo do alerta;0.0000;4
+Francisco Dantas;Oeste Potiguar;2758;2026-06-30;46.6019;49.5461;Abaixo do alerta;0.0000;1
+Encanto;Oeste Potiguar;6289;2026-08-31;46.4844;50.7808;Abaixo do alerta;0.0000;4
+Tenente Laurentino Cruz;Central Potiguar;6152;2026-08-31;46.4534;49.0290;Abaixo do alerta;0.0000;4
+Angicos;Central Potiguar;11985;2026-08-31;46.4473;47.5563;Abaixo do alerta;0.0000;4
+Pedro Avelino;Central Potiguar;6312;2026-08-31;46.2498;56.0538;Abaixo do alerta;0.0000;7
+Lagoa Nova;Central Potiguar;16203;2026-08-31;45.7836;40.1241;Abaixo do alerta;0.0000;2
+Marcelino Vieira;Oeste Potiguar;8083;2026-08-31;45.7294;44.8411;Abaixo do alerta;0.0000;2
+Areia Branca;Oeste Potiguar;24607;2026-08-31;45.6695;44.6058;Abaixo do alerta;0.0000;2
+Jardim do Seridó;Central Potiguar;11942;2026-06-30;45.6269;44.8158;Abaixo do alerta;0.0000;3
+José da Penha;Oeste Potiguar;5966;2026-08-31;45.5252;44.7088;Abaixo do alerta;0.0000;2
+Fernando Pedroza;Central Potiguar;3035;2026-06-30;45.4721;45.7203;Abaixo do alerta;0.0000;3
+Macau;Central Potiguar;28350;2026-06-30;45.4550;44.6008;Abaixo do alerta;0.0000;1
+Major Sales;Oeste Potiguar;4086;2026-08-31;45.3028;48.6928;Abaixo do alerta;0.0000;3
+Porto do Mangue;Oeste Potiguar;5351;2026-06-30;45.2665;38.4288;Abaixo do alerta;0.0000;4
+Pendências;Oeste Potiguar;12499;2026-08-31;45.1359;46.4271;Abaixo do alerta;0.0000;4
+Assú;Oeste Potiguar;59099;2026-08-31;45.0770;44.0353;Abaixo do alerta;0.0000;0
+Vera Cruz;Agreste Potiguar;11053;2026-08-31;44.9442;45.7156;Abaixo do alerta;0.0000;2
+Canguaretama;Leste Potiguar;30789;2026-06-30;44.7275;46.8009;Abaixo do alerta;0.0000;4
+Tibau do Sul;Leste Potiguar;18080;2026-06-30;44.2770;44.4828;Abaixo do alerta;0.0000;3
+São Vicente;Central Potiguar;6530;2026-08-31;44.1184;48.3730;Abaixo do alerta;0.0000;3
+Japi;Agreste Potiguar;5219;2026-06-30;44.1075;50.9204;Abaixo do alerta;0.0000;0
+Ouro Branco;Central Potiguar;5084;2026-06-30;44.0647;48.5930;Abaixo do alerta;0.0000;0
+Natal;Leste Potiguar;784249;2026-08-31;43.9005;43.7212;Abaixo do alerta;0.0000;0
+Riachuelo;Agreste Potiguar;7646;2026-06-30;43.8940;53.9509;Abaixo do alerta;0.0000;4
+Triunfo Potiguar;Oeste Potiguar;3477;2026-06-30;43.7056;43.6696;Abaixo do alerta;0.0000;4
+São Bento do Trairí;Agreste Potiguar;3890;2026-08-31;43.5720;45.8968;Abaixo do alerta;0.0000;4
+Ipueira;Central Potiguar;2090;2026-06-30;43.4932;44.9762;Abaixo do alerta;0.0000;3
+Bom Jesus;Agreste Potiguar;10308;2026-06-30;43.4537;44.4808;Abaixo do alerta;0.0000;0
+Brejinho;Agreste Potiguar;12638;2026-06-30;43.3554;45.5683;Abaixo do alerta;0.0000;2
+Riacho de Santana;Oeste Potiguar;4245;2026-06-30;43.2164;43.2692;Abaixo do alerta;0.0000;3
+Cruzeta;Central Potiguar;8245;2026-08-31;43.1234;49.8661;Abaixo do alerta;0.0000;4
+Pedra Grande;Leste Potiguar;3736;2026-06-30;43.1010;44.4444;Abaixo do alerta;0.0000;1
+São Gonçalo do Amarante;Leste Potiguar;124495;2026-08-31;43.0453;43.7541;Abaixo do alerta;0.0000;0
+Afonso Bezerra;Central Potiguar;11158;2026-06-30;42.8687;52.5760;Abaixo do alerta;0.0000;3
+São José do Seridó;Central Potiguar;4733;2026-06-30;42.7278;43.4575;Abaixo do alerta;0.0000;0
+Serrinha;Agreste Potiguar;6608;2026-08-31;42.7164;43.3981;Abaixo do alerta;0.0000;5
+Guamaré;Central Potiguar;16076;2026-08-31;42.7138;41.2246;Abaixo do alerta;0.0000;0
+Serrinha dos Pintos;Oeste Potiguar;4810;2026-06-30;42.5290;37.6420;Abaixo do alerta;0.0000;0
+Sítio Novo;Agreste Potiguar;4746;2026-06-30;42.4781;41.1981;Abaixo do alerta;0.0000;2
+Olho d'Água do Borges;Oeste Potiguar;3736;2026-06-30;42.3339;42.6080;Abaixo do alerta;0.0000;3
+Jandaíra;Agreste Potiguar;6752;2026-06-30;42.2731;40.7542;Abaixo do alerta;0.0000;1
+Tangará;Agreste Potiguar;13583;2026-08-31;42.0089;42.3224;Abaixo do alerta;0.0000;2
+Equador;Central Potiguar;5461;2026-08-31;42.0088;44.4648;Abaixo do alerta;0.0000;2
+Severiano Melo;Oeste Potiguar;5616;2026-06-30;41.9995;40.4183;Abaixo do alerta;0.0000;3
+Apodi;Oeste Potiguar;37486;2026-08-31;41.7528;42.5736;Abaixo do alerta;0.0000;1
+Água Nova;Oeste Potiguar;3029;2026-08-31;41.6792;38.9924;Abaixo do alerta;0.0000;0
+São Miguel;Oeste Potiguar;24422;2026-08-31;41.5220;42.2270;Abaixo do alerta;0.0000;4
+Mossoró;Oeste Potiguar;278587;2026-08-31;41.4724;40.6132;Abaixo do alerta;0.0000;0
+Paraú;Oeste Potiguar;3650;2026-08-31;41.2541;39.6599;Abaixo do alerta;0.0000;2
+Nísia Floresta;Leste Potiguar;34325;2026-06-30;41.2272;43.8785;Abaixo do alerta;0.0000;0
+Martins;Oeste Potiguar;8415;2026-06-30;41.2128;46.8519;Abaixo do alerta;0.0000;0
+Itajá;Oeste Potiguar;7551;2026-06-30;41.0428;40.1191;Abaixo do alerta;0.0000;0
+Carnaubais;Oeste Potiguar;10026;2026-06-30;40.9223;36.7147;Abaixo do alerta;0.0000;0
+Caiçara do Rio do Vento;Central Potiguar;3360;2026-06-30;40.8450;38.4839;Abaixo do alerta;0.0000;3
+Ielmo Marinho;Agreste Potiguar;11889;2026-06-30;40.7968;39.1334;Abaixo do alerta;0.0000;0
+Currais Novos;Central Potiguar;42922;2026-08-31;40.5589;39.4383;Abaixo do alerta;0.0000;3
+São Paulo do Potengi;Agreste Potiguar;17371;2026-06-30;40.5001;42.0249;Abaixo do alerta;0.0000;2
+Macaíba;Leste Potiguar;87056;2026-08-31;40.4971;42.5305;Abaixo do alerta;0.0000;0
+Rafael Godeiro;Oeste Potiguar;3005;2026-06-30;40.4324;40.8389;Abaixo do alerta;0.0000;0
+Senador Georgino Avelino;Leste Potiguar;4202;2026-06-30;40.3912;38.8384;Abaixo do alerta;0.0000;3
+Coronel João Pessoa;Oeste Potiguar;4297;2026-08-31;40.0415;42.5034;Abaixo do alerta;0.0000;3
+Lajes Pintadas;Agreste Potiguar;4950;2026-06-30;39.9425;44.4574;Abaixo do alerta;0.0000;2
+São Bento do Norte;Central Potiguar;3442;2026-06-30;39.8812;35.4581;Abaixo do alerta;0.0000;0
+Caraúbas;Oeste Potiguar;20182;2026-08-31;39.8337;40.4504;Abaixo do alerta;0.0000;4
+Serra Caiada;Agreste Potiguar;11203;2026-06-30;39.6594;39.3555;Abaixo do alerta;0.0000;1
+Pau dos Ferros;Oeste Potiguar;32123;2026-06-30;39.4955;39.8705;Abaixo do alerta;0.0000;0
+Santa Maria;Agreste Potiguar;5000;2026-06-30;39.4570;37.7952;Abaixo do alerta;0.0000;4
+Rodolfo Fernandes;Oeste Potiguar;4345;2026-06-30;39.1917;40.8356;Abaixo do alerta;0.0000;2
+Bodó;Central Potiguar;2360;2026-08-31;39.0337;31.5233;Abaixo do alerta;0.0000;1
+Campo Grande;Oeste Potiguar;10071;2026-06-30;38.9522;38.7756;Abaixo do alerta;0.0000;2
+Jaçanã;Agreste Potiguar;8053;2026-06-30;38.6576;42.7058;Abaixo do alerta;0.0000;2
+João Dias;Oeste Potiguar;2073;2026-06-30;38.4059;38.4830;Abaixo do alerta;0.0000;0
+Serra Negra do Norte;Central Potiguar;7800;2026-08-31;38.3240;33.0179;Abaixo do alerta;0.0000;0
+Acari;Central Potiguar;10855;2026-06-30;38.2473;37.0002;Abaixo do alerta;0.0000;0
+Ruy Barbosa;Agreste Potiguar;3253;2026-06-30;38.1285;34.3603;Abaixo do alerta;0.0000;1
+Baía Formosa;Leste Potiguar;9115;2026-06-30;38.1208;38.9900;Abaixo do alerta;0.0000;2
+Riacho da Cruz;Oeste Potiguar;2724;2026-06-30;38.1165;37.9454;Abaixo do alerta;0.0000;0
+Alto do Rodrigues;Oeste Potiguar;12874;2026-06-30;38.1139;39.0274;Abaixo do alerta;0.0000;0
+Serra de São Bento;Agreste Potiguar;5866;2026-08-31;37.8295;47.9186;Abaixo do alerta;0.0000;0
+Alexandria;Oeste Potiguar;14058;2026-06-30;37.7941;50.5482;Abaixo do alerta;0.0000;0
+Vila Flor;Leste Potiguar;3304;2026-06-30;37.7194;36.3305;Abaixo do alerta;0.0000;1
+Senador Elói de Souza;Agreste Potiguar;6027;2026-06-30;37.5087;38.5732;Abaixo do alerta;0.0000;4
+Umarizal;Oeste Potiguar;10655;2026-08-31;37.4785;40.0964;Abaixo do alerta;0.0000;2
+Venha-Ver;Oeste Potiguar;3005;2026-08-31;37.3022;36.8320;Abaixo do alerta;0.0000;4
+Lajes;Central Potiguar;10094;2026-06-30;36.7876;40.1165;Abaixo do alerta;0.0000;2
+Pedro Velho;Leste Potiguar;14197;2026-06-30;36.7432;38.4220;Abaixo do alerta;0.0000;4
+Governador Dix-Sept Rosado;Oeste Potiguar;12231;2026-06-30;36.7319;35.6437;Abaixo do alerta;0.0000;0
+Maxaranguape;Leste Potiguar;10534;2026-08-31;36.7042;43.0480;Abaixo do alerta;0.0000;4
+Florânia;Central Potiguar;10556;2026-06-30;36.6607;37.7160;Abaixo do alerta;0.0000;4
+Lucrécia;Oeste Potiguar;3576;2026-06-30;36.5214;36.9389;Abaixo do alerta;0.0000;0
+Santana do Seridó;Central Potiguar;2796;2026-08-31;35.6867;33.2071;Abaixo do alerta;0.0000;1
+Jucurutu;Oeste Potiguar;18304;2026-08-31;35.4408;33.4690;Abaixo do alerta;0.0000;1
+Lagoa de Velhos;Agreste Potiguar;2631;2026-08-31;35.3089;36.3274;Abaixo do alerta;0.0000;2
+Pilões;Oeste Potiguar;2992;2026-06-30;35.2771;34.6981;Abaixo do alerta;0.0000;0
+Lagoa de Pedras;Agreste Potiguar;7597;2026-08-31;34.9096;42.4754;Abaixo do alerta;0.0000;4
+Upanema;Oeste Potiguar;14048;2026-06-30;34.3636;31.3627;Abaixo do alerta;0.0000;0
+Nova Cruz;Agreste Potiguar;35523;2026-08-31;34.2811;35.1847;Abaixo do alerta;0.0000;5
+São João do Sabugi;Central Potiguar;6136;2026-06-30;34.2683;36.3835;Abaixo do alerta;0.0000;0
+Santo Antônio;Agreste Potiguar;22793;2026-06-30;34.1637;34.3318;Abaixo do alerta;0.0000;5
+Felipe Guerra;Oeste Potiguar;6472;2026-08-31;33.6276;33.7375;Abaixo do alerta;0.0000;4
+Janduís;Oeste Potiguar;4813;2026-06-30;32.8931;35.4088;Abaixo do alerta;0.0000;5
+Galinhos;Central Potiguar;2159;2026-06-30;32.2064;37.5190;Abaixo do alerta;0.0000;0
+Antônio Martins;Oeste Potiguar;6730;2026-06-30;30.9871;29.4368;Abaixo do alerta;0.0000;0
+Timbaúba dos Batistas;Central Potiguar;2424;2026-06-30;30.6914;29.1181;Abaixo do alerta;0.0000;1
+Parazinho;Agreste Potiguar;4945;2026-06-30;30.6752;29.7320;Abaixo do alerta;0.0000;0
+Almino Afonso;Oeste Potiguar;4802;2026-06-30;30.1110;33.9773;Abaixo do alerta;0.0000;0
+Viçosa;Oeste Potiguar;1900;2026-08-31;30.1074;30.6491;Abaixo do alerta;0.0000;1
+Serra do Mel;Oeste Potiguar;13819;2026-08-31;29.8218;21.9688;Abaixo do alerta;0.0000;0
+Coronel Ezequiel;Agreste Potiguar;5233;2026-06-30;29.1704;34.3486;Abaixo do alerta;0.0000;1
+Jundiá;Agreste Potiguar;3868;2026-06-30;28.4047;28.5114;Abaixo do alerta;0.0000;1
+Grossos;Oeste Potiguar;10281;2026-06-30;25.2120;23.4471;Abaixo do alerta;0.0000;0
+Tibau;Oeste Potiguar;5748;2026-08-31;23.3979;25.5021;Abaixo do alerta;0.0000;0

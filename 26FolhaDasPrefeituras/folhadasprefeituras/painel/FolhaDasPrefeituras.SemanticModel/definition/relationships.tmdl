@@ -1,0 +1,8 @@
+relationship fGestao_dMunicipio
+	fromColumn: fGestao.IdMunicipio
+	toColumn: dMunicipio.IdMunicipio
+
+relationship fGestao_dAno
+	fromColumn: fGestao.Ano
+	toColumn: dAno.Ano
+

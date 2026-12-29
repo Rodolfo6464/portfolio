@@ -1,0 +1,40 @@
+{
+  "name": "Vinho e creme",
+  "dataColors": [
+    "#7A1F2B",
+    "#C98A93",
+    "#7C8B99",
+    "#B8C2CC",
+    "#B5838D",
+    "#5E1620",
+    "#D9CFC7",
+    "#2A1F1B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2A1F1B",
+  "tableAccent": "#7A1F2B",
+  "good": "#7C8B99",
+  "bad": "#7A1F2B",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#6B5650",
+      "fontSize": 10
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#7A1F2B",
+      "fontSize": 26
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2A1F1B",
+      "fontSize": 12
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2A1F1B",
+      "fontSize": 11
+    }
+  }
+}

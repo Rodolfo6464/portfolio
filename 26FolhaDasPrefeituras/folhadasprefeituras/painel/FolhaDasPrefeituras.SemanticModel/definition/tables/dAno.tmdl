@@ -1,0 +1,22 @@
+/// Anos. 2026 traz o relatório de junho ou de agosto
+table dAno
+	lineageTag: 3a4a9ce6-a66c-5871-b84e-5ae1c157b3bc
+
+	column Ano
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 91c2573f-1d92-5ba3-9dbc-5959664af16d
+		summarizeBy: none
+		sourceColumn: Ano
+
+	partition dAno = m
+		mode: import
+		source =
+				let
+				    Lista = {2018..2026},
+				    Tabela = Table.FromList(Lista, Splitter.SplitByNothing(), {"Ano"}),
+				    Tipos = Table.TransformColumnTypes(Tabela, {{"Ano", Int64.Type}})
+				in
+				    Tipos
+

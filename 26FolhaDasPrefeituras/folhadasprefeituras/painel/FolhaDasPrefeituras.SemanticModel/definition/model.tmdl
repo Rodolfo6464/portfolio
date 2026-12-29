@@ -1,0 +1,18 @@
+model FolhaDasPrefeituras
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Pasta", "dMunicipio", "dAno", "fGestao", "pReajuste", "Medidas"]
+
+ref table dMunicipio
+ref table dAno
+ref table fGestao
+ref table pReajuste
+ref table Medidas
+

@@ -1,0 +1,94 @@
+/// Um relatório por prefeitura e ano: dezembro de 2018 a 2025 e o mais recente de 2026
+table fGestao
+	lineageTag: 821d8670-44fb-5943-ac8e-bdd32a38f03f
+
+	column IdMunicipio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f4a06869-f3d1-506a-be22-176c8772730b
+		summarizeBy: none
+		sourceColumn: IdMunicipio
+
+	column Ano
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9f8ab08e-00ef-5701-9328-b502d7c3bcd3
+		summarizeBy: none
+		sourceColumn: Ano
+
+	/// Fim do período do relatório
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: a09854ed-c97b-55d3-a75f-01533c277f48
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Despesa total com pessoal, em 12 meses
+	column Pessoal
+		dataType: double
+		isHidden
+		lineageTag: 1d2e8c69-7105-55f3-8850-3c5f38c56490
+		summarizeBy: none
+		sourceColumn: Pessoal
+
+	/// Receita corrente líquida ajustada, em 12 meses
+	column Receita
+		dataType: double
+		isHidden
+		lineageTag: 96eb793c-9f18-5348-9b2a-7924445acb89
+		summarizeBy: none
+		sourceColumn: Receita
+
+	/// Antes de tirar o que a lei não conta
+	column Bruta
+		dataType: double
+		isHidden
+		lineageTag: 3b345b92-7238-55f6-b83b-cb6421fc850f
+		summarizeBy: none
+		sourceColumn: Bruta
+
+	/// Despesas que a lei não conta no limite
+	column NaoComputada
+		dataType: double
+		isHidden
+		lineageTag: 7bc80a8e-f67d-5193-864d-4459eda06aa2
+		summarizeBy: none
+		sourceColumn: NaoComputada
+
+	column Ativos
+		dataType: double
+		isHidden
+		lineageTag: ba17602d-64dd-5b29-bb09-952fa21ef2f4
+		summarizeBy: none
+		sourceColumn: Ativos
+
+	column Inativos
+		dataType: double
+		isHidden
+		lineageTag: 95c4d7b5-9248-524a-a8b1-e1513b608d2f
+		summarizeBy: none
+		sourceColumn: Inativos
+
+	/// Leva o valor para preços de novembro de 2026
+	column FatorIPCA
+		dataType: double
+		isHidden
+		lineageTag: c7ecfe25-724d-59eb-a59c-326854801e67
+		summarizeBy: none
+		sourceColumn: FatorIPCA
+
+	partition fGestao = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "fGestao.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdMunicipio", Int64.Type}, {"Ano", Int64.Type}, {"Data", type date}, {"Pessoal", type number}, {"Receita", type number}, {"Bruta", type number}, {"NaoComputada", type number}, {"Ativos", type number}, {"Inativos", type number}, {"FatorIPCA", type number}}, "en-US")
+				in
+				    Tipos
+

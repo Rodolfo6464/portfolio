@@ -1,0 +1,54 @@
+/// Municípios do Rio Grande do Norte
+table dMunicipio
+	lineageTag: 235896df-220c-5eca-b173-e4ff12967f0b
+
+	column IdMunicipio
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 1314c5dc-3428-5e90-930b-b4567aeb0d02
+		summarizeBy: none
+		sourceColumn: IdMunicipio
+
+	column Municipio
+		dataType: string
+		lineageTag: f10f276c-476c-5b4c-882b-b463c2475651
+		summarizeBy: none
+		sourceColumn: Municipio
+
+	column Mesorregiao
+		dataType: string
+		lineageTag: b45b6fe1-0fe6-59b9-af15-8016c0177d66
+		summarizeBy: none
+		sourceColumn: Mesorregiao
+
+	column Microrregiao
+		dataType: string
+		lineageTag: 4317e86c-395d-5b22-a0cd-01065287b56c
+		summarizeBy: none
+		sourceColumn: Microrregiao
+
+	column Populacao
+		dataType: int64
+		formatString: #,0
+		lineageTag: 440f23f0-bc0e-5893-819e-9eeaf93d3794
+		summarizeBy: none
+		sourceColumn: Populacao
+
+	column Porte
+		dataType: string
+		lineageTag: f6289b9e-e3b1-58b5-94ef-877a5bc09529
+		summarizeBy: none
+		sourceColumn: Porte
+
+	partition dMunicipio = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "dMunicipio.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdMunicipio", Int64.Type}, {"Municipio", type text}, {"Mesorregiao", type text}, {"Microrregiao", type text}, {"Populacao", Int64.Type}, {"Porte", type text}}, "en-US")
+				in
+				    Tipos
+

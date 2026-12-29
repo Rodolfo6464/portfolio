@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FolhaDasPrefeituras"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8e04d5a5-134c-5979-9a8d-9736f54cc4a7"
+  }
+}
