@@ -1,0 +1,243 @@
+codigo;grupo;publico;nome;medida
+20573;modalidade;pessoas;Cheque especial;saldo
+21113;modalidade;pessoas;Cheque especial;inadimplencia
+20574;modalidade;pessoas;Pessoal sem consignação;saldo
+21114;modalidade;pessoas;Pessoal sem consignação;inadimplencia
+20575;modalidade;pessoas;Renegociação de dívidas;saldo
+21115;modalidade;pessoas;Renegociação de dívidas;inadimplencia
+20576;modalidade;pessoas;Consignado privado;saldo
+21116;modalidade;pessoas;Consignado privado;inadimplencia
+20577;modalidade;pessoas;Consignado de servidores;saldo
+21117;modalidade;pessoas;Consignado de servidores;inadimplencia
+20578;modalidade;pessoas;Consignado do INSS;saldo
+21118;modalidade;pessoas;Consignado do INSS;inadimplencia
+20581;modalidade;pessoas;Veículos;saldo
+21121;modalidade;pessoas;Veículos;inadimplencia
+20582;modalidade;pessoas;Outros bens;saldo
+21122;modalidade;pessoas;Outros bens;inadimplencia
+20586;modalidade;pessoas;Arrendamento;saldo
+21126;modalidade;pessoas;Arrendamento;inadimplencia
+20590;modalidade;pessoas;Cartão de crédito;saldo
+21129;modalidade;pessoas;Cartão de crédito;inadimplencia
+20591;modalidade;pessoas;Desconto de cheques;saldo
+21130;modalidade;pessoas;Desconto de cheques;inadimplencia
+20592;modalidade;pessoas;Outros livres;saldo
+21131;modalidade;pessoas;Outros livres;inadimplencia
+20607;modalidade;pessoas;Rural a taxa de mercado;saldo
+21146;modalidade;pessoas;Rural a taxa de mercado;inadimplencia
+20608;modalidade;pessoas;Rural a taxa regulada;saldo
+21147;modalidade;pessoas;Rural a taxa regulada;inadimplencia
+20612;modalidade;pessoas;Imobiliário;saldo
+21151;modalidade;pessoas;Imobiliário;inadimplencia
+20616;modalidade;pessoas;BNDES;saldo
+21155;modalidade;pessoas;BNDES;inadimplencia
+21159;modalidade;pessoas;Microcrédito;inadimplencia
+21160;modalidade;pessoas;Outros direcionados;inadimplencia
+20539;total;pessoas;Total geral;saldo
+21082;total;pessoas;Total geral;inadimplencia
+20540;total;pessoas;Empresas;saldo
+21083;total;pessoas;Empresas;inadimplencia
+20541;total;pessoas;Pessoas;saldo
+21084;total;pessoas;Pessoas;inadimplencia
+20570;total;pessoas;Pessoas, crédito livre;saldo
+21112;total;pessoas;Pessoas, crédito livre;inadimplencia
+20606;total;pessoas;Pessoas, direcionado;saldo
+21145;total;pessoas;Pessoas, direcionado;inadimplencia
+20609;total;pessoas;Crédito rural;saldo
+21148;total;pessoas;Crédito rural;inadimplencia
+20587;total;pessoas;Cartão rotativo;saldo
+21127;total;pessoas;Cartão rotativo;inadimplencia
+20588;total;pessoas;Cartão parcelado;saldo
+21128;total;pessoas;Cartão parcelado;inadimplencia
+14002;estado;pessoas;AC;saldo
+15861;estado;pessoas;AC;inadimplencia
+14003;estado;pessoas;AL;saldo
+15862;estado;pessoas;AL;inadimplencia
+14004;estado;pessoas;AP;saldo
+15863;estado;pessoas;AP;inadimplencia
+14005;estado;pessoas;AM;saldo
+15864;estado;pessoas;AM;inadimplencia
+14006;estado;pessoas;BA;saldo
+15865;estado;pessoas;BA;inadimplencia
+14007;estado;pessoas;CE;saldo
+15866;estado;pessoas;CE;inadimplencia
+14008;estado;pessoas;DF;saldo
+15867;estado;pessoas;DF;inadimplencia
+14009;estado;pessoas;ES;saldo
+15868;estado;pessoas;ES;inadimplencia
+14010;estado;pessoas;GO;saldo
+15869;estado;pessoas;GO;inadimplencia
+14011;estado;pessoas;MA;saldo
+15870;estado;pessoas;MA;inadimplencia
+14012;estado;pessoas;MT;saldo
+15871;estado;pessoas;MT;inadimplencia
+14013;estado;pessoas;MS;saldo
+15872;estado;pessoas;MS;inadimplencia
+14014;estado;pessoas;MG;saldo
+15873;estado;pessoas;MG;inadimplencia
+14015;estado;pessoas;PA;saldo
+15874;estado;pessoas;PA;inadimplencia
+14016;estado;pessoas;PB;saldo
+15875;estado;pessoas;PB;inadimplencia
+14017;estado;pessoas;PR;saldo
+15876;estado;pessoas;PR;inadimplencia
+14018;estado;pessoas;PE;saldo
+15877;estado;pessoas;PE;inadimplencia
+14019;estado;pessoas;PI;saldo
+15878;estado;pessoas;PI;inadimplencia
+14020;estado;pessoas;RJ;saldo
+15879;estado;pessoas;RJ;inadimplencia
+14021;estado;pessoas;RN;saldo
+15880;estado;pessoas;RN;inadimplencia
+14022;estado;pessoas;RS;saldo
+15881;estado;pessoas;RS;inadimplencia
+14023;estado;pessoas;RO;saldo
+15882;estado;pessoas;RO;inadimplencia
+14024;estado;pessoas;RR;saldo
+15883;estado;pessoas;RR;inadimplencia
+14025;estado;pessoas;SC;saldo
+15884;estado;pessoas;SC;inadimplencia
+14026;estado;pessoas;SP;saldo
+15885;estado;pessoas;SP;inadimplencia
+14027;estado;pessoas;SE;saldo
+15886;estado;pessoas;SE;inadimplencia
+14028;estado;pessoas;TO;saldo
+15887;estado;pessoas;TO;inadimplencia
+14083;regiao;pessoas;Norte;saldo
+15888;regiao;pessoas;Norte;inadimplencia
+14084;regiao;pessoas;Nordeste;saldo
+15889;regiao;pessoas;Nordeste;inadimplencia
+14085;regiao;pessoas;Centro-Oeste;saldo
+15890;regiao;pessoas;Centro-Oeste;inadimplencia
+14086;regiao;pessoas;Sudeste;saldo
+15891;regiao;pessoas;Sudeste;inadimplencia
+14087;regiao;pessoas;Sul;saldo
+15892;regiao;pessoas;Sul;inadimplencia
+14029;estado;empresas;AC;saldo
+15893;estado;empresas;AC;inadimplencia
+14030;estado;empresas;AL;saldo
+15894;estado;empresas;AL;inadimplencia
+14031;estado;empresas;AP;saldo
+15895;estado;empresas;AP;inadimplencia
+14032;estado;empresas;AM;saldo
+15896;estado;empresas;AM;inadimplencia
+14033;estado;empresas;BA;saldo
+15897;estado;empresas;BA;inadimplencia
+14034;estado;empresas;CE;saldo
+15898;estado;empresas;CE;inadimplencia
+14035;estado;empresas;DF;saldo
+15899;estado;empresas;DF;inadimplencia
+14036;estado;empresas;ES;saldo
+15900;estado;empresas;ES;inadimplencia
+14037;estado;empresas;GO;saldo
+15901;estado;empresas;GO;inadimplencia
+14038;estado;empresas;MA;saldo
+15902;estado;empresas;MA;inadimplencia
+14039;estado;empresas;MT;saldo
+15903;estado;empresas;MT;inadimplencia
+14040;estado;empresas;MS;saldo
+15904;estado;empresas;MS;inadimplencia
+14041;estado;empresas;MG;saldo
+15905;estado;empresas;MG;inadimplencia
+14042;estado;empresas;PA;saldo
+15906;estado;empresas;PA;inadimplencia
+14043;estado;empresas;PB;saldo
+15907;estado;empresas;PB;inadimplencia
+14044;estado;empresas;PR;saldo
+15908;estado;empresas;PR;inadimplencia
+14045;estado;empresas;PE;saldo
+15909;estado;empresas;PE;inadimplencia
+14046;estado;empresas;PI;saldo
+15910;estado;empresas;PI;inadimplencia
+14047;estado;empresas;RJ;saldo
+15911;estado;empresas;RJ;inadimplencia
+14048;estado;empresas;RN;saldo
+15912;estado;empresas;RN;inadimplencia
+14049;estado;empresas;RS;saldo
+15913;estado;empresas;RS;inadimplencia
+14050;estado;empresas;RO;saldo
+15914;estado;empresas;RO;inadimplencia
+14051;estado;empresas;RR;saldo
+15915;estado;empresas;RR;inadimplencia
+14052;estado;empresas;SC;saldo
+15916;estado;empresas;SC;inadimplencia
+14053;estado;empresas;SP;saldo
+15917;estado;empresas;SP;inadimplencia
+14054;estado;empresas;SE;saldo
+15918;estado;empresas;SE;inadimplencia
+14055;estado;empresas;TO;saldo
+15919;estado;empresas;TO;inadimplencia
+14088;regiao;empresas;Norte;saldo
+15920;regiao;empresas;Norte;inadimplencia
+14089;regiao;empresas;Nordeste;saldo
+15921;regiao;empresas;Nordeste;inadimplencia
+14090;regiao;empresas;Centro-Oeste;saldo
+15922;regiao;empresas;Centro-Oeste;inadimplencia
+14091;regiao;empresas;Sudeste;saldo
+15923;regiao;empresas;Sudeste;inadimplencia
+14092;regiao;empresas;Sul;saldo
+15924;regiao;empresas;Sul;inadimplencia
+14056;estado;todos;AC;saldo
+15925;estado;todos;AC;inadimplencia
+14057;estado;todos;AL;saldo
+15926;estado;todos;AL;inadimplencia
+14058;estado;todos;AP;saldo
+15927;estado;todos;AP;inadimplencia
+14059;estado;todos;AM;saldo
+15928;estado;todos;AM;inadimplencia
+14060;estado;todos;BA;saldo
+15929;estado;todos;BA;inadimplencia
+14061;estado;todos;CE;saldo
+15930;estado;todos;CE;inadimplencia
+14062;estado;todos;DF;saldo
+15931;estado;todos;DF;inadimplencia
+14063;estado;todos;ES;saldo
+15932;estado;todos;ES;inadimplencia
+14064;estado;todos;GO;saldo
+15933;estado;todos;GO;inadimplencia
+14065;estado;todos;MA;saldo
+15934;estado;todos;MA;inadimplencia
+14066;estado;todos;MT;saldo
+15935;estado;todos;MT;inadimplencia
+14067;estado;todos;MS;saldo
+15936;estado;todos;MS;inadimplencia
+14068;estado;todos;MG;saldo
+15937;estado;todos;MG;inadimplencia
+14069;estado;todos;PA;saldo
+15938;estado;todos;PA;inadimplencia
+14070;estado;todos;PB;saldo
+15939;estado;todos;PB;inadimplencia
+14071;estado;todos;PR;saldo
+15940;estado;todos;PR;inadimplencia
+14072;estado;todos;PE;saldo
+15941;estado;todos;PE;inadimplencia
+14073;estado;todos;PI;saldo
+15942;estado;todos;PI;inadimplencia
+14074;estado;todos;RJ;saldo
+15943;estado;todos;RJ;inadimplencia
+14075;estado;todos;RN;saldo
+15944;estado;todos;RN;inadimplencia
+14076;estado;todos;RS;saldo
+15945;estado;todos;RS;inadimplencia
+14077;estado;todos;RO;saldo
+15946;estado;todos;RO;inadimplencia
+14078;estado;todos;RR;saldo
+15947;estado;todos;RR;inadimplencia
+14079;estado;todos;SC;saldo
+15948;estado;todos;SC;inadimplencia
+14080;estado;todos;SP;saldo
+15949;estado;todos;SP;inadimplencia
+14081;estado;todos;SE;saldo
+15950;estado;todos;SE;inadimplencia
+14082;estado;todos;TO;saldo
+15951;estado;todos;TO;inadimplencia
+14093;regiao;todos;Norte;saldo
+15952;regiao;todos;Norte;inadimplencia
+14094;regiao;todos;Nordeste;saldo
+15953;regiao;todos;Nordeste;inadimplencia
+14095;regiao;todos;Centro-Oeste;saldo
+15954;regiao;todos;Centro-Oeste;inadimplencia
+14096;regiao;todos;Sudeste;saldo
+15955;regiao;todos;Sudeste;inadimplencia
+14097;regiao;todos;Sul;saldo
+15956;regiao;todos;Sul;inadimplencia

@@ -1,0 +1,4726 @@
+mes;nome;taxa;saldo
+2011-03-01;Arrendamento;6.49;51331
+2011-03-01;BNDES;3.25;23597
+2011-03-01;Cartão de crédito;7.63;97502
+2011-03-01;Cartão parcelado;1.58;7537
+2011-03-01;Cartão rotativo;30.06;24356
+2011-03-01;Cheque especial;10.82;21204
+2011-03-01;Consignado de servidores;2.97;87332
+2011-03-01;Consignado do INSS;1.66;42716
+2011-03-01;Consignado privado;4.74;12400
+2011-03-01;Crédito rural;2.10;66705
+2011-03-01;Demais direcionados;8.24;4164
+2011-03-01;Desconto de cheques;2.51;1396
+2011-03-01;Empresas;1.96;958884
+2011-03-01;Imobiliário;2.27;142455
+2011-03-01;Outros bens;10.66;9236
+2011-03-01;Outros livres;9.43;11152
+2011-03-01;Pessoal sem consignação;6.90;67845
+2011-03-01;Pessoas;4.62;800794
+2011-03-01;Pessoas, crédito livre;5.54;563875
+2011-03-01;Pessoas, direcionado;2.43;236919
+2011-03-01;Renegociação de dívidas;17.04;12166
+2011-03-01;Rural a taxa de mercado;2.36;3243
+2011-03-01;Rural a taxa regulada;2.08;63461
+2011-03-01;Total geral;3.17;1759678
+2011-03-01;Veículos;3.66;149594
+2011-04-01;Arrendamento;6.46;49520
+2011-04-01;BNDES;3.07;23831
+2011-04-01;Cartão de crédito;7.65;98146
+2011-04-01;Cartão parcelado;2.07;7404
+2011-04-01;Cartão rotativo;29.18;25202
+2011-04-01;Cheque especial;10.97;21579
+2011-04-01;Consignado de servidores;2.98;88239
+2011-04-01;Consignado do INSS;1.63;43366
+2011-04-01;Consignado privado;4.74;12629
+2011-04-01;Crédito rural;1.94;67492
+2011-04-01;Demais direcionados;7.40;4222
+2011-04-01;Desconto de cheques;3.25;1419
+2011-04-01;Empresas;2.04;971825
+2011-04-01;Imobiliário;2.17;145661
+2011-04-01;Outros bens;10.92;9150
+2011-04-01;Outros livres;10.52;11689
+2011-04-01;Pessoal sem consignação;7.09;69215
+2011-04-01;Pessoas;4.67;811662
+2011-04-01;Pessoas, crédito livre;5.68;570454
+2011-04-01;Pessoas, direcionado;2.30;241207
+2011-04-01;Renegociação de dívidas;17.13;12586
+2011-04-01;Rural a taxa de mercado;2.41;3286
+2011-04-01;Rural a taxa regulada;1.92;64207
+2011-04-01;Total geral;3.24;1783487
+2011-04-01;Veículos;3.95;152917
+2011-05-01;Arrendamento;6.60;47721
+2011-05-01;BNDES;3.04;23771
+2011-05-01;Cartão de crédito;7.91;100054
+2011-05-01;Cartão parcelado;2.44;7775
+2011-05-01;Cartão rotativo;31.80;24286
+2011-05-01;Cheque especial;10.95;22187
+2011-05-01;Consignado de servidores;2.98;89710
+2011-05-01;Consignado do INSS;1.69;43451
+2011-05-01;Consignado privado;4.78;12875
+2011-05-01;Crédito rural;1.72;68225
+2011-05-01;Demais direcionados;8.14;4293
+2011-05-01;Desconto de cheques;3.01;1456
+2011-05-01;Empresas;2.15;986470
+2011-05-01;Imobiliário;2.36;150984
+2011-05-01;Outros bens;11.50;9130
+2011-05-01;Outros livres;10.27;11903
+2011-05-01;Pessoal sem consignação;7.44;70433
+2011-05-01;Pessoas;4.82;825658
+2011-05-01;Pessoas, crédito livre;5.88;578386
+2011-05-01;Pessoas, direcionado;2.35;247273
+2011-05-01;Renegociação de dívidas;16.82;13169
+2011-05-01;Rural a taxa de mercado;2.17;3218
+2011-05-01;Rural a taxa regulada;1.69;65007
+2011-05-01;Total geral;3.37;1812128
+2011-05-01;Veículos;4.29;156296
+2011-06-01;Arrendamento;6.74;46086
+2011-06-01;BNDES;2.87;23542
+2011-06-01;Cartão de crédito;7.99;100518
+2011-06-01;Cartão parcelado;3.02;7898
+2011-06-01;Cartão rotativo;32.54;23960
+2011-06-01;Cheque especial;10.84;22484
+2011-06-01;Consignado de servidores;3.00;91174
+2011-06-01;Consignado do INSS;1.56;43894
+2011-06-01;Consignado privado;4.85;13121
+2011-06-01;Crédito rural;1.56;68648
+2011-06-01;Demais direcionados;7.59;4104
+2011-06-01;Desconto de cheques;2.88;1526
+2011-06-01;Empresas;2.09;1002021
+2011-06-01;Imobiliário;2.17;156575
+2011-06-01;Outros bens;11.85;9122
+2011-06-01;Outros livres;9.74;11974
+2011-06-01;Pessoal sem consignação;7.38;72007
+2011-06-01;Pessoas;4.79;838136
+2011-06-01;Pessoas, crédito livre;5.93;585267
+2011-06-01;Pessoas, direcionado;2.17;252869
+2011-06-01;Renegociação de dívidas;16.60;13775
+2011-06-01;Rural a taxa de mercado;1.85;3147
+2011-06-01;Rural a taxa regulada;1.55;65501
+2011-06-01;Total geral;3.32;1840157
+2011-06-01;Veículos;4.49;159586
+2011-07-01;Arrendamento;6.82;44463
+2011-07-01;BNDES;2.80;23803
+2011-07-01;Cartão de crédito;8.46;101791
+2011-07-01;Cartão parcelado;3.23;8217
+2011-07-01;Cartão rotativo;34.73;24035
+2011-07-01;Cheque especial;11.60;21550
+2011-07-01;Consignado de servidores;3.03;92761
+2011-07-01;Consignado do INSS;1.56;44462
+2011-07-01;Consignado privado;4.94;13054
+2011-07-01;Crédito rural;1.46;67723
+2011-07-01;Demais direcionados;8.98;4074
+2011-07-01;Desconto de cheques;2.97;1517
+2011-07-01;Empresas;2.18;1012580
+2011-07-01;Imobiliário;2.08;162388
+2011-07-01;Outros bens;12.32;9108
+2011-07-01;Outros livres;9.11;12738
+2011-07-01;Pessoal sem consignação;7.62;72312
+2011-07-01;Pessoas;4.90;849018
+2011-07-01;Pessoas, crédito livre;6.13;591030
+2011-07-01;Pessoas, direcionado;2.08;257987
+2011-07-01;Renegociação de dívidas;16.28;14331
+2011-07-01;Rural a taxa de mercado;1.87;3059
+2011-07-01;Rural a taxa regulada;1.44;64664
+2011-07-01;Total geral;3.42;1861598
+2011-07-01;Veículos;4.75;162943
+2011-08-01;Arrendamento;6.84;42462
+2011-08-01;BNDES;2.93;23761
+2011-08-01;Cartão de crédito;8.82;103553
+2011-08-01;Cartão parcelado;3.48;8465
+2011-08-01;Cartão rotativo;37.06;23842
+2011-08-01;Cheque especial;12.35;22468
+2011-08-01;Consignado de servidores;3.02;95331
+2011-08-01;Consignado do INSS;1.57;44993
+2011-08-01;Consignado privado;4.86;13362
+2011-08-01;Crédito rural;1.41;69595
+2011-08-01;Demais direcionados;7.65;3967
+2011-08-01;Desconto de cheques;3.13;1499
+2011-08-01;Empresas;2.15;1025674
+2011-08-01;Imobiliário;1.97;171792
+2011-08-01;Outros bens;12.89;9137
+2011-08-01;Outros livres;7.20;11826
+2011-08-01;Pessoal sem consignação;7.92;73732
+2011-08-01;Pessoas;4.97;869039
+2011-08-01;Pessoas, crédito livre;6.31;599924
+2011-08-01;Pessoas, direcionado;2.00;269115
+2011-08-01;Renegociação de dívidas;16.90;14975
+2011-08-01;Rural a taxa de mercado;1.91;3205
+2011-08-01;Rural a taxa regulada;1.39;66390
+2011-08-01;Total geral;3.45;1894713
+2011-08-01;Veículos;5.00;166586
+2011-09-01;Arrendamento;6.90;40506
+2011-09-01;BNDES;2.91;23844
+2011-09-01;Cartão de crédito;8.89;104059
+2011-09-01;Cartão parcelado;3.13;8440
+2011-09-01;Cartão rotativo;36.47;24648
+2011-09-01;Cheque especial;12.36;22628
+2011-09-01;Consignado de servidores;2.96;96802
+2011-09-01;Consignado do INSS;1.56;45379
+2011-09-01;Consignado privado;5.15;13861
+2011-09-01;Crédito rural;1.39;71655
+2011-09-01;Demais direcionados;7.35;3920
+2011-09-01;Desconto de cheques;3.18;1512
+2011-09-01;Empresas;2.14;1053850
+2011-09-01;Imobiliário;2.04;175537
+2011-09-01;Outros bens;13.06;9133
+2011-09-01;Outros livres;6.86;12037
+2011-09-01;Pessoal sem consignação;8.04;75579
+2011-09-01;Pessoas;5.03;881931
+2011-09-01;Pessoas, crédito livre;6.39;606977
+2011-09-01;Pessoas, direcionado;2.04;274954
+2011-09-01;Renegociação de dívidas;17.00;15519
+2011-09-01;Rural a taxa de mercado;1.88;3271
+2011-09-01;Rural a taxa regulada;1.37;68384
+2011-09-01;Total geral;3.46;1935781
+2011-09-01;Veículos;5.23;169960
+2011-10-01;Arrendamento;7.11;38638
+2011-10-01;BNDES;2.81;24206
+2011-10-01;Cartão de crédito;8.78;105203
+2011-10-01;Cartão parcelado;2.47;8231
+2011-10-01;Cartão rotativo;36.23;24936
+2011-10-01;Cheque especial;12.32;23487
+2011-10-01;Consignado de servidores;3.03;97760
+2011-10-01;Consignado do INSS;1.62;45991
+2011-10-01;Consignado privado;5.40;13939
+2011-10-01;Crédito rural;1.53;73273
+2011-10-01;Demais direcionados;8.38;3913
+2011-10-01;Desconto de cheques;3.20;1541
+2011-10-01;Empresas;2.23;1056671
+2011-10-01;Imobiliário;2.26;180111
+2011-10-01;Outros bens;12.49;9134
+2011-10-01;Outros livres;6.78;11956
+2011-10-01;Pessoal sem consignação;8.26;76862
+2011-10-01;Pessoas;5.17;893987
+2011-10-01;Pessoas, crédito livre;6.53;612484
+2011-10-01;Pessoas, direcionado;2.21;281504
+2011-10-01;Renegociação de dívidas;17.43;16002
+2011-10-01;Rural a taxa de mercado;2.33;3346
+2011-10-01;Rural a taxa regulada;1.49;69927
+2011-10-01;Total geral;3.58;1950658
+2011-10-01;Veículos;5.55;171971
+2011-11-01;Arrendamento;7.32;36825
+2011-11-01;BNDES;2.62;24494
+2011-11-01;Cartão de crédito;8.86;108797
+2011-11-01;Cartão parcelado;2.84;8503
+2011-11-01;Cartão rotativo;36.87;25474
+2011-11-01;Cheque especial;12.31;22977
+2011-11-01;Consignado de servidores;3.03;99250
+2011-11-01;Consignado do INSS;1.62;46210
+2011-11-01;Consignado privado;5.60;14068
+2011-11-01;Crédito rural;1.44;74460
+2011-11-01;Demais direcionados;7.56;4006
+2011-11-01;Desconto de cheques;2.43;1557
+2011-11-01;Empresas;2.20;1080026
+2011-11-01;Imobiliário;2.24;185538
+2011-11-01;Outros bens;12.53;9221
+2011-11-01;Outros livres;6.01;11658
+2011-11-01;Pessoal sem consignação;8.38;78388
+2011-11-01;Pessoas;5.22;908586
+2011-11-01;Pessoas, crédito livre;6.65;620089
+2011-11-01;Pessoas, direcionado;2.15;288498
+2011-11-01;Renegociação de dívidas;18.01;16540
+2011-11-01;Rural a taxa de mercado;2.41;3392
+2011-11-01;Rural a taxa regulada;1.39;71068
+2011-11-01;Total geral;3.58;1988613
+2011-11-01;Veículos;5.79;174597
+2011-12-01;Arrendamento;7.48;34958
+2011-12-01;BNDES;2.52;24767
+2011-12-01;Cartão de crédito;8.54;114120
+2011-12-01;Cartão parcelado;3.92;8917
+2011-12-01;Cartão rotativo;38.97;24115
+2011-12-01;Cheque especial;13.56;20864
+2011-12-01;Consignado de servidores;3.00;98862
+2011-12-01;Consignado do INSS;1.59;44707
+2011-12-01;Consignado privado;5.67;14777
+2011-12-01;Crédito rural;1.47;76160
+2011-12-01;Demais direcionados;8.36;4234
+2011-12-01;Desconto de cheques;2.38;1608
+2011-12-01;Empresas;2.15;1112355
+2011-12-01;Imobiliário;2.05;190155
+2011-12-01;Outros bens;12.15;9458
+2011-12-01;Outros livres;5.36;12389
+2011-12-01;Pessoal sem consignação;8.51;79699
+2011-12-01;Pessoas;5.22;921598
+2011-12-01;Pessoas, crédito livre;6.72;626283
+2011-12-01;Pessoas, direcionado;2.03;295315
+2011-12-01;Renegociação de dívidas;18.40;17113
+2011-12-01;Rural a taxa de mercado;2.01;3392
+2011-12-01;Rural a taxa regulada;1.44;72767
+2011-12-01;Total geral;3.54;2033954
+2011-12-01;Veículos;5.98;177728
+2012-01-01;Arrendamento;7.91;33300
+2012-01-01;BNDES;2.67;25296
+2012-01-01;Cartão de crédito;8.74;113170
+2012-01-01;Cartão parcelado;4.10;9182
+2012-01-01;Cartão rotativo;38.27;24848
+2012-01-01;Cheque especial;13.27;23321
+2012-01-01;Consignado de servidores;3.04;99925
+2012-01-01;Consignado do INSS;1.66;45915
+2012-01-01;Consignado privado;5.71;15079
+2012-01-01;Crédito rural;1.54;76947
+2012-01-01;Demais direcionados;8.11;4208
+2012-01-01;Desconto de cheques;2.44;1565
+2012-01-01;Empresas;2.22;1099064
+2012-01-01;Imobiliário;2.02;195229
+2012-01-01;Outros bens;12.10;9502
+2012-01-01;Outros livres;6.18;12501
+2012-01-01;Pessoal sem consignação;8.77;80563
+2012-01-01;Pessoas;5.36;934121
+2012-01-01;Pessoas, crédito livre;6.94;632440
+2012-01-01;Pessoas, direcionado;2.05;301681
+2012-01-01;Renegociação de dívidas;19.15;17462
+2012-01-01;Rural a taxa de mercado;2.08;3458
+2012-01-01;Rural a taxa regulada;1.51;73489
+2012-01-01;Total geral;3.66;2033185
+2012-01-01;Veículos;6.26;180138
+2012-02-01;Arrendamento;8.34;31745
+2012-02-01;BNDES;2.59;25723
+2012-02-01;Cartão de crédito;8.79;110074
+2012-02-01;Cartão parcelado;3.79;9243
+2012-02-01;Cartão rotativo;36.41;25622
+2012-02-01;Cheque especial;12.45;24219
+2012-02-01;Consignado de servidores;3.01;101150
+2012-02-01;Consignado do INSS;1.69;47453
+2012-02-01;Consignado privado;5.63;15236
+2012-02-01;Crédito rural;1.39;77451
+2012-02-01;Demais direcionados;9.07;4219
+2012-02-01;Desconto de cheques;2.42;1557
+2012-02-01;Empresas;2.27;1099920
+2012-02-01;Imobiliário;2.15;199346
+2012-02-01;Outros bens;11.91;9338
+2012-02-01;Outros livres;6.39;12696
+2012-02-01;Pessoal sem consignação;8.62;81719
+2012-02-01;Pessoas;5.40;941121
+2012-02-01;Pessoas, crédito livre;7.00;634382
+2012-02-01;Pessoas, direcionado;2.08;306739
+2012-02-01;Renegociação de dívidas;19.34;17805
+2012-02-01;Rural a taxa de mercado;2.04;3463
+2012-02-01;Rural a taxa regulada;1.36;73988
+2012-02-01;Total geral;3.71;2041040
+2012-02-01;Veículos;6.57;181390
+2012-03-01;Arrendamento;8.64;30099
+2012-03-01;BNDES;2.81;26107
+2012-03-01;Cartão de crédito;8.70;110460
+2012-03-01;Cartão parcelado;3.77;9359
+2012-03-01;Cartão rotativo;36.46;25384
+2012-03-01;Cheque especial;13.03;24125
+2012-03-01;Consignado de servidores;2.99;102283
+2012-03-01;Consignado do INSS;1.64;48516
+2012-03-01;Consignado privado;5.68;15479
+2012-03-01;Crédito rural;1.37;78423
+2012-03-01;Demais direcionados;8.53;4291
+2012-03-01;Desconto de cheques;2.38;1573
+2012-03-01;Empresas;2.24;1125741
+2012-03-01;Imobiliário;2.18;205351
+2012-03-01;Outros bens;11.75;9303
+2012-03-01;Outros livres;6.11;13271
+2012-03-01;Pessoal sem consignação;8.00;82674
+2012-03-01;Pessoas;5.36;953171
+2012-03-01;Pessoas, crédito livre;6.96;638999
+2012-03-01;Pessoas, direcionado;2.10;314172
+2012-03-01;Renegociação de dívidas;19.34;18452
+2012-03-01;Rural a taxa de mercado;2.04;3512
+2012-03-01;Rural a taxa regulada;1.34;74911
+2012-03-01;Total geral;3.67;2078912
+2012-03-01;Veículos;6.69;182764
+2012-04-01;Arrendamento;8.79;28498
+2012-04-01;BNDES;2.61;26335
+2012-04-01;Cartão de crédito;8.68;111247
+2012-04-01;Cartão parcelado;4.21;8823
+2012-04-01;Cartão rotativo;35.90;25859
+2012-04-01;Cheque especial;12.68;24967
+2012-04-01;Consignado de servidores;3.01;103938
+2012-04-01;Consignado do INSS;1.70;49518
+2012-04-01;Consignado privado;5.70;15699
+2012-04-01;Crédito rural;1.27;79051
+2012-04-01;Demais direcionados;7.78;4357
+2012-04-01;Desconto de cheques;2.37;1555
+2012-04-01;Empresas;2.37;1141731
+2012-04-01;Imobiliário;2.21;210170
+2012-04-01;Outros bens;12.06;9292
+2012-04-01;Outros livres;5.80;14114
+2012-04-01;Pessoal sem consignação;8.24;83607
+2012-04-01;Pessoas;5.41;964854
+2012-04-01;Pessoas, crédito livre;7.06;644939
+2012-04-01;Pessoas, direcionado;2.08;319915
+2012-04-01;Renegociação de dívidas;19.23;19020
+2012-04-01;Rural a taxa de mercado;1.93;3593
+2012-04-01;Rural a taxa regulada;1.24;75458
+2012-04-01;Total geral;3.76;2106585
+2012-04-01;Veículos;6.98;183486
+2012-05-01;Arrendamento;9.03;27031
+2012-05-01;BNDES;2.43;25971
+2012-05-01;Cartão de crédito;8.68;114464
+2012-05-01;Cartão parcelado;4.21;9147
+2012-05-01;Cartão rotativo;36.97;25837
+2012-05-01;Cheque especial;13.62;24438
+2012-05-01;Consignado de servidores;3.03;106174
+2012-05-01;Consignado do INSS;1.70;50628
+2012-05-01;Consignado privado;5.53;16099
+2012-05-01;Crédito rural;1.40;80612
+2012-05-01;Demais direcionados;7.83;4502
+2012-05-01;Desconto de cheques;2.35;1583
+2012-05-01;Empresas;2.29;1161233
+2012-05-01;Imobiliário;2.23;215380
+2012-05-01;Outros bens;12.30;9378
+2012-05-01;Outros livres;5.34;14558
+2012-05-01;Pessoal sem consignação;8.65;85042
+2012-05-01;Pessoas;5.51;980828
+2012-05-01;Pessoas, crédito livre;7.20;654365
+2012-05-01;Pessoas, direcionado;2.11;326463
+2012-05-01;Renegociação de dívidas;18.92;20388
+2012-05-01;Rural a taxa de mercado;1.68;3739
+2012-05-01;Rural a taxa regulada;1.39;76872
+2012-05-01;Total geral;3.76;2142061
+2012-05-01;Veículos;7.19;184581
+2012-06-01;Arrendamento;9.09;25632
+2012-06-01;BNDES;2.29;25980
+2012-06-01;Cartão de crédito;8.68;114131
+2012-06-01;Cartão parcelado;4.49;9363
+2012-06-01;Cartão rotativo;36.61;25911
+2012-06-01;Cheque especial;13.53;23766
+2012-06-01;Consignado de servidores;2.96;107964
+2012-06-01;Consignado do INSS;1.64;51692
+2012-06-01;Consignado privado;5.32;16374
+2012-06-01;Crédito rural;1.31;81931
+2012-06-01;Demais direcionados;6.65;4736
+2012-06-01;Desconto de cheques;2.27;1667
+2012-06-01;Empresas;2.27;1180998
+2012-06-01;Imobiliário;2.16;221440
+2012-06-01;Outros bens;12.24;9443
+2012-06-01;Outros livres;4.79;15392
+2012-06-01;Pessoal sem consignação;8.73;85986
+2012-06-01;Pessoas;5.43;994137
+2012-06-01;Pessoas, crédito livre;7.15;660049
+2012-06-01;Pessoas, direcionado;2.02;334088
+2012-06-01;Renegociação de dívidas;18.45;21112
+2012-06-01;Rural a taxa de mercado;1.41;3964
+2012-06-01;Rural a taxa regulada;1.31;77968
+2012-06-01;Total geral;3.71;2175135
+2012-06-01;Veículos;7.23;186890
+2012-07-01;Arrendamento;9.22;24177
+2012-07-01;BNDES;2.15;26163
+2012-07-01;Cartão de crédito;8.56;115748
+2012-07-01;Cartão parcelado;5.10;9607
+2012-07-01;Cartão rotativo;37.23;25295
+2012-07-01;Cheque especial;13.41;24044
+2012-07-01;Consignado de servidores;2.91;109544
+2012-07-01;Consignado do INSS;1.64;52447
+2012-07-01;Consignado privado;5.07;16523
+2012-07-01;Crédito rural;1.43;79975
+2012-07-01;Demais direcionados;5.96;4808
+2012-07-01;Desconto de cheques;2.34;1621
+2012-07-01;Empresas;2.28;1188704
+2012-07-01;Imobiliário;2.07;227332
+2012-07-01;Outros bens;12.18;9516
+2012-07-01;Outros livres;4.75;16547
+2012-07-01;Pessoal sem consignação;9.08;86035
+2012-07-01;Pessoas;5.42;1004184
+2012-07-01;Pessoas, crédito livre;7.17;665907
+2012-07-01;Pessoas, direcionado;1.99;338277
+2012-07-01;Renegociação de dívidas;18.92;21760
+2012-07-01;Rural a taxa de mercado;1.43;3955
+2012-07-01;Rural a taxa regulada;1.43;76020
+2012-07-01;Total geral;3.72;2192888
+2012-07-01;Veículos;7.22;187944
+2012-08-01;Arrendamento;9.12;22816
+2012-08-01;BNDES;2.33;27284
+2012-08-01;Cartão de crédito;8.53;115955
+2012-08-01;Cartão parcelado;5.60;9514
+2012-08-01;Cartão rotativo;37.01;25283
+2012-08-01;Cheque especial;14.40;23861
+2012-08-01;Consignado de servidores;2.98;111643
+2012-08-01;Consignado do INSS;1.69;53205
+2012-08-01;Consignado privado;5.25;16792
+2012-08-01;Crédito rural;1.47;83029
+2012-08-01;Demais direcionados;6.61;4911
+2012-08-01;Desconto de cheques;2.29;1660
+2012-08-01;Empresas;2.35;1197310
+2012-08-01;Imobiliário;2.01;234454
+2012-08-01;Outros bens;11.82;9655
+2012-08-01;Outros livres;5.46;16910
+2012-08-01;Pessoal sem consignação;9.30;86896
+2012-08-01;Pessoas;5.40;1022556
+2012-08-01;Pessoas, crédito livre;7.18;672877
+2012-08-01;Pessoas, direcionado;1.96;349678
+2012-08-01;Renegociação de dívidas;18.86;22604
+2012-08-01;Rural a taxa de mercado;1.49;4034
+2012-08-01;Rural a taxa regulada;1.47;78996
+2012-08-01;Total geral;3.75;2219866
+2012-08-01;Veículos;7.00;190880
+2012-09-01;Arrendamento;9.34;21598
+2012-09-01;BNDES;2.23;27247
+2012-09-01;Cartão de crédito;8.67;114936
+2012-09-01;Cartão parcelado;5.95;9567
+2012-09-01;Cartão rotativo;35.92;26162
+2012-09-01;Cheque especial;14.13;23462
+2012-09-01;Consignado de servidores;2.86;110922
+2012-09-01;Consignado do INSS;1.73;52696
+2012-09-01;Consignado privado;5.32;17454
+2012-09-01;Crédito rural;1.47;85341
+2012-09-01;Demais direcionados;6.58;5001
+2012-09-01;Desconto de cheques;2.34;1677
+2012-09-01;Empresas;2.31;1218829
+2012-09-01;Imobiliário;2.11;237809
+2012-09-01;Outros bens;11.30;9796
+2012-09-01;Outros livres;5.84;16150
+2012-09-01;Pessoal sem consignação;9.19;88538
+2012-09-01;Pessoas;5.41;1025645
+2012-09-01;Pessoas, crédito livre;7.20;670249
+2012-09-01;Pessoas, direcionado;2.02;355396
+2012-09-01;Renegociação de dívidas;18.74;22850
+2012-09-01;Rural a taxa de mercado;1.58;4043
+2012-09-01;Rural a taxa regulada;1.46;81298
+2012-09-01;Total geral;3.72;2244474
+2012-09-01;Veículos;7.08;190168
+2012-10-01;Arrendamento;9.52;20276
+2012-10-01;BNDES;2.32;27617
+2012-10-01;Cartão de crédito;8.41;117291
+2012-10-01;Cartão parcelado;6.11;9709
+2012-10-01;Cartão rotativo;37.05;25027
+2012-10-01;Cheque especial;13.83;24103
+2012-10-01;Consignado de servidores;2.85;112922
+2012-10-01;Consignado do INSS;1.72;53390
+2012-10-01;Consignado privado;5.47;17704
+2012-10-01;Crédito rural;1.59;87618
+2012-10-01;Demais direcionados;6.56;5322
+2012-10-01;Desconto de cheques;2.15;1659
+2012-10-01;Empresas;2.43;1234774
+2012-10-01;Imobiliário;2.05;244263
+2012-10-01;Outros bens;11.00;9983
+2012-10-01;Outros livres;6.02;16091
+2012-10-01;Pessoal sem consignação;8.86;89577
+2012-10-01;Pessoas;5.34;1041511
+2012-10-01;Pessoas, crédito livre;7.13;676692
+2012-10-01;Pessoas, direcionado;2.01;364820
+2012-10-01;Renegociação de dívidas;19.71;23276
+2012-10-01;Rural a taxa de mercado;1.78;4089
+2012-10-01;Rural a taxa regulada;1.58;83528
+2012-10-01;Total geral;3.76;2276286
+2012-10-01;Veículos;7.02;190420
+2012-11-01;Arrendamento;9.67;19073
+2012-11-01;BNDES;2.13;28472
+2012-11-01;Cartão de crédito;8.13;119549
+2012-11-01;Cartão parcelado;6.26;9793
+2012-11-01;Cartão rotativo;36.30;25090
+2012-11-01;Cheque especial;13.69;23522
+2012-11-01;Consignado de servidores;2.73;114425
+2012-11-01;Consignado do INSS;1.72;53978
+2012-11-01;Consignado privado;5.49;17876
+2012-11-01;Crédito rural;1.51;90229
+2012-11-01;Demais direcionados;5.91;5551
+2012-11-01;Desconto de cheques;1.84;1686
+2012-11-01;Empresas;2.38;1254604
+2012-11-01;Imobiliário;2.10;250325
+2012-11-01;Outros bens;10.75;10161
+2012-11-01;Outros livres;5.69;16536
+2012-11-01;Pessoal sem consignação;8.80;90505
+2012-11-01;Pessoas;5.21;1056237
+2012-11-01;Pessoas, crédito livre;6.97;681661
+2012-11-01;Pessoas, direcionado;2.01;374575
+2012-11-01;Renegociação de dívidas;20.08;23573
+2012-11-01;Rural a taxa de mercado;1.72;4164
+2012-11-01;Rural a taxa regulada;1.50;86064
+2012-11-01;Total geral;3.67;2310841
+2012-11-01;Veículos;6.76;190777
+2012-12-01;Arrendamento;9.85;17913
+2012-12-01;BNDES;2.06;29172
+2012-12-01;Cartão de crédito;7.75;126732
+2012-12-01;Cartão parcelado;6.16;9845
+2012-12-01;Cartão rotativo;37.77;24412
+2012-12-01;Cheque especial;15.68;21791
+2012-12-01;Consignado de servidores;2.76;115318
+2012-12-01;Consignado do INSS;1.77;54273
+2012-12-01;Consignado privado;5.66;17871
+2012-12-01;Crédito rural;1.48;94634
+2012-12-01;Demais direcionados;4.97;6024
+2012-12-01;Desconto de cheques;1.88;1675
+2012-12-01;Empresas;2.26;1291867
+2012-12-01;Imobiliário;1.96;257083
+2012-12-01;Outros bens;9.95;10452
+2012-12-01;Outros livres;5.36;16559
+2012-12-01;Pessoal sem consignação;8.95;89678
+2012-12-01;Pessoas;5.10;1076471
+2012-12-01;Pessoas, crédito livre;6.90;689557
+2012-12-01;Pessoas, direcionado;1.90;386914
+2012-12-01;Renegociação de dívidas;20.71;24080
+2012-12-01;Rural a taxa de mercado;1.84;4326
+2012-12-01;Rural a taxa regulada;1.47;90308
+2012-12-01;Total geral;3.55;2368338
+2012-12-01;Veículos;6.43;193216
+2013-01-01;Arrendamento;10.03;16762
+2013-01-01;BNDES;1.98;30221
+2013-01-01;Cartão de crédito;7.59;126469
+2013-01-01;Cartão parcelado;6.10;9900
+2013-01-01;Cartão rotativo;36.59;24591
+2013-01-01;Cheque especial;15.75;21957
+2013-01-01;Consignado de servidores;2.75;116994
+2013-01-01;Consignado do INSS;1.75;55730
+2013-01-01;Consignado privado;5.68;18030
+2013-01-01;Crédito rural;1.55;94355
+2013-01-01;Demais direcionados;4.85;5682
+2013-01-01;Desconto de cheques;1.96;1637
+2013-01-01;Empresas;2.28;1277983
+2013-01-01;Imobiliário;1.93;263172
+2013-01-01;Outros bens;9.95;10494
+2013-01-01;Outros livres;4.40;21822
+2013-01-01;Pessoal sem consignação;8.89;90475
+2013-01-01;Pessoas;5.04;1091383
+2013-01-01;Pessoas, crédito livre;6.82;697952
+2013-01-01;Pessoas, direcionado;1.89;393431
+2013-01-01;Renegociação de dívidas;21.14;24109
+2013-01-01;Rural a taxa de mercado;1.94;4329
+2013-01-01;Rural a taxa regulada;1.53;90026
+2013-01-01;Total geral;3.55;2369367
+2013-01-01;Veículos;6.44;193474
+2013-02-01;Arrendamento;10.14;15738
+2013-02-01;BNDES;1.76;30770
+2013-02-01;Cartão de crédito;7.63;122340
+2013-02-01;Cartão parcelado;5.56;9899
+2013-02-01;Cartão rotativo;33.83;25963
+2013-02-01;Cheque especial;14.33;22635
+2013-02-01;Consignado de servidores;2.81;118705
+2013-02-01;Consignado do INSS;1.74;57333
+2013-02-01;Consignado privado;5.72;18191
+2013-02-01;Crédito rural;1.57;94870
+2013-02-01;Demais direcionados;6.15;5686
+2013-02-01;Desconto de cheques;1.94;1650
+2013-02-01;Empresas;2.28;1288922
+2013-02-01;Imobiliário;2.08;268516
+2013-02-01;Outros bens;9.80;10422
+2013-02-01;Outros livres;4.27;21718
+2013-02-01;Pessoal sem consignação;8.59;91368
+2013-02-01;Pessoas;5.00;1097887
+2013-02-01;Pessoas, crédito livre;6.72;698045
+2013-02-01;Pessoas, direcionado;1.98;399842
+2013-02-01;Renegociação de dívidas;21.26;24105
+2013-02-01;Rural a taxa de mercado;2.03;4354
+2013-02-01;Rural a taxa regulada;1.55;90516
+2013-02-01;Total geral;3.53;2386809
+2013-02-01;Veículos;6.41;193840
+2013-03-01;Arrendamento;9.94;14746
+2013-03-01;BNDES;1.59;31719
+2013-03-01;Cartão de crédito;7.53;122418
+2013-03-01;Cartão parcelado;4.91;9908
+2013-03-01;Cartão rotativo;33.49;26057
+2013-03-01;Cheque especial;14.61;22058
+2013-03-01;Consignado de servidores;2.77;120926
+2013-03-01;Consignado do INSS;1.70;58040
+2013-03-01;Consignado privado;5.71;18475
+2013-03-01;Crédito rural;1.42;96684
+2013-03-01;Demais direcionados;8.06;6082
+2013-03-01;Desconto de cheques;1.93;1634
+2013-03-01;Empresas;2.21;1319153
+2013-03-01;Imobiliário;2.21;275996
+2013-03-01;Outros bens;9.79;10430
+2013-03-01;Outros livres;4.51;22653
+2013-03-01;Pessoal sem consignação;8.46;92337
+2013-03-01;Pessoas;4.95;1111142
+2013-03-01;Pessoas, crédito livre;6.64;700660
+2013-03-01;Pessoas, direcionado;2.07;410483
+2013-03-01;Renegociação de dívidas;21.28;24148
+2013-03-01;Rural a taxa de mercado;2.02;4472
+2013-03-01;Rural a taxa regulada;1.40;92213
+2013-03-01;Total geral;3.46;2430295
+2013-03-01;Veículos;6.33;192795
+2013-04-01;Arrendamento;10.17;13723
+2013-04-01;BNDES;1.40;32707
+2013-04-01;Cartão de crédito;7.47;124101
+2013-04-01;Cartão parcelado;3.75;10018
+2013-04-01;Cartão rotativo;34.57;25725
+2013-04-01;Cheque especial;13.57;22953
+2013-04-01;Consignado de servidores;2.71;123370
+2013-04-01;Consignado do INSS;1.76;59080
+2013-04-01;Consignado privado;5.22;18710
+2013-04-01;Crédito rural;1.33;98283
+2013-04-01;Demais direcionados;8.65;6098
+2013-04-01;Desconto de cheques;1.93;1590
+2013-04-01;Empresas;2.31;1324410
+2013-04-01;Imobiliário;2.18;283580
+2013-04-01;Outros bens;9.70;10503
+2013-04-01;Outros livres;4.36;22720
+2013-04-01;Pessoal sem consignação;8.27;93417
+2013-04-01;Pessoas;4.86;1128091
+2013-04-01;Pessoas, crédito livre;6.55;707423
+2013-04-01;Pessoas, direcionado;2.02;420669
+2013-04-01;Renegociação de dívidas;21.75;24179
+2013-04-01;Rural a taxa de mercado;1.80;4535
+2013-04-01;Rural a taxa regulada;1.31;93749
+2013-04-01;Total geral;3.48;2452502
+2013-04-01;Veículos;6.31;193076
+2013-05-01;Arrendamento;10.42;12809
+2013-05-01;BNDES;1.28;32839
+2013-05-01;Cartão de crédito;7.35;126963
+2013-05-01;Cartão parcelado;3.45;9922
+2013-05-01;Cartão rotativo;34.90;25742
+2013-05-01;Cheque especial;14.64;22784
+2013-05-01;Consignado de servidores;2.93;125700
+2013-05-01;Consignado do INSS;1.96;60334
+2013-05-01;Consignado privado;5.18;18973
+2013-05-01;Crédito rural;1.46;100992
+2013-05-01;Demais direcionados;9.47;6212
+2013-05-01;Desconto de cheques;1.92;1583
+2013-05-01;Empresas;2.28;1343410
+2013-05-01;Imobiliário;2.28;292042
+2013-05-01;Outros bens;9.84;10657
+2013-05-01;Outros livres;4.48;23539
+2013-05-01;Pessoal sem consignação;8.15;94355
+2013-05-01;Pessoas;4.90;1147287
+2013-05-01;Pessoas, crédito livre;6.58;715201
+2013-05-01;Pessoas, direcionado;2.11;432086
+2013-05-01;Renegociação de dívidas;21.86;24294
+2013-05-01;Rural a taxa de mercado;1.99;4633
+2013-05-01;Rural a taxa regulada;1.43;96359
+2013-05-01;Total geral;3.48;2490697
+2013-05-01;Veículos;6.26;193211
+2013-06-01;Arrendamento;10.59;12040
+2013-06-01;BNDES;1.17;33099
+2013-06-01;Cartão de crédito;7.25;125891
+2013-06-01;Cartão parcelado;2.70;9857
+2013-06-01;Cartão rotativo;33.56;26401
+2013-06-01;Cheque especial;14.19;22054
+2013-06-01;Consignado de servidores;2.83;127534
+2013-06-01;Consignado do INSS;1.69;61004
+2013-06-01;Consignado privado;4.81;19175
+2013-06-01;Crédito rural;1.26;105601
+2013-06-01;Demais direcionados;9.49;6391
+2013-06-01;Desconto de cheques;1.90;1587
+2013-06-01;Empresas;2.11;1371563
+2013-06-01;Imobiliário;2.03;300962
+2013-06-01;Outros bens;9.61;10772
+2013-06-01;Outros livres;4.22;23878
+2013-06-01;Pessoal sem consignação;7.65;95380
+2013-06-01;Pessoas;4.62;1163443
+2013-06-01;Pessoas, crédito livre;6.32;717390
+2013-06-01;Pessoas, direcionado;1.88;446054
+2013-06-01;Renegociação de dívidas;20.83;24302
+2013-06-01;Rural a taxa de mercado;1.92;4742
+2013-06-01;Rural a taxa regulada;1.22;100859
+2013-06-01;Total geral;3.26;2535007
+2013-06-01;Veículos;6.09;193773
+2013-07-01;Arrendamento;10.63;11167
+2013-07-01;BNDES;1.15;33524
+2013-07-01;Cartão de crédito;7.09;129676
+2013-07-01;Cartão parcelado;1.80;9922
+2013-07-01;Cartão rotativo;34.73;25973
+2013-07-01;Cheque especial;13.87;22440
+2013-07-01;Consignado de servidores;2.87;129358
+2013-07-01;Consignado do INSS;1.79;61791
+2013-07-01;Consignado privado;4.90;19302
+2013-07-01;Crédito rural;1.28;103414
+2013-07-01;Demais direcionados;8.90;6990
+2013-07-01;Desconto de cheques;1.97;1525
+2013-07-01;Empresas;2.07;1371237
+2013-07-01;Imobiliário;2.01;309231
+2013-07-01;Outros bens;9.54;10879
+2013-07-01;Outros livres;4.30;24338
+2013-07-01;Pessoal sem consignação;7.68;95477
+2013-07-01;Pessoas;4.57;1177347
+2013-07-01;Pessoas, crédito livre;6.25;724188
+2013-07-01;Pessoas, direcionado;1.88;453159
+2013-07-01;Renegociação de dívidas;20.57;24289
+2013-07-01;Rural a taxa de mercado;2.07;4670
+2013-07-01;Rural a taxa regulada;1.24;98744
+2013-07-01;Total geral;3.22;2548584
+2013-07-01;Veículos;5.96;193946
+2013-08-01;Arrendamento;10.66;10410
+2013-08-01;BNDES;1.28;33954
+2013-08-01;Cartão de crédito;7.02;130239
+2013-08-01;Cartão parcelado;1.68;10475
+2013-08-01;Cartão rotativo;34.64;25871
+2013-08-01;Cheque especial;14.05;22555
+2013-08-01;Consignado de servidores;2.84;131060
+2013-08-01;Consignado do INSS;1.80;62682
+2013-08-01;Consignado privado;4.95;19557
+2013-08-01;Crédito rural;1.04;106741
+2013-08-01;Demais direcionados;8.76;7252
+2013-08-01;Desconto de cheques;1.91;1552
+2013-08-01;Empresas;2.01;1387490
+2013-08-01;Imobiliário;2.03;317820
+2013-08-01;Outros bens;9.34;11116
+2013-08-01;Outros livres;4.27;24701
+2013-08-01;Pessoal sem consignação;7.38;96232
+2013-08-01;Pessoas;4.46;1193872
+2013-08-01;Pessoas, crédito livre;6.13;728105
+2013-08-01;Pessoas, direcionado;1.85;465767
+2013-08-01;Renegociação de dívidas;20.15;24313
+2013-08-01;Rural a taxa de mercado;1.87;4724
+2013-08-01;Rural a taxa regulada;1.00;102016
+2013-08-01;Total geral;3.14;2581362
+2013-08-01;Veículos;5.81;193689
+2013-09-01;Arrendamento;10.76;9724
+2013-09-01;BNDES;1.27;34504
+2013-09-01;Cartão de crédito;6.97;131773
+2013-09-01;Cartão parcelado;1.52;10674
+2013-09-01;Cartão rotativo;34.06;26471
+2013-09-01;Cheque especial;13.86;23460
+2013-09-01;Consignado de servidores;2.88;132391
+2013-09-01;Consignado do INSS;1.84;63043
+2013-09-01;Consignado privado;5.03;19699
+2013-09-01;Crédito rural;1.16;110109
+2013-09-01;Demais direcionados;8.12;7799
+2013-09-01;Desconto de cheques;1.85;1538
+2013-09-01;Empresas;2.02;1394833
+2013-09-01;Imobiliário;2.11;322543
+2013-09-01;Outros bens;9.32;10923
+2013-09-01;Outros livres;4.40;23761
+2013-09-01;Pessoal sem consignação;7.27;97369
+2013-09-01;Pessoas;4.45;1205858
+2013-09-01;Pessoas, crédito livre;6.09;730903
+2013-09-01;Pessoas, direcionado;1.93;474954
+2013-09-01;Renegociação de dívidas;20.26;24117
+2013-09-01;Rural a taxa de mercado;2.20;4741
+2013-09-01;Rural a taxa regulada;1.11;105368
+2013-09-01;Total geral;3.15;2600691
+2013-09-01;Veículos;5.70;193105
+2013-10-01;Arrendamento;10.84;9064
+2013-10-01;BNDES;1.22;35026
+2013-10-01;Cartão de crédito;6.79;134025
+2013-10-01;Cartão parcelado;1.39;10684
+2013-10-01;Cartão rotativo;34.59;25876
+2013-10-01;Cheque especial;13.49;23420
+2013-10-01;Consignado de servidores;2.75;133923
+2013-10-01;Consignado do INSS;1.89;63377
+2013-10-01;Consignado privado;4.95;19837
+2013-10-01;Crédito rural;1.20;112163
+2013-10-01;Demais direcionados;8.35;8152
+2013-10-01;Desconto de cheques;1.87;1525
+2013-10-01;Empresas;2.03;1391875
+2013-10-01;Imobiliário;1.90;325399
+2013-10-01;Outros bens;9.17;11108
+2013-10-01;Outros livres;4.35;23411
+2013-10-01;Pessoal sem consignação;7.05;98367
+2013-10-01;Pessoas;4.26;1215932
+2013-10-01;Pessoas, crédito livre;5.87;735192
+2013-10-01;Pessoas, direcionado;1.80;480740
+2013-10-01;Renegociação de dívidas;19.42;24105
+2013-10-01;Rural a taxa de mercado;2.37;4749
+2013-10-01;Rural a taxa regulada;1.14;107414
+2013-10-01;Total geral;3.07;2607807
+2013-10-01;Veículos;5.38;193030
+2013-11-01;Arrendamento;11.09;8498
+2013-11-01;BNDES;1.12;35687
+2013-11-01;Cartão de crédito;6.66;135586
+2013-11-01;Cartão parcelado;0.59;10572
+2013-11-01;Cartão rotativo;33.81;26538
+2013-11-01;Cheque especial;12.97;22600
+2013-11-01;Consignado de servidores;2.70;135376
+2013-11-01;Consignado do INSS;1.92;63797
+2013-11-01;Consignado privado;4.83;19884
+2013-11-01;Crédito rural;1.17;115096
+2013-11-01;Demais direcionados;7.88;8756
+2013-11-01;Desconto de cheques;1.71;1578
+2013-11-01;Empresas;1.95;1418959
+2013-11-01;Imobiliário;1.88;333017
+2013-11-01;Outros bens;9.00;11191
+2013-11-01;Outros livres;4.21;24137
+2013-11-01;Pessoal sem consignação;7.03;99152
+2013-11-01;Pessoas;4.16;1231489
+2013-11-01;Pessoas, crédito livre;5.76;738933
+2013-11-01;Pessoas, direcionado;1.77;492556
+2013-11-01;Renegociação de dívidas;19.12;24052
+2013-11-01;Rural a taxa de mercado;2.40;4854
+2013-11-01;Rural a taxa regulada;1.11;110242
+2013-11-01;Total geral;2.98;2650448
+2013-11-01;Veículos;5.27;193082
+2013-12-01;Arrendamento;11.38;7906
+2013-12-01;BNDES;1.06;37067
+2013-12-01;Cartão de crédito;6.37;144993
+2013-12-01;Cartão parcelado;0.51;10657
+2013-12-01;Cartão rotativo;35.92;25563
+2013-12-01;Cheque especial;14.48;21623
+2013-12-01;Consignado de servidores;2.66;134576
+2013-12-01;Consignado do INSS;1.94;64193
+2013-12-01;Consignado privado;5.40;17945
+2013-12-01;Crédito rural;1.13;119642
+2013-12-01;Demais direcionados;9.03;9406
+2013-12-01;Desconto de cheques;1.66;1565
+2013-12-01;Empresas;1.84;1461991
+2013-12-01;Imobiliário;1.69;340707
+2013-12-01;Outros bens;8.60;11395
+2013-12-01;Outros livres;4.45;23616
+2013-12-01;Pessoal sem consignação;7.17;97525
+2013-12-01;Pessoas;4.09;1248780
+2013-12-01;Pessoas, crédito livre;5.76;741957
+2013-12-01;Pessoas, direcionado;1.64;506823
+2013-12-01;Renegociação de dívidas;19.34;23824
+2013-12-01;Rural a taxa de mercado;2.46;5108
+2013-12-01;Rural a taxa regulada;1.07;114534
+2013-12-01;Total geral;2.87;2710771
+2013-12-01;Veículos;5.19;192797
+2014-01-01;Arrendamento;11.37;7368
+2014-01-01;BNDES;1.05;38620
+2014-01-01;Cartão de crédito;6.29;144326
+2014-01-01;Cartão parcelado;0.50;10883
+2014-01-01;Cartão rotativo;34.39;26220
+2014-01-01;Cheque especial;13.78;23101
+2014-01-01;Consignado de servidores;2.60;137512
+2014-01-01;Consignado do INSS;1.95;65121
+2014-01-01;Consignado privado;5.44;17720
+2014-01-01;Crédito rural;1.11;120682
+2014-01-01;Demais direcionados;9.31;9601
+2014-01-01;Desconto de cheques;1.64;1537
+2014-01-01;Empresas;1.83;1450115
+2014-01-01;Imobiliário;1.74;347394
+2014-01-01;Outros bens;8.55;11482
+2014-01-01;Outros livres;4.36;24434
+2014-01-01;Pessoal sem consignação;7.05;98737
+2014-01-01;Pessoas;4.05;1264312
+2014-01-01;Pessoas, crédito livre;5.68;748014
+2014-01-01;Pessoas, direcionado;1.67;516298
+2014-01-01;Renegociação de dívidas;19.42;23668
+2014-01-01;Rural a taxa de mercado;2.77;5131
+2014-01-01;Rural a taxa regulada;1.04;115551
+2014-01-01;Total geral;2.86;2714427
+2014-01-01;Veículos;5.17;193009
+2014-02-01;Arrendamento;11.62;6854
+2014-02-01;BNDES;1.09;39102
+2014-02-01;Cartão de crédito;6.34;140107
+2014-02-01;Cartão parcelado;0.44;11115
+2014-02-01;Cartão rotativo;31.47;28056
+2014-02-01;Cheque especial;12.17;25250
+2014-02-01;Consignado de servidores;2.58;138235
+2014-02-01;Consignado do INSS;1.94;66738
+2014-02-01;Consignado privado;5.12;18966
+2014-02-01;Crédito rural;1.23;122074
+2014-02-01;Demais direcionados;9.82;9690
+2014-02-01;Desconto de cheques;1.60;1576
+2014-02-01;Empresas;1.88;1456101
+2014-02-01;Imobiliário;1.86;354727
+2014-02-01;Outros bens;8.08;12129
+2014-02-01;Outros livres;5.44;19482
+2014-02-01;Pessoal sem consignação;6.86;99375
+2014-02-01;Pessoas;4.03;1269595
+2014-02-01;Pessoas, crédito livre;5.60;744003
+2014-02-01;Pessoas, direcionado;1.80;525592
+2014-02-01;Renegociação de dívidas;18.98;23446
+2014-02-01;Rural a taxa de mercado;2.98;5028
+2014-02-01;Rural a taxa regulada;1.16;117045
+2014-02-01;Total geral;2.88;2725695
+2014-02-01;Veículos;5.09;191845
+2014-03-01;Arrendamento;11.02;6315
+2014-03-01;BNDES;1.23;39328
+2014-03-01;Cartão de crédito;6.30;142035
+2014-03-01;Cartão parcelado;0.38;11284
+2014-03-01;Cartão rotativo;31.87;27922
+2014-03-01;Cheque especial;11.75;26600
+2014-03-01;Consignado de servidores;2.60;139703
+2014-03-01;Consignado do INSS;1.96;67151
+2014-03-01;Consignado privado;5.24;19209
+2014-03-01;Crédito rural;1.63;124299
+2014-03-01;Demais direcionados;10.38;9333
+2014-03-01;Desconto de cheques;1.62;1534
+2014-03-01;Empresas;1.88;1471341
+2014-03-01;Imobiliário;1.87;361344
+2014-03-01;Outros bens;8.35;12027
+2014-03-01;Outros livres;6.14;18685
+2014-03-01;Pessoal sem consignação;6.98;100199
+2014-03-01;Pessoas;4.08;1280968
+2014-03-01;Pessoas, crédito livre;5.63;746665
+2014-03-01;Pessoas, direcionado;1.92;534304
+2014-03-01;Renegociação de dívidas;19.46;23251
+2014-03-01;Rural a taxa de mercado;4.08;5199
+2014-03-01;Rural a taxa regulada;1.52;119099
+2014-03-01;Total geral;2.91;2752309
+2014-03-01;Veículos;5.06;189956
+2014-04-01;Arrendamento;10.98;5883
+2014-04-01;BNDES;1.14;39564
+2014-04-01;Cartão de crédito;6.49;141758
+2014-04-01;Cartão parcelado;0.37;11663
+2014-04-01;Cartão rotativo;32.07;28539
+2014-04-01;Cheque especial;11.87;27187
+2014-04-01;Consignado de servidores;2.58;141346
+2014-04-01;Consignado do INSS;1.90;67728
+2014-04-01;Consignado privado;5.35;19411
+2014-04-01;Crédito rural;1.65;127390
+2014-04-01;Demais direcionados;11.03;9395
+2014-04-01;Desconto de cheques;1.75;1519
+2014-04-01;Empresas;1.92;1477809
+2014-04-01;Imobiliário;2.03;368630
+2014-04-01;Outros bens;8.68;11957
+2014-04-01;Outros livres;6.09;18441
+2014-04-01;Pessoal sem consignação;7.09;101238
+2014-04-01;Pessoas;4.13;1293537
+2014-04-01;Pessoas, crédito livre;5.66;748558
+2014-04-01;Pessoas, direcionado;2.03;544980
+2014-04-01;Renegociação de dívidas;19.52;23103
+2014-04-01;Rural a taxa de mercado;3.48;5355
+2014-04-01;Rural a taxa regulada;1.57;122035
+2014-04-01;Total geral;2.95;2771347
+2014-04-01;Veículos;4.99;188987
+2014-05-01;Arrendamento;11.19;5481
+2014-05-01;BNDES;1.11;39180
+2014-05-01;Cartão de crédito;6.66;144031
+2014-05-01;Cartão parcelado;0.36;11879
+2014-05-01;Cartão rotativo;33.77;28258
+2014-05-01;Cheque especial;12.74;26936
+2014-05-01;Consignado de servidores;2.67;143257
+2014-05-01;Consignado do INSS;1.88;68503
+2014-05-01;Consignado privado;5.53;19634
+2014-05-01;Crédito rural;1.32;130579
+2014-05-01;Demais direcionados;11.22;9680
+2014-05-01;Desconto de cheques;1.82;1543
+2014-05-01;Empresas;2.00;1487506
+2014-05-01;Imobiliário;2.12;377971
+2014-05-01;Outros bens;9.17;11960
+2014-05-01;Outros livres;6.55;18436
+2014-05-01;Pessoal sem consignação;7.35;102202
+2014-05-01;Pessoas;4.19;1310538
+2014-05-01;Pessoas, crédito livre;5.80;753129
+2014-05-01;Pessoas, direcionado;2.02;557409
+2014-05-01;Renegociação de dívidas;19.76;23083
+2014-05-01;Rural a taxa de mercado;3.44;5474
+2014-05-01;Rural a taxa regulada;1.22;125105
+2014-05-01;Total geral;3.02;2798043
+2014-05-01;Veículos;5.01;188062
+2014-06-01;Arrendamento;11.02;5088
+2014-06-01;BNDES;1.00;39301
+2014-06-01;Cartão de crédito;6.65;144682
+2014-06-01;Cartão parcelado;0.35;11956
+2014-06-01;Cartão rotativo;32.49;29475
+2014-06-01;Cheque especial;12.51;27676
+2014-06-01;Consignado de servidores;2.47;145147
+2014-06-01;Consignado do INSS;1.87;69508
+2014-06-01;Consignado privado;5.17;19664
+2014-06-01;Crédito rural;1.08;133552
+2014-06-01;Demais direcionados;11.84;9814
+2014-06-01;Desconto de cheques;1.76;1599
+2014-06-01;Empresas;1.97;1500565
+2014-06-01;Imobiliário;1.89;386395
+2014-06-01;Outros bens;9.30;11954
+2014-06-01;Outros livres;6.79;17811
+2014-06-01;Pessoal sem consignação;7.19;102499
+2014-06-01;Pessoas;4.01;1324093
+2014-06-01;Pessoas, crédito livre;5.67;755030
+2014-06-01;Pessoas, direcionado;1.81;569063
+2014-06-01;Renegociação de dívidas;19.09;22860
+2014-06-01;Rural a taxa de mercado;2.82;5576
+2014-06-01;Rural a taxa regulada;1.01;127976
+2014-06-01;Total geral;2.93;2824658
+2014-06-01;Veículos;4.91;186543
+2014-07-01;Arrendamento;10.80;4694
+2014-07-01;BNDES;0.66;39683
+2014-07-01;Cartão de crédito;6.93;145514
+2014-07-01;Cartão parcelado;0.34;12100
+2014-07-01;Cartão rotativo;35.15;28575
+2014-07-01;Cheque especial;13.26;26794
+2014-07-01;Consignado de servidores;2.50;146941
+2014-07-01;Consignado do INSS;1.88;70347
+2014-07-01;Consignado privado;5.31;19828
+2014-07-01;Crédito rural;1.26;131895
+2014-07-01;Demais direcionados;14.38;9146
+2014-07-01;Desconto de cheques;1.72;1557
+2014-07-01;Empresas;2.01;1498512
+2014-07-01;Imobiliário;1.92;395295
+2014-07-01;Outros bens;9.61;11939
+2014-07-01;Outros livres;6.69;18211
+2014-07-01;Pessoal sem consignação;7.46;102401
+2014-07-01;Pessoas;4.08;1332357
+2014-07-01;Pessoas, crédito livre;5.75;756338
+2014-07-01;Pessoas, direcionado;1.88;576019
+2014-07-01;Renegociação de dívidas;19.28;22830
+2014-07-01;Rural a taxa de mercado;1.94;5535
+2014-07-01;Rural a taxa regulada;1.24;126360
+2014-07-01;Total geral;2.98;2830870
+2014-07-01;Veículos;4.80;185282
+2014-08-01;Arrendamento;10.39;4363
+2014-08-01;BNDES;0.75;40373
+2014-08-01;Cartão de crédito;6.96;145906
+2014-08-01;Cartão parcelado;0.33;12243
+2014-08-01;Cartão rotativo;35.28;28660
+2014-08-01;Cheque especial;13.94;26542
+2014-08-01;Consignado de servidores;2.56;148692
+2014-08-01;Consignado do INSS;1.86;70682
+2014-08-01;Consignado privado;5.30;20106
+2014-08-01;Crédito rural;1.25;135209
+2014-08-01;Demais direcionados;14.84;9316
+2014-08-01;Desconto de cheques;1.70;1573
+2014-08-01;Empresas;2.06;1510323
+2014-08-01;Imobiliário;1.94;403780
+2014-08-01;Outros bens;9.91;11900
+2014-08-01;Outros livres;6.97;18535
+2014-08-01;Pessoal sem consignação;7.51;103032
+2014-08-01;Pessoas;4.07;1347426
+2014-08-01;Pessoas, crédito livre;5.75;758747
+2014-08-01;Pessoas, direcionado;1.91;588679
+2014-08-01;Renegociação de dívidas;19.03;22836
+2014-08-01;Rural a taxa de mercado;1.56;5425
+2014-08-01;Rural a taxa regulada;1.23;129784
+2014-08-01;Total geral;3.01;2857749
+2014-08-01;Veículos;4.64;184581
+2014-09-01;Arrendamento;9.96;4031
+2014-09-01;BNDES;0.74;41178
+2014-09-01;Cartão de crédito;7.22;147989
+2014-09-01;Cartão parcelado;0.33;12137
+2014-09-01;Cartão rotativo;36.38;29244
+2014-09-01;Cheque especial;14.07;27038
+2014-09-01;Consignado de servidores;2.57;149603
+2014-09-01;Consignado do INSS;1.87;71054
+2014-09-01;Consignado privado;5.32;20236
+2014-09-01;Crédito rural;1.36;138186
+2014-09-01;Demais direcionados;6.73;7802
+2014-09-01;Desconto de cheques;1.71;1544
+2014-09-01;Empresas;2.03;1536273
+2014-09-01;Imobiliário;1.84;410128
+2014-09-01;Outros bens;9.52;11982
+2014-09-01;Outros livres;7.22;19509
+2014-09-01;Pessoal sem consignação;7.41;103502
+2014-09-01;Pessoas;3.97;1360278
+2014-09-01;Pessoas, crédito livre;5.73;762985
+2014-09-01;Pessoas, direcionado;1.73;597293
+2014-09-01;Renegociação de dívidas;18.53;22578
+2014-09-01;Rural a taxa de mercado;1.48;5638
+2014-09-01;Rural a taxa regulada;1.35;132548
+2014-09-01;Total geral;2.94;2896550
+2014-09-01;Veículos;4.45;183918
+2014-10-01;Arrendamento;9.52;3795
+2014-10-01;BNDES;0.72;41734
+2014-10-01;Cartão de crédito;7.19;150551
+2014-10-01;Cartão parcelado;0.35;11881
+2014-10-01;Cartão rotativo;36.63;29458
+2014-10-01;Cheque especial;14.60;26870
+2014-10-01;Consignado de servidores;2.45;151924
+2014-10-01;Consignado do INSS;1.82;72595
+2014-10-01;Consignado privado;5.11;20861
+2014-10-01;Crédito rural;1.39;139825
+2014-10-01;Demais direcionados;8.75;7688
+2014-10-01;Desconto de cheques;1.68;1528
+2014-10-01;Empresas;2.08;1541931
+2014-10-01;Imobiliário;2.08;419472
+2014-10-01;Outros bens;9.84;11925
+2014-10-01;Outros livres;7.56;18388
+2014-10-01;Pessoal sem consignação;7.55;103876
+2014-10-01;Pessoas;4.01;1377654
+2014-10-01;Pessoas, crédito livre;5.67;768935
+2014-10-01;Pessoas, direcionado;1.91;608719
+2014-10-01;Renegociação de dívidas;17.86;23021
+2014-10-01;Rural a taxa de mercado;1.62;5973
+2014-10-01;Rural a taxa regulada;1.38;133852
+2014-10-01;Total geral;2.99;2919585
+2014-10-01;Veículos;4.27;183601
+2014-11-01;Arrendamento;9.07;3559
+2014-11-01;BNDES;0.74;42203
+2014-11-01;Cartão de crédito;6.90;150526
+2014-11-01;Cartão parcelado;0.34;11798
+2014-11-01;Cartão rotativo;34.89;29662
+2014-11-01;Cheque especial;14.95;25877
+2014-11-01;Consignado de servidores;2.37;152557
+2014-11-01;Consignado do INSS;1.80;73686
+2014-11-01;Consignado privado;5.00;20988
+2014-11-01;Crédito rural;1.33;142221
+2014-11-01;Demais direcionados;8.10;7850
+2014-11-01;Desconto de cheques;1.67;1554
+2014-11-01;Empresas;2.00;1566963
+2014-11-01;Imobiliário;2.00;427842
+2014-11-01;Outros bens;9.61;11927
+2014-11-01;Outros livres;7.30;18911
+2014-11-01;Pessoal sem consignação;7.50;103660
+2014-11-01;Pessoas;3.87;1389826
+2014-11-01;Pessoas, crédito livre;5.51;769709
+2014-11-01;Pessoas, direcionado;1.85;620116
+2014-11-01;Renegociação de dívidas;17.40;22901
+2014-11-01;Rural a taxa de mercado;1.57;6184
+2014-11-01;Rural a taxa regulada;1.32;136037
+2014-11-01;Total geral;2.88;2956788
+2014-11-01;Veículos;4.09;183564
+2014-12-01;Arrendamento;8.89;3320
+2014-12-01;BNDES;0.72;43182
+2014-12-01;Cartão de crédito;6.57;161378
+2014-12-01;Cartão parcelado;0.35;11782
+2014-12-01;Cartão rotativo;37.05;28510
+2014-12-01;Cheque especial;13.82;24578
+2014-12-01;Consignado de servidores;2.30;153920
+2014-12-01;Consignado do INSS;1.80;74752
+2014-12-01;Consignado privado;4.93;20763
+2014-12-01;Crédito rural;1.30;146147
+2014-12-01;Demais direcionados;7.78;8037
+2014-12-01;Desconto de cheques;1.77;1498
+2014-12-01;Empresas;1.92;1602371
+2014-12-01;Imobiliário;1.75;437006
+2014-12-01;Outros bens;9.05;11973
+2014-12-01;Outros livres;7.37;19173
+2014-12-01;Pessoal sem consignação;7.65;102599
+2014-12-01;Pessoas;3.70;1415242
+2014-12-01;Pessoas, crédito livre;5.36;780870
+2014-12-01;Pessoas, direcionado;1.66;634373
+2014-12-01;Renegociação de dívidas;17.75;22775
+2014-12-01;Rural a taxa de mercado;2.03;6132
+2014-12-01;Rural a taxa regulada;1.26;140015
+2014-12-01;Total geral;2.76;3017614
+2014-12-01;Veículos;3.95;184141
+2015-01-01;Arrendamento;8.39;3147
+2015-01-01;BNDES;0.76;44179
+2015-01-01;Cartão de crédito;6.67;161192
+2015-01-01;Cartão parcelado;0.33;11926
+2015-01-01;Cartão rotativo;36.13;29636
+2015-01-01;Cheque especial;13.72;26535
+2015-01-01;Consignado de servidores;2.31;154696
+2015-01-01;Consignado do INSS;1.77;75956
+2015-01-01;Consignado privado;4.98;20799
+2015-01-01;Crédito rural;1.37;146164
+2015-01-01;Demais direcionados;8.30;8247
+2015-01-01;Desconto de cheques;1.75;1502
+2015-01-01;Empresas;2.02;1592340
+2015-01-01;Imobiliário;1.96;445173
+2015-01-01;Outros bens;9.10;11784
+2015-01-01;Outros livres;6.08;19871
+2015-01-01;Pessoal sem consignação;7.88;103564
+2015-01-01;Pessoas;3.78;1429389
+2015-01-01;Pessoas, crédito livre;5.38;785626
+2015-01-01;Pessoas, direcionado;1.83;643763
+2015-01-01;Renegociação de dívidas;17.18;22753
+2015-01-01;Rural a taxa de mercado;2.25;6167
+2015-01-01;Rural a taxa regulada;1.33;139997
+2015-01-01;Total geral;2.85;3021728
+2015-01-01;Veículos;3.97;183827
+2015-02-01;Arrendamento;8.39;2951
+2015-02-01;BNDES;0.80;44628
+2015-02-01;Cartão de crédito;6.94;155772
+2015-02-01;Cartão parcelado;0.34;12099
+2015-02-01;Cartão rotativo;33.94;31717
+2015-02-01;Cheque especial;13.64;26849
+2015-02-01;Consignado de servidores;2.33;155428
+2015-02-01;Consignado do INSS;1.78;77721
+2015-02-01;Consignado privado;5.45;20990
+2015-02-01;Crédito rural;1.55;146897
+2015-02-01;Demais direcionados;10.06;7979
+2015-02-01;Desconto de cheques;1.75;1490
+2015-02-01;Empresas;2.03;1600706
+2015-02-01;Imobiliário;2.10;450448
+2015-02-01;Outros bens;9.06;11797
+2015-02-01;Outros livres;5.98;20892
+2015-02-01;Pessoal sem consignação;7.79;104265
+2015-02-01;Pessoas;3.85;1433032
+2015-02-01;Pessoas, crédito livre;5.40;783078
+2015-02-01;Pessoas, direcionado;1.98;649954
+2015-02-01;Renegociação de dívidas;16.44;23073
+2015-02-01;Rural a taxa de mercado;2.63;6512
+2015-02-01;Rural a taxa regulada;1.50;140385
+2015-02-01;Total geral;2.89;3033738
+2015-02-01;Veículos;3.93;181852
+2015-03-01;Arrendamento;7.74;2827
+2015-03-01;BNDES;0.83;45074
+2015-03-01;Cartão de crédito;6.70;156353
+2015-03-01;Cartão parcelado;0.45;12315
+2015-03-01;Cartão rotativo;33.98;30646
+2015-03-01;Cheque especial;12.85;27284
+2015-03-01;Consignado de servidores;2.19;156769
+2015-03-01;Consignado do INSS;1.77;79354
+2015-03-01;Consignado privado;5.30;20986
+2015-03-01;Crédito rural;1.56;147550
+2015-03-01;Demais direcionados;11.45;7506
+2015-03-01;Desconto de cheques;1.82;1432
+2015-03-01;Empresas;2.10;1626469
+2015-03-01;Imobiliário;1.96;457699
+2015-03-01;Outros bens;9.42;11712
+2015-03-01;Outros livres;5.96;21710
+2015-03-01;Pessoal sem consignação;7.39;105072
+2015-03-01;Pessoas;3.71;1444396
+2015-03-01;Pessoas, crédito livre;5.22;786568
+2015-03-01;Pessoas, direcionado;1.89;657828
+2015-03-01;Renegociação de dívidas;15.86;23426
+2015-03-01;Rural a taxa de mercado;2.43;6796
+2015-03-01;Rural a taxa regulada;1.52;140754
+2015-03-01;Total geral;2.85;3070866
+2015-03-01;Veículos;3.91;179642
+2015-04-01;Arrendamento;7.30;2706
+2015-04-01;BNDES;0.83;45118
+2015-04-01;Cartão de crédito;7.04;155167
+2015-04-01;Cartão parcelado;0.45;12417
+2015-04-01;Cartão rotativo;34.38;31593
+2015-04-01;Cheque especial;13.47;27528
+2015-04-01;Consignado de servidores;2.18;158003
+2015-04-01;Consignado do INSS;1.73;80334
+2015-04-01;Consignado privado;5.15;20978
+2015-04-01;Crédito rural;1.53;147644
+2015-04-01;Demais direcionados;11.15;7300
+2015-04-01;Desconto de cheques;1.93;1420
+2015-04-01;Empresas;2.28;1618435
+2015-04-01;Imobiliário;2.07;465745
+2015-04-01;Outros bens;9.67;11494
+2015-04-01;Outros livres;6.55;21107
+2015-04-01;Pessoal sem consignação;7.51;106123
+2015-04-01;Pessoas;3.79;1451934
+2015-04-01;Pessoas, crédito livre;5.33;786127
+2015-04-01;Pessoas, direcionado;1.97;665807
+2015-04-01;Renegociação de dívidas;15.88;23692
+2015-04-01;Rural a taxa de mercado;2.56;6785
+2015-04-01;Rural a taxa regulada;1.48;140858
+2015-04-01;Total geral;2.99;3070369
+2015-04-01;Veículos;3.91;177576
+2015-05-01;Arrendamento;6.78;2609
+2015-05-01;BNDES;0.79;44500
+2015-05-01;Cartão de crédito;7.29;157396
+2015-05-01;Cartão parcelado;0.47;12376
+2015-05-01;Cartão rotativo;35.29;32345
+2015-05-01;Cheque especial;14.31;27083
+2015-05-01;Consignado de servidores;2.24;158866
+2015-05-01;Consignado do INSS;1.73;81443
+2015-05-01;Consignado privado;5.22;21055
+2015-05-01;Crédito rural;1.52;148362
+2015-05-01;Demais direcionados;11.19;7183
+2015-05-01;Desconto de cheques;2.01;1448
+2015-05-01;Empresas;2.31;1630919
+2015-05-01;Imobiliário;2.12;470953
+2015-05-01;Outros bens;10.34;11402
+2015-05-01;Outros livres;7.18;21558
+2015-05-01;Pessoal sem consignação;7.78;106832
+2015-05-01;Pessoas;3.89;1460513
+2015-05-01;Pessoas, crédito livre;5.50;789517
+2015-05-01;Pessoas, direcionado;2.00;670996
+2015-05-01;Renegociação de dívidas;15.70;24348
+2015-05-01;Rural a taxa de mercado;2.41;6874
+2015-05-01;Rural a taxa regulada;1.48;141488
+2015-05-01;Total geral;3.06;3091432
+2015-05-01;Veículos;3.95;175475
+2015-06-01;Arrendamento;6.55;2511
+2015-06-01;BNDES;0.71;44874
+2015-06-01;Cartão de crédito;7.18;158261
+2015-06-01;Cartão parcelado;0.46;12719
+2015-06-01;Cartão rotativo;35.40;31949
+2015-06-01;Cheque especial;14.35;27683
+2015-06-01;Consignado de servidores;2.18;160375
+2015-06-01;Consignado do INSS;1.70;82501
+2015-06-01;Consignado privado;5.12;20992
+2015-06-01;Crédito rural;1.36;148630
+2015-06-01;Demais direcionados;11.22;7139
+2015-06-01;Desconto de cheques;2.10;1440
+2015-06-01;Empresas;2.30;1640401
+2015-06-01;Imobiliário;1.84;476358
+2015-06-01;Outros bens;9.98;11315
+2015-06-01;Outros livres;6.04;21529
+2015-06-01;Pessoal sem consignação;7.17;107274
+2015-06-01;Pessoas;3.70;1468594
+2015-06-01;Pessoas, crédito livre;5.36;791592
+2015-06-01;Pessoas, direcionado;1.75;677002
+2015-06-01;Renegociação de dívidas;15.81;24771
+2015-06-01;Rural a taxa de mercado;2.04;6944
+2015-06-01;Rural a taxa regulada;1.32;141686
+2015-06-01;Total geral;2.96;3108995
+2015-06-01;Veículos;3.99;172941
+2015-07-01;Arrendamento;6.19;2424
+2015-07-01;BNDES;0.75;44922
+2015-07-01;Cartão de crédito;7.46;159869
+2015-07-01;Cartão parcelado;0.49;12760
+2015-07-01;Cartão rotativo;37.11;31959
+2015-07-01;Cheque especial;14.92;27039
+2015-07-01;Consignado de servidores;2.19;161266
+2015-07-01;Consignado do INSS;1.68;83553
+2015-07-01;Consignado privado;5.22;21160
+2015-07-01;Crédito rural;1.44;145536
+2015-07-01;Demais direcionados;11.12;7179
+2015-07-01;Desconto de cheques;2.17;1430
+2015-07-01;Empresas;2.41;1644031
+2015-07-01;Imobiliário;1.91;482225
+2015-07-01;Outros bens;10.15;11295
+2015-07-01;Outros livres;7.21;22576
+2015-07-01;Pessoal sem consignação;7.51;107344
+2015-07-01;Pessoas;3.81;1474065
+2015-07-01;Pessoas, crédito livre;5.51;794203
+2015-07-01;Pessoas, direcionado;1.83;679863
+2015-07-01;Renegociação de dívidas;15.80;25242
+2015-07-01;Rural a taxa de mercado;2.16;6941
+2015-07-01;Rural a taxa regulada;1.40;138595
+2015-07-01;Total geral;3.07;3118097
+2015-07-01;Veículos;3.93;171005
+2015-08-01;Arrendamento;5.88;2341
+2015-08-01;BNDES;1.00;45041
+2015-08-01;Cartão de crédito;7.62;160480
+2015-08-01;Cartão parcelado;0.62;12668
+2015-08-01;Cartão rotativo;37.51;32381
+2015-08-01;Cheque especial;15.50;27725
+2015-08-01;Consignado de servidores;2.19;162208
+2015-08-01;Consignado do INSS;1.72;84380
+2015-08-01;Consignado privado;5.28;21165
+2015-08-01;Crédito rural;1.56;148881
+2015-08-01;Demais direcionados;10.89;7192
+2015-08-01;Desconto de cheques;2.06;1436
+2015-08-01;Empresas;2.48;1657637
+2015-08-01;Imobiliário;1.94;487490
+2015-08-01;Outros bens;10.37;11272
+2015-08-01;Outros livres;7.87;23394
+2015-08-01;Pessoal sem consignação;7.96;107916
+2015-08-01;Pessoas;3.92;1485288
+2015-08-01;Pessoas, crédito livre;5.67;796684
+2015-08-01;Pessoas, direcionado;1.90;688604
+2015-08-01;Renegociação de dívidas;15.93;25746
+2015-08-01;Rural a taxa de mercado;2.34;7196
+2015-08-01;Rural a taxa regulada;1.52;141685
+2015-08-01;Total geral;3.16;3142924
+2015-08-01;Veículos;3.97;168621
+2015-09-01;Arrendamento;5.58;2267
+2015-09-01;BNDES;1.04;45195
+2015-09-01;Cartão de crédito;7.97;159001
+2015-09-01;Cartão parcelado;0.54;12528
+2015-09-01;Cartão rotativo;38.04;33153
+2015-09-01;Cheque especial;15.32;27531
+2015-09-01;Consignado de servidores;2.16;163319
+2015-09-01;Consignado do INSS;1.77;85058
+2015-09-01;Consignado privado;5.24;21140
+2015-09-01;Crédito rural;1.67;150369
+2015-09-01;Demais direcionados;12.51;7062
+2015-09-01;Desconto de cheques;2.22;1403
+2015-09-01;Empresas;2.43;1681220
+2015-09-01;Imobiliário;1.91;491917
+2015-09-01;Outros bens;10.43;11301
+2015-09-01;Outros livres;7.71;24687
+2015-09-01;Pessoal sem consignação;8.15;108371
+2015-09-01;Pessoas;3.99;1491765
+2015-09-01;Pessoas, crédito livre;5.81;797223
+2015-09-01;Pessoas, direcionado;1.91;694541
+2015-09-01;Renegociação de dívidas;16.02;26299
+2015-09-01;Rural a taxa de mercado;3.08;7390
+2015-09-01;Rural a taxa regulada;1.60;142979
+2015-09-01;Total geral;3.16;3172985
+2015-09-01;Veículos;4.16;166845
+2015-10-01;Arrendamento;5.49;2197
+2015-10-01;BNDES;1.02;45458
+2015-10-01;Cartão de crédito;8.19;160471
+2015-10-01;Cartão parcelado;0.56;12268
+2015-10-01;Cartão rotativo;38.37;34056
+2015-10-01;Cheque especial;14.31;27568
+2015-10-01;Consignado de servidores;2.13;163659
+2015-10-01;Consignado do INSS;1.76;84995
+2015-10-01;Consignado privado;5.39;21120
+2015-10-01;Crédito rural;1.85;149758
+2015-10-01;Demais direcionados;12.80;6844
+2015-10-01;Desconto de cheques;2.32;1397
+2015-10-01;Empresas;2.53;1670343
+2015-10-01;Imobiliário;2.20;496447
+2015-10-01;Outros bens;10.74;11075
+2015-10-01;Outros livres;9.03;24487
+2015-10-01;Pessoal sem consignação;8.06;108243
+2015-10-01;Pessoas;4.12;1495315
+2015-10-01;Pessoas, crédito livre;5.84;796808
+2015-10-01;Pessoas, direcionado;2.15;698507
+2015-10-01;Renegociação de dívidas;16.46;26658
+2015-10-01;Rural a taxa de mercado;3.19;7784
+2015-10-01;Rural a taxa regulada;1.78;141974
+2015-10-01;Total geral;3.28;3165658
+2015-10-01;Veículos;4.06;164938
+2015-11-01;Arrendamento;5.34;2136
+2015-11-01;BNDES;0.98;45684
+2015-11-01;Cartão de crédito;8.13;166916
+2015-11-01;Cartão parcelado;0.59;11965
+2015-11-01;Cartão rotativo;37.66;35838
+2015-11-01;Cheque especial;15.03;27254
+2015-11-01;Consignado de servidores;2.11;164792
+2015-11-01;Consignado do INSS;1.82;85206
+2015-11-01;Consignado privado;5.55;20896
+2015-11-01;Crédito rural;1.89;151188
+2015-11-01;Demais direcionados;12.31;6724
+2015-11-01;Desconto de cheques;2.36;1393
+2015-11-01;Empresas;2.68;1678542
+2015-11-01;Imobiliário;2.27;500687
+2015-11-01;Outros bens;10.85;11057
+2015-11-01;Outros livres;8.84;24438
+2015-11-01;Pessoal sem consignação;8.97;108331
+2015-11-01;Pessoas;4.24;1506927
+2015-11-01;Pessoas, crédito livre;6.03;802645
+2015-11-01;Pessoas, direcionado;2.21;704282
+2015-11-01;Renegociação de dívidas;16.80;27152
+2015-11-01;Rural a taxa de mercado;3.00;8081
+2015-11-01;Rural a taxa regulada;1.83;143107
+2015-11-01;Total geral;3.42;3185470
+2015-11-01;Veículos;4.14;163073
+2015-12-01;Arrendamento;5.31;2089
+2015-12-01;BNDES;0.98;46040
+2015-12-01;Cartão de crédito;8.04;173690
+2015-12-01;Cartão parcelado;0.65;11603
+2015-12-01;Cartão rotativo;40.27;34507
+2015-12-01;Cheque especial;18.10;24645
+2015-12-01;Consignado de servidores;2.12;165404
+2015-12-01;Consignado do INSS;1.84;85480
+2015-12-01;Consignado privado;5.70;20640
+2015-12-01;Crédito rural;1.83;153832
+2015-12-01;Demais direcionados;11.62;6875
+2015-12-01;Desconto de cheques;2.37;1367
+2015-12-01;Empresas;2.66;1711146
+2015-12-01;Imobiliário;2.07;505303
+2015-12-01;Outros bens;10.73;11159
+2015-12-01;Outros livres;8.29;24862
+2015-12-01;Pessoal sem consignação;9.79;107452
+2015-12-01;Pessoas;4.27;1517384
+2015-12-01;Pessoas, crédito livre;6.24;805334
+2015-12-01;Pessoas, direcionado;2.05;712050
+2015-12-01;Renegociação de dívidas;17.39;27430
+2015-12-01;Rural a taxa de mercado;3.01;8546
+2015-12-01;Rural a taxa regulada;1.76;145286
+2015-12-01;Total geral;3.42;3228530
+2015-12-01;Veículos;4.28;161116
+2016-01-01;Arrendamento;5.04;2040
+2016-01-01;BNDES;1.05;46834
+2016-01-01;Cartão de crédito;8.36;170086
+2016-01-01;Cartão parcelado;0.68;11391
+2016-01-01;Cartão rotativo;39.46;35833
+2016-01-01;Cheque especial;16.92;26020
+2016-01-01;Consignado de servidores;2.13;165585
+2016-01-01;Consignado do INSS;1.80;86923
+2016-01-01;Consignado privado;5.74;20494
+2016-01-01;Crédito rural;1.98;154412
+2016-01-01;Demais direcionados;12.49;6670
+2016-01-01;Desconto de cheques;2.34;1364
+2016-01-01;Empresas;2.77;1686393
+2016-01-01;Imobiliário;2.12;508432
+2016-01-01;Outros bens;11.05;11100
+2016-01-01;Outros livres;8.54;25344
+2016-01-01;Pessoal sem consignação;9.88;107742
+2016-01-01;Pessoas;4.34;1520633
+2016-01-01;Pessoas, crédito livre;6.32;804285
+2016-01-01;Pessoas, direcionado;2.11;716348
+2016-01-01;Renegociação de dívidas;17.35;27630
+2016-01-01;Rural a taxa de mercado;3.24;9596
+2016-01-01;Rural a taxa regulada;1.89;144816
+2016-01-01;Total geral;3.52;3207025
+2016-01-01;Veículos;4.37;159957
+2016-02-01;Arrendamento;4.70;1985
+2016-02-01;BNDES;1.19;47421
+2016-02-01;Cartão de crédito;7.95;167278
+2016-02-01;Cartão parcelado;0.68;11358
+2016-02-01;Cartão rotativo;35.70;37051
+2016-02-01;Cheque especial;16.16;27611
+2016-02-01;Consignado de servidores;2.16;165534
+2016-02-01;Consignado do INSS;1.80;89326
+2016-02-01;Consignado privado;5.71;20299
+2016-02-01;Crédito rural;2.14;154806
+2016-02-01;Demais direcionados;12.64;6470
+2016-02-01;Desconto de cheques;2.43;1339
+2016-02-01;Empresas;2.83;1669609
+2016-02-01;Imobiliário;2.19;510799
+2016-02-01;Outros bens;10.74;10454
+2016-02-01;Outros livres;8.38;25314
+2016-02-01;Pessoal sem consignação;10.09;107726
+2016-02-01;Pessoas;4.35;1521543
+2016-02-01;Pessoas, crédito livre;6.27;802048
+2016-02-01;Pessoas, direcionado;2.20;719495
+2016-02-01;Renegociação de dívidas;17.80;27853
+2016-02-01;Rural a taxa de mercado;3.37;9664
+2016-02-01;Rural a taxa regulada;2.05;145142
+2016-02-01;Total geral;3.55;3191152
+2016-02-01;Veículos;4.46;157328
+2016-03-01;Arrendamento;4.30;1943
+2016-03-01;BNDES;1.11;47839
+2016-03-01;Cartão de crédito;8.02;166555
+2016-03-01;Cartão parcelado;0.66;11429
+2016-03-01;Cartão rotativo;36.48;36388
+2016-03-01;Cheque especial;15.35;27209
+2016-03-01;Consignado de servidores;2.15;166171
+2016-03-01;Consignado do INSS;1.79;91034
+2016-03-01;Consignado privado;5.64;20227
+2016-03-01;Crédito rural;2.24;156633
+2016-03-01;Demais direcionados;11.41;6212
+2016-03-01;Desconto de cheques;2.48;1274
+2016-03-01;Empresas;2.90;1643339
+2016-03-01;Imobiliário;2.11;514896
+2016-03-01;Outros bens;10.95;10806
+2016-03-01;Outros livres;8.34;23728
+2016-03-01;Pessoal sem consignação;10.09;108045
+2016-03-01;Pessoas;4.30;1526320
+2016-03-01;Pessoas, crédito livre;6.24;800739
+2016-03-01;Pessoas, direcionado;2.16;725581
+2016-03-01;Renegociação de dívidas;17.70;28280
+2016-03-01;Rural a taxa de mercado;3.21;9853
+2016-03-01;Rural a taxa regulada;2.18;146781
+2016-03-01;Total geral;3.58;3169659
+2016-03-01;Veículos;4.47;155467
+2016-04-01;Arrendamento;4.25;1891
+2016-04-01;BNDES;1.05;48067
+2016-04-01;Cartão de crédito;8.25;164334
+2016-04-01;Cartão parcelado;0.65;11434
+2016-04-01;Cartão rotativo;36.28;37175
+2016-04-01;Cheque especial;14.49;26335
+2016-04-01;Consignado de servidores;2.15;166555
+2016-04-01;Consignado do INSS;1.77;92047
+2016-04-01;Consignado privado;5.48;20194
+2016-04-01;Crédito rural;2.19;158363
+2016-04-01;Demais direcionados;11.64;6082
+2016-04-01;Desconto de cheques;2.41;1268
+2016-04-01;Empresas;3.10;1624495
+2016-04-01;Imobiliário;2.17;515541
+2016-04-01;Outros bens;11.28;10591
+2016-04-01;Outros livres;8.09;22897
+2016-04-01;Pessoal sem consignação;10.60;109474
+2016-04-01;Pessoas;4.35;1525115
+2016-04-01;Pessoas, crédito livre;6.33;797060
+2016-04-01;Pessoas, direcionado;2.18;728054
+2016-04-01;Renegociação de dívidas;17.68;28549
+2016-04-01;Rural a taxa de mercado;3.09;9982
+2016-04-01;Rural a taxa regulada;2.13;148382
+2016-04-01;Total geral;3.71;3149609
+2016-04-01;Veículos;4.56;152926
+2016-05-01;Arrendamento;4.21;1817
+2016-05-01;BNDES;0.95;47111
+2016-05-01;Cartão de crédito;8.31;168738
+2016-05-01;Cartão parcelado;0.63;11784
+2016-05-01;Cartão rotativo;37.33;37354
+2016-05-01;Cheque especial;14.89;26781
+2016-05-01;Consignado de servidores;2.30;166984
+2016-05-01;Consignado do INSS;1.76;93096
+2016-05-01;Consignado privado;5.51;20104
+2016-05-01;Crédito rural;2.14;158334
+2016-05-01;Demais direcionados;10.99;6007
+2016-05-01;Desconto de cheques;2.57;1217
+2016-05-01;Empresas;3.24;1624466
+2016-05-01;Imobiliário;2.15;518805
+2016-05-01;Outros bens;11.92;10479
+2016-05-01;Outros livres;8.12;23132
+2016-05-01;Pessoal sem consignação;10.22;109123
+2016-05-01;Pessoas;4.37;1531794
+2016-05-01;Pessoas, crédito livre;6.40;801536
+2016-05-01;Pessoas, direcionado;2.14;730258
+2016-05-01;Renegociação de dívidas;17.84;29047
+2016-05-01;Rural a taxa de mercado;2.96;10202
+2016-05-01;Rural a taxa regulada;2.08;148132
+2016-05-01;Total geral;3.79;3156260
+2016-05-01;Veículos;4.72;151019
+2016-06-01;Arrendamento;3.97;1754
+2016-06-01;BNDES;0.91;47063
+2016-06-01;Cartão de crédito;8.26;169705
+2016-06-01;Cartão parcelado;0.59;11873
+2016-06-01;Cartão rotativo;36.67;38013
+2016-06-01;Cheque especial;14.69;26273
+2016-06-01;Consignado de servidores;2.15;167563
+2016-06-01;Consignado do INSS;1.72;94138
+2016-06-01;Consignado privado;5.31;20147
+2016-06-01;Crédito rural;1.91;159520
+2016-06-01;Demais direcionados;9.62;6089
+2016-06-01;Desconto de cheques;2.47;1227
+2016-06-01;Empresas;3.06;1603485
+2016-06-01;Imobiliário;1.73;522514
+2016-06-01;Outros bens;11.61;10455
+2016-06-01;Outros livres;8.07;22422
+2016-06-01;Pessoal sem consignação;9.64;107979
+2016-06-01;Pessoas;4.10;1535496
+2016-06-01;Pessoas, crédito livre;6.23;800310
+2016-06-01;Pessoas, direcionado;1.78;735186
+2016-06-01;Renegociação de dívidas;17.63;29604
+2016-06-01;Rural a taxa de mercado;2.38;10391
+2016-06-01;Rural a taxa regulada;1.87;149129
+2016-06-01;Total geral;3.57;3138980
+2016-06-01;Veículos;4.66;149043
+2016-07-01;Arrendamento;3.87;1694
+2016-07-01;BNDES;0.95;47128
+2016-07-01;Cartão de crédito;8.31;170347
+2016-07-01;Cartão parcelado;0.62;11669
+2016-07-01;Cartão rotativo;36.83;38229
+2016-07-01;Cheque especial;15.68;25466
+2016-07-01;Consignado de servidores;2.19;167299
+2016-07-01;Consignado do INSS;1.75;95586
+2016-07-01;Consignado privado;5.31;20070
+2016-07-01;Crédito rural;2.05;157165
+2016-07-01;Demais direcionados;8.04;6076
+2016-07-01;Desconto de cheques;2.44;1202
+2016-07-01;Empresas;3.09;1588553
+2016-07-01;Imobiliário;1.78;526714
+2016-07-01;Outros bens;11.88;10486
+2016-07-01;Outros livres;7.76;22627
+2016-07-01;Pessoal sem consignação;9.76;107415
+2016-07-01;Pessoas;4.15;1536902
+2016-07-01;Pessoas, crédito livre;6.28;799818
+2016-07-01;Pessoas, direcionado;1.84;737084
+2016-07-01;Renegociação de dívidas;17.38;29861
+2016-07-01;Rural a taxa de mercado;2.86;10409
+2016-07-01;Rural a taxa regulada;2.00;146755
+2016-07-01;Total geral;3.61;3125455
+2016-07-01;Veículos;4.68;147767
+2016-08-01;Arrendamento;3.73;1629
+2016-08-01;BNDES;1.40;47243
+2016-08-01;Cartão de crédito;8.14;174449
+2016-08-01;Cartão parcelado;0.63;11564
+2016-08-01;Cartão rotativo;36.83;38361
+2016-08-01;Cheque especial;16.11;26060
+2016-08-01;Consignado de servidores;2.26;167216
+2016-08-01;Consignado do INSS;1.74;96973
+2016-08-01;Consignado privado;5.13;19977
+2016-08-01;Crédito rural;2.06;157480
+2016-08-01;Demais direcionados;9.15;5984
+2016-08-01;Desconto de cheques;2.46;1179
+2016-08-01;Empresas;3.23;1579098
+2016-08-01;Imobiliário;1.77;530797
+2016-08-01;Outros bens;11.86;9975
+2016-08-01;Outros livres;7.93;23268
+2016-08-01;Pessoal sem consignação;9.83;106932
+2016-08-01;Pessoas;4.17;1545536
+2016-08-01;Pessoas, crédito livre;6.29;804033
+2016-08-01;Pessoas, direcionado;1.86;741503
+2016-08-01;Renegociação de dívidas;17.69;29969
+2016-08-01;Rural a taxa de mercado;3.08;10243
+2016-08-01;Rural a taxa regulada;1.99;147237
+2016-08-01;Total geral;3.69;3124633
+2016-08-01;Veículos;4.63;146405
+2016-09-01;Arrendamento;3.71;1584
+2016-09-01;BNDES;1.44;47282
+2016-09-01;Cartão de crédito;8.14;173648
+2016-09-01;Cartão parcelado;0.63;11421
+2016-09-01;Cartão rotativo;35.98;39057
+2016-09-01;Cheque especial;15.71;26276
+2016-09-01;Consignado de servidores;2.21;167991
+2016-09-01;Consignado do INSS;1.83;97188
+2016-09-01;Consignado privado;5.10;19966
+2016-09-01;Crédito rural;2.20;158919
+2016-09-01;Demais direcionados;7.83;5843
+2016-09-01;Desconto de cheques;2.39;1186
+2016-09-01;Empresas;3.25;1572125
+2016-09-01;Imobiliário;1.91;534190
+2016-09-01;Outros bens;11.80;9955
+2016-09-01;Outros livres;8.14;23065
+2016-09-01;Pessoal sem consignação;9.97;106602
+2016-09-01;Pessoas;4.23;1548943
+2016-09-01;Pessoas, crédito livre;6.31;802708
+2016-09-01;Pessoas, direcionado;1.99;746234
+2016-09-01;Renegociação de dívidas;17.83;29861
+2016-09-01;Rural a taxa de mercado;3.21;10284
+2016-09-01;Rural a taxa regulada;2.13;148635
+2016-09-01;Total geral;3.74;3121068
+2016-09-01;Veículos;4.69;145387
+2016-10-01;Arrendamento;3.68;1538
+2016-10-01;BNDES;1.37;47501
+2016-10-01;Cartão de crédito;8.07;176013
+2016-10-01;Cartão parcelado;1.00;11437
+2016-10-01;Cartão rotativo;35.99;39134
+2016-10-01;Cheque especial;15.69;26907
+2016-10-01;Consignado de servidores;2.22;168063
+2016-10-01;Consignado do INSS;1.81;97767
+2016-10-01;Consignado privado;5.10;20140
+2016-10-01;Crédito rural;2.28;158387
+2016-10-01;Demais direcionados;7.64;5614
+2016-10-01;Desconto de cheques;2.30;1172
+2016-10-01;Empresas;3.58;1557995
+2016-10-01;Imobiliário;1.99;530897
+2016-10-01;Outros bens;12.19;10257
+2016-10-01;Outros livres;8.36;22313
+2016-10-01;Pessoal sem consignação;9.29;105734
+2016-10-01;Pessoas;4.23;1546649
+2016-10-01;Pessoas, crédito livre;6.24;804251
+2016-10-01;Pessoas, direcionado;2.05;742398
+2016-10-01;Renegociação de dívidas;17.79;30408
+2016-10-01;Rural a taxa de mercado;3.46;10291
+2016-10-01;Rural a taxa regulada;2.20;148096
+2016-10-01;Total geral;3.90;3104644
+2016-10-01;Veículos;4.71;143938
+2016-11-01;Arrendamento;3.67;1501
+2016-11-01;BNDES;1.30;47824
+2016-11-01;Cartão de crédito;7.77;181468
+2016-11-01;Cartão parcelado;1.07;11279
+2016-11-01;Cartão rotativo;35.43;39432
+2016-11-01;Cheque especial;15.32;26087
+2016-11-01;Consignado de servidores;2.28;168237
+2016-11-01;Consignado do INSS;1.92;98522
+2016-11-01;Consignado privado;5.05;19838
+2016-11-01;Crédito rural;2.27;158974
+2016-11-01;Demais direcionados;8.12;5482
+2016-11-01;Desconto de cheques;2.19;1172
+2016-11-01;Empresas;3.56;1556789
+2016-11-01;Imobiliário;1.88;534592
+2016-11-01;Outros bens;12.19;10163
+2016-11-01;Outros livres;7.58;23960
+2016-11-01;Pessoal sem consignação;9.14;105154
+2016-11-01;Pessoas;4.15;1556985
+2016-11-01;Pessoas, crédito livre;6.16;810114
+2016-11-01;Pessoas, direcionado;1.97;746872
+2016-11-01;Renegociação de dívidas;17.96;30458
+2016-11-01;Rural a taxa de mercado;3.40;10402
+2016-11-01;Rural a taxa regulada;2.19;148572
+2016-11-01;Total geral;3.86;3113774
+2016-11-01;Veículos;4.77;143553
+2016-12-01;Arrendamento;3.54;1461
+2016-12-01;BNDES;1.10;48688
+2016-12-01;Cartão de crédito;7.65;186442
+2016-12-01;Cartão parcelado;1.16;11209
+2016-12-01;Cartão rotativo;37.08;38138
+2016-12-01;Cheque especial;17.43;23359
+2016-12-01;Consignado de servidores;2.26;168584
+2016-12-01;Consignado do INSS;1.93;99079
+2016-12-01;Consignado privado;5.02;19336
+2016-12-01;Crédito rural;2.22;162572
+2016-12-01;Demais direcionados;6.77;5562
+2016-12-01;Desconto de cheques;2.06;1166
+2016-12-01;Empresas;3.50;1549321
+2016-12-01;Imobiliário;1.58;540012
+2016-12-01;Outros bens;11.97;10187
+2016-12-01;Outros livres;7.06;24508
+2016-12-01;Pessoal sem consignação;9.22;101894
+2016-12-01;Pessoas;4.00;1567459
+2016-12-01;Pessoas, crédito livre;6.13;810626
+2016-12-01;Pessoas, direcionado;1.72;756833
+2016-12-01;Renegociação de dívidas;17.78;31019
+2016-12-01;Rural a taxa de mercado;4.14;10636
+2016-12-01;Rural a taxa regulada;2.08;151936
+2016-12-01;Total geral;3.75;3116780
+2016-12-01;Veículos;4.66;143590
+2017-01-01;Arrendamento;3.51;1425
+2017-01-01;BNDES;1.25;49487
+2017-01-01;Cartão de crédito;7.64;184902
+2017-01-01;Cartão parcelado;1.21;11182
+2017-01-01;Cartão rotativo;35.94;38909
+2017-01-01;Cheque especial;16.16;25536
+2017-01-01;Consignado de servidores;2.26;168927
+2017-01-01;Consignado do INSS;1.95;100533
+2017-01-01;Consignado privado;5.02;19173
+2017-01-01;Crédito rural;2.41;164505
+2017-01-01;Demais direcionados;7.07;5346
+2017-01-01;Desconto de cheques;1.96;1123
+2017-01-01;Empresas;3.53;1512246
+2017-01-01;Imobiliário;1.69;542372
+2017-01-01;Outros bens;11.76;10094
+2017-01-01;Outros livres;7.27;23710
+2017-01-01;Pessoal sem consignação;9.03;101385
+2017-01-01;Pessoas;4.04;1572865
+2017-01-01;Pessoas, crédito livre;6.09;811156
+2017-01-01;Pessoas, direcionado;1.85;761709
+2017-01-01;Renegociação de dívidas;18.02;30686
+2017-01-01;Rural a taxa de mercado;4.91;10597
+2017-01-01;Rural a taxa regulada;2.24;153908
+2017-01-01;Total geral;3.79;3085111
+2017-01-01;Veículos;4.70;143661
+2017-02-01;Arrendamento;3.34;1394
+2017-02-01;BNDES;1.36;49994
+2017-02-01;Cartão de crédito;7.67;180345
+2017-02-01;Cartão parcelado;1.24;11173
+2017-02-01;Cartão rotativo;33.12;41326
+2017-02-01;Cheque especial;15.96;24128
+2017-02-01;Consignado de servidores;2.24;169656
+2017-02-01;Consignado do INSS;1.94;102121
+2017-02-01;Consignado privado;4.88;19060
+2017-02-01;Crédito rural;2.53;165857
+2017-02-01;Demais direcionados;7.26;5335
+2017-02-01;Desconto de cheques;1.83;1154
+2017-02-01;Empresas;3.57;1508263
+2017-02-01;Imobiliário;1.86;545300
+2017-02-01;Outros bens;11.57;9982
+2017-02-01;Outros livres;8.39;23626
+2017-02-01;Pessoal sem consignação;8.73;101492
+2017-02-01;Pessoas;4.06;1573869
+2017-02-01;Pessoas, crédito livre;6.00;807385
+2017-02-01;Pessoas, direcionado;2.01;766484
+2017-02-01;Renegociação de dívidas;17.40;30715
+2017-02-01;Rural a taxa de mercado;5.22;10621
+2017-02-01;Rural a taxa regulada;2.35;155236
+2017-02-01;Total geral;3.82;3082132
+2017-02-01;Veículos;4.65;143710
+2017-03-01;Arrendamento;3.56;1357
+2017-03-01;BNDES;1.33;50339
+2017-03-01;Cartão de crédito;7.43;181624
+2017-03-01;Cartão parcelado;1.21;11341
+2017-03-01;Cartão rotativo;34.36;38871
+2017-03-01;Cheque especial;15.45;25306
+2017-03-01;Consignado de servidores;2.28;170538
+2017-03-01;Consignado do INSS;1.93;103924
+2017-03-01;Consignado privado;4.95;18833
+2017-03-01;Crédito rural;2.74;167777
+2017-03-01;Demais direcionados;6.97;5090
+2017-03-01;Desconto de cheques;1.81;1091
+2017-03-01;Empresas;3.76;1506466
+2017-03-01;Imobiliário;1.86;547899
+2017-03-01;Outros bens;11.48;9834
+2017-03-01;Outros livres;8.26;23511
+2017-03-01;Pessoal sem consignação;8.75;102082
+2017-03-01;Pessoas;4.06;1583060
+2017-03-01;Pessoas, crédito livre;5.97;811955
+2017-03-01;Pessoas, direcionado;2.06;771105
+2017-03-01;Renegociação de dívidas;18.22;30823
+2017-03-01;Rural a taxa de mercado;6.05;10652
+2017-03-01;Rural a taxa regulada;2.51;157125
+2017-03-01;Total geral;3.91;3089526
+2017-03-01;Veículos;4.58;143032
+2017-04-01;Arrendamento;3.97;1326
+2017-04-01;BNDES;1.30;50377
+2017-04-01;Cartão de crédito;7.58;178860
+2017-04-01;Cartão parcelado;2.04;12389
+2017-04-01;Cartão rotativo;34.29;38785
+2017-04-01;Cheque especial;15.02;24847
+2017-04-01;Consignado de servidores;2.33;171139
+2017-04-01;Consignado do INSS;1.98;104688
+2017-04-01;Consignado privado;4.76;18723
+2017-04-01;Crédito rural;2.85;170134
+2017-04-01;Demais direcionados;6.05;4948
+2017-04-01;Desconto de cheques;1.84;1068
+2017-04-01;Empresas;3.89;1496702
+2017-04-01;Imobiliário;2.00;550884
+2017-04-01;Outros bens;11.45;9287
+2017-04-01;Outros livres;8.02;23248
+2017-04-01;Pessoal sem consignação;8.58;102003
+2017-04-01;Pessoas;4.09;1584786
+2017-04-01;Pessoas, crédito livre;5.94;808443
+2017-04-01;Pessoas, direcionado;2.17;776343
+2017-04-01;Renegociação de dívidas;18.16;30578
+2017-04-01;Rural a taxa de mercado;5.92;10944
+2017-04-01;Rural a taxa regulada;2.64;159190
+2017-04-01;Total geral;4.00;3081488
+2017-04-01;Veículos;4.52;142676
+2017-05-01;Arrendamento;3.89;1286
+2017-05-01;BNDES;1.25;49230
+2017-05-01;Cartão de crédito;7.65;183470
+2017-05-01;Cartão parcelado;1.68;14727
+2017-05-01;Cartão rotativo;38.07;36222
+2017-05-01;Cheque especial;15.48;25019
+2017-05-01;Consignado de servidores;2.46;172256
+2017-05-01;Consignado do INSS;1.92;106745
+2017-05-01;Consignado privado;4.80;18689
+2017-05-01;Crédito rural;2.87;170487
+2017-05-01;Demais direcionados;8.83;4919
+2017-05-01;Desconto de cheques;1.92;1034
+2017-05-01;Empresas;4.06;1480478
+2017-05-01;Imobiliário;2.03;553887
+2017-05-01;Outros bens;11.42;9329
+2017-05-01;Outros livres;8.30;22231
+2017-05-01;Pessoal sem consignação;8.59;103187
+2017-05-01;Pessoas;4.16;1594997
+2017-05-01;Pessoas, crédito livre;6.02;816474
+2017-05-01;Pessoas, direcionado;2.20;778523
+2017-05-01;Renegociação de dívidas;18.80;30693
+2017-05-01;Rural a taxa de mercado;5.70;11310
+2017-05-01;Rural a taxa regulada;2.67;159177
+2017-05-01;Total geral;4.11;3075475
+2017-05-01;Veículos;4.53;142535
+2017-06-01;Arrendamento;3.40;1245
+2017-06-01;BNDES;1.16;49395
+2017-06-01;Cartão de crédito;7.45;183945
+2017-06-01;Cartão parcelado;1.28;15622
+2017-06-01;Cartão rotativo;38.67;34909
+2017-06-01;Cheque especial;15.21;24661
+2017-06-01;Consignado de servidores;2.37;173416
+2017-06-01;Consignado do INSS;1.90;107982
+2017-06-01;Consignado privado;4.63;18665
+2017-06-01;Crédito rural;2.71;170741
+2017-06-01;Demais direcionados;8.25;4975
+2017-06-01;Desconto de cheques;1.80;1035
+2017-06-01;Empresas;3.68;1485412
+2017-06-01;Imobiliário;1.65;557363
+2017-06-01;Outros bens;12.83;9039
+2017-06-01;Outros livres;7.65;22935
+2017-06-01;Pessoal sem consignação;8.17;103498
+2017-06-01;Pessoas;3.91;1602729
+2017-06-01;Pessoas, crédito livre;5.84;820255
+2017-06-01;Pessoas, direcionado;1.89;782474
+2017-06-01;Renegociação de dívidas;18.31;31048
+2017-06-01;Rural a taxa de mercado;4.83;11761
+2017-06-01;Rural a taxa regulada;2.55;158980
+2017-06-01;Total geral;3.80;3088141
+2017-06-01;Veículos;4.39;142786
+2017-07-01;Arrendamento;2.77;1219
+2017-07-01;BNDES;1.19;49747
+2017-07-01;Cartão de crédito;7.34;188315
+2017-07-01;Cartão parcelado;1.14;16407
+2017-07-01;Cartão rotativo;39.47;34530
+2017-07-01;Cheque especial;14.78;24627
+2017-07-01;Consignado de servidores;2.46;173958
+2017-07-01;Consignado do INSS;1.95;109129
+2017-07-01;Consignado privado;4.57;18650
+2017-07-01;Crédito rural;2.92;166304
+2017-07-01;Demais direcionados;7.77;4902
+2017-07-01;Desconto de cheques;1.89;1021
+2017-07-01;Empresas;3.47;1455536
+2017-07-01;Imobiliário;1.90;561086
+2017-07-01;Outros bens;12.69;8980
+2017-07-01;Outros livres;8.72;22714
+2017-07-01;Pessoal sem consignação;8.14;103061
+2017-07-01;Pessoas;4.01;1607453
+2017-07-01;Pessoas, crédito livre;5.81;825413
+2017-07-01;Pessoas, direcionado;2.10;782039
+2017-07-01;Renegociação de dívidas;18.24;30679
+2017-07-01;Rural a taxa de mercado;5.64;11737
+2017-07-01;Rural a taxa regulada;2.71;154567
+2017-07-01;Total geral;3.75;3062988
+2017-07-01;Veículos;4.26;143061
+2017-08-01;Arrendamento;2.57;1195
+2017-08-01;BNDES;1.51;49932
+2017-08-01;Cartão de crédito;7.10;189071
+2017-08-01;Cartão parcelado;1.39;16539
+2017-08-01;Cartão rotativo;39.02;33814
+2017-08-01;Cheque especial;15.71;24550
+2017-08-01;Consignado de servidores;2.46;175210
+2017-08-01;Consignado do INSS;1.97;110387
+2017-08-01;Consignado privado;4.51;18762
+2017-08-01;Crédito rural;3.08;169523
+2017-08-01;Demais direcionados;8.41;4938
+2017-08-01;Desconto de cheques;1.89;1005
+2017-08-01;Empresas;3.52;1442454
+2017-08-01;Imobiliário;1.77;564177
+2017-08-01;Outros bens;12.32;9024
+2017-08-01;Outros livres;9.22;22968
+2017-08-01;Pessoal sem consignação;8.47;103574
+2017-08-01;Pessoas;3.99;1619271
+2017-08-01;Pessoas, crédito livre;5.81;830701
+2017-08-01;Pessoas, direcionado;2.07;788569
+2017-08-01;Renegociação de dívidas;18.45;30745
+2017-08-01;Rural a taxa de mercado;5.95;12007
+2017-08-01;Rural a taxa regulada;2.86;157516
+2017-08-01;Total geral;3.76;3061725
+2017-08-01;Veículos;4.09;144210
+2017-09-01;Arrendamento;2.34;1175
+2017-09-01;BNDES;1.50;50171
+2017-09-01;Cartão de crédito;7.01;187531
+2017-09-01;Cartão parcelado;1.63;16515
+2017-09-01;Cartão rotativo;38.27;33663
+2017-09-01;Cheque especial;15.27;23852
+2017-09-01;Consignado de servidores;2.42;175694
+2017-09-01;Consignado do INSS;2.01;111015
+2017-09-01;Consignado privado;4.42;18795
+2017-09-01;Crédito rural;3.16;171314
+2017-09-01;Demais direcionados;7.17;4746
+2017-09-01;Desconto de cheques;1.81;1013
+2017-09-01;Empresas;3.36;1438926
+2017-09-01;Imobiliário;1.75;566105
+2017-09-01;Outros bens;11.76;9079
+2017-09-01;Outros livres;9.08;23296
+2017-09-01;Pessoal sem consignação;8.29;103500
+2017-09-01;Pessoas;3.93;1622920
+2017-09-01;Pessoas, crédito livre;5.70;830585
+2017-09-01;Pessoas, direcionado;2.07;792334
+2017-09-01;Renegociação de dívidas;18.54;30592
+2017-09-01;Rural a taxa de mercado;5.60;12226
+2017-09-01;Rural a taxa regulada;2.98;159087
+2017-09-01;Total geral;3.66;3061845
+2017-09-01;Veículos;3.98;145043
+2017-10-01;Arrendamento;2.42;1148
+2017-10-01;BNDES;1.38;50498
+2017-10-01;Cartão de crédito;6.77;191925
+2017-10-01;Cartão parcelado;1.66;16592
+2017-10-01;Cartão rotativo;37.37;34007
+2017-10-01;Cheque especial;14.82;25264
+2017-10-01;Consignado de servidores;2.45;176379
+2017-10-01;Consignado do INSS;2.07;112176
+2017-10-01;Consignado privado;4.37;18871
+2017-10-01;Crédito rural;3.32;172361
+2017-10-01;Demais direcionados;7.92;4660
+2017-10-01;Desconto de cheques;1.79;1007
+2017-10-01;Empresas;3.42;1431692
+2017-10-01;Imobiliário;1.78;567428
+2017-10-01;Outros bens;11.08;9231
+2017-10-01;Outros livres;8.53;23561
+2017-10-01;Pessoal sem consignação;8.40;103733
+2017-10-01;Pessoas;3.93;1635059
+2017-10-01;Pessoas, crédito livre;5.64;840111
+2017-10-01;Pessoas, direcionado;2.12;794948
+2017-10-01;Renegociação de dívidas;18.61;30683
+2017-10-01;Rural a taxa de mercado;5.99;12239
+2017-10-01;Rural a taxa regulada;3.12;160122
+2017-10-01;Total geral;3.69;3066751
+2017-10-01;Veículos;3.87;146134
+2017-11-01;Arrendamento;2.20;1132
+2017-11-01;BNDES;1.25;50812
+2017-11-01;Cartão de crédito;6.41;199901
+2017-11-01;Cartão parcelado;1.63;16655
+2017-11-01;Cartão rotativo;36.24;34592
+2017-11-01;Cheque especial;14.21;24689
+2017-11-01;Consignado de servidores;2.40;176846
+2017-11-01;Consignado do INSS;2.13;113190
+2017-11-01;Consignado privado;4.44;18736
+2017-11-01;Crédito rural;3.22;173538
+2017-11-01;Demais direcionados;6.66;4684
+2017-11-01;Desconto de cheques;1.79;1026
+2017-11-01;Empresas;3.34;1428855
+2017-11-01;Imobiliário;1.76;569375
+2017-11-01;Outros bens;10.49;9418
+2017-11-01;Outros livres;7.81;23702
+2017-11-01;Pessoal sem consignação;8.28;104109
+2017-11-01;Pessoas;3.83;1649750
+2017-11-01;Pessoas, crédito livre;5.48;851343
+2017-11-01;Pessoas, direcionado;2.07;798407
+2017-11-01;Renegociação de dívidas;18.20;30693
+2017-11-01;Rural a taxa de mercado;5.53;12275
+2017-11-01;Rural a taxa regulada;3.04;161263
+2017-11-01;Total geral;3.60;3078605
+2017-11-01;Veículos;3.88;147899
+2017-12-01;Arrendamento;2.22;1116
+2017-12-01;BNDES;1.17;51355
+2017-12-01;Cartão de crédito;6.16;205099
+2017-12-01;Cartão parcelado;1.70;16845
+2017-12-01;Cartão rotativo;37.31;33066
+2017-12-01;Cheque especial;16.24;21763
+2017-12-01;Consignado de servidores;2.36;177240
+2017-12-01;Consignado do INSS;2.14;113950
+2017-12-01;Consignado privado;4.38;18621
+2017-12-01;Crédito rural;2.89;176202
+2017-12-01;Demais direcionados;4.82;4836
+2017-12-01;Desconto de cheques;1.73;1045
+2017-12-01;Empresas;2.97;1444625
+2017-12-01;Imobiliário;1.41;571016
+2017-12-01;Outros bens;9.92;9635
+2017-12-01;Outros livres;6.74;24268
+2017-12-01;Pessoal sem consignação;7.91;101985
+2017-12-01;Pessoas;3.58;1658714
+2017-12-01;Pessoas, crédito livre;5.31;855304
+2017-12-01;Pessoas, direcionado;1.74;803410
+2017-12-01;Renegociação de dívidas;17.55;30714
+2017-12-01;Rural a taxa de mercado;4.08;13449
+2017-12-01;Rural a taxa regulada;2.79;162753
+2017-12-01;Total geral;3.29;3103339
+2017-12-01;Veículos;3.81;149869
+2018-01-01;Arrendamento;2.16;1094
+2018-01-01;BNDES;1.25;51911
+2018-01-01;Cartão de crédito;6.01;204203
+2018-01-01;Cartão parcelado;1.90;16682
+2018-01-01;Cartão rotativo;35.83;33390
+2018-01-01;Cheque especial;15.20;24372
+2018-01-01;Consignado de servidores;2.49;177519
+2018-01-01;Consignado do INSS;2.15;115503
+2018-01-01;Consignado privado;4.55;18686
+2018-01-01;Crédito rural;3.11;177006
+2018-01-01;Demais direcionados;5.79;4779
+2018-01-01;Desconto de cheques;1.87;1028
+2018-01-01;Empresas;3.13;1410042
+2018-01-01;Imobiliário;1.84;571142
+2018-01-01;Outros bens;9.64;9654
+2018-01-01;Outros livres;7.62;24285
+2018-01-01;Pessoal sem consignação;8.06;102813
+2018-01-01;Pessoas;3.78;1666801
+2018-01-01;Pessoas, crédito livre;5.34;861962
+2018-01-01;Pessoas, direcionado;2.10;804839
+2018-01-01;Renegociação de dívidas;17.76;30457
+2018-01-01;Rural a taxa de mercado;4.37;13861
+2018-01-01;Rural a taxa regulada;3.00;163145
+2018-01-01;Total geral;3.48;3076843
+2018-01-01;Veículos;3.82;152349
+2018-02-01;Arrendamento;2.24;1058
+2018-02-01;BNDES;1.36;52131
+2018-02-01;Cartão de crédito;6.09;197270
+2018-02-01;Cartão parcelado;1.98;16769
+2018-02-01;Cartão rotativo;33.30;35080
+2018-02-01;Cheque especial;13.48;25203
+2018-02-01;Consignado de servidores;2.41;178329
+2018-02-01;Consignado do INSS;2.13;116611
+2018-02-01;Consignado privado;4.41;18597
+2018-02-01;Crédito rural;3.18;177458
+2018-02-01;Demais direcionados;3.63;4668
+2018-02-01;Desconto de cheques;1.81;1040
+2018-02-01;Empresas;3.17;1404768
+2018-02-01;Imobiliário;1.95;572645
+2018-02-01;Outros bens;9.38;9631
+2018-02-01;Outros livres;7.64;24668
+2018-02-01;Pessoal sem consignação;7.85;103604
+2018-02-01;Pessoas;3.76;1665440
+2018-02-01;Pessoas, crédito livre;5.23;858537
+2018-02-01;Pessoas, direcionado;2.19;806903
+2018-02-01;Renegociação de dívidas;17.28;30334
+2018-02-01;Rural a taxa de mercado;4.77;13817
+2018-02-01;Rural a taxa regulada;3.05;163641
+2018-02-01;Total geral;3.49;3070208
+2018-02-01;Veículos;3.75;152193
+2018-03-01;Arrendamento;2.07;1043
+2018-03-01;BNDES;1.34;52418
+2018-03-01;Cartão de crédito;6.02;198042
+2018-03-01;Cartão parcelado;1.90;17214
+2018-03-01;Cartão rotativo;34.26;33870
+2018-03-01;Cheque especial;13.97;24132
+2018-03-01;Consignado de servidores;2.40;179607
+2018-03-01;Consignado do INSS;2.17;117401
+2018-03-01;Consignado privado;4.41;18814
+2018-03-01;Crédito rural;3.23;178923
+2018-03-01;Demais direcionados;2.52;4620
+2018-03-01;Desconto de cheques;1.75;1045
+2018-03-01;Empresas;2.94;1415241
+2018-03-01;Imobiliário;1.86;574804
+2018-03-01;Outros bens;9.54;9598
+2018-03-01;Outros livres;7.45;24660
+2018-03-01;Pessoal sem consignação;7.81;105090
+2018-03-01;Pessoas;3.70;1674850
+2018-03-01;Pessoas, crédito livre;5.17;864084
+2018-03-01;Pessoas, direcionado;2.14;810766
+2018-03-01;Renegociação de dívidas;16.49;30631
+2018-03-01;Rural a taxa de mercado;4.98;13804
+2018-03-01;Rural a taxa regulada;3.09;165119
+2018-03-01;Total geral;3.35;3090092
+2018-03-01;Veículos;3.66;154022
+2018-04-01;Arrendamento;2.06;1024
+2018-04-01;BNDES;1.26;52244
+2018-04-01;Cartão de crédito;6.04;200772
+2018-04-01;Cartão parcelado;1.92;17381
+2018-04-01;Cartão rotativo;33.80;34871
+2018-04-01;Cheque especial;13.30;24619
+2018-04-01;Consignado de servidores;2.37;180560
+2018-04-01;Consignado do INSS;2.18;118226
+2018-04-01;Consignado privado;4.30;18893
+2018-04-01;Crédito rural;3.05;179627
+2018-04-01;Demais direcionados;3.72;4599
+2018-04-01;Desconto de cheques;1.62;1019
+2018-04-01;Empresas;3.03;1414369
+2018-04-01;Imobiliário;1.86;576886
+2018-04-01;Outros bens;9.75;9591
+2018-04-01;Outros livres;7.09;25021
+2018-04-01;Pessoal sem consignação;7.91;105932
+2018-04-01;Pessoas;3.68;1685171
+2018-04-01;Pessoas, crédito livre;5.16;871814
+2018-04-01;Pessoas, direcionado;2.10;813357
+2018-04-01;Renegociação de dívidas;16.70;30602
+2018-04-01;Rural a taxa de mercado;4.34;14659
+2018-04-01;Rural a taxa regulada;2.94;164968
+2018-04-01;Total geral;3.38;3099540
+2018-04-01;Veículos;3.64;155556
+2018-05-01;Arrendamento;2.15;1005
+2018-05-01;BNDES;1.23;50529
+2018-05-01;Cartão de crédito;6.04;203498
+2018-05-01;Cartão parcelado;1.96;17698
+2018-05-01;Cartão rotativo;34.94;34209
+2018-05-01;Cheque especial;13.18;24199
+2018-05-01;Consignado de servidores;2.38;181871
+2018-05-01;Consignado do INSS;2.13;119694
+2018-05-01;Consignado privado;4.37;19053
+2018-05-01;Crédito rural;2.91;179672
+2018-05-01;Demais direcionados;2.56;4651
+2018-05-01;Desconto de cheques;1.78;998
+2018-05-01;Empresas;3.04;1418938
+2018-05-01;Imobiliário;1.84;579145
+2018-05-01;Outros bens;10.19;9616
+2018-05-01;Outros livres;6.81;25626
+2018-05-01;Pessoal sem consignação;7.77;107062
+2018-05-01;Pessoas;3.64;1694157
+2018-05-01;Pessoas, crédito livre;5.12;880161
+2018-05-01;Pessoas, direcionado;2.05;813996
+2018-05-01;Renegociação de dívidas;16.23;30688
+2018-05-01;Rural a taxa de mercado;3.79;14889
+2018-05-01;Rural a taxa regulada;2.83;164783
+2018-05-01;Total geral;3.37;3113095
+2018-05-01;Veículos;3.69;156850
+2018-06-01;Arrendamento;2.17;987
+2018-06-01;BNDES;1.17;50317
+2018-06-01;Cartão de crédito;5.99;203018
+2018-06-01;Cartão parcelado;2.01;18018
+2018-06-01;Cartão rotativo;34.07;34646
+2018-06-01;Cheque especial;13.30;23963
+2018-06-01;Consignado de servidores;2.30;183078
+2018-06-01;Consignado do INSS;2.13;120664
+2018-06-01;Consignado privado;4.43;19196
+2018-06-01;Crédito rural;2.67;180339
+2018-06-01;Demais direcionados;3.11;4793
+2018-06-01;Desconto de cheques;1.66;1003
+2018-06-01;Empresas;2.61;1432246
+2018-06-01;Imobiliário;1.68;581956
+2018-06-01;Outros bens;10.36;9638
+2018-06-01;Outros livres;6.34;26325
+2018-06-01;Pessoal sem consignação;7.63;108135
+2018-06-01;Pessoas;3.52;1702054
+2018-06-01;Pessoas, crédito livre;5.04;884647
+2018-06-01;Pessoas, direcionado;1.88;817407
+2018-06-01;Renegociação de dívidas;15.66;30967
+2018-06-01;Rural a taxa de mercado;3.18;15235
+2018-06-01;Rural a taxa regulada;2.62;165104
+2018-06-01;Total geral;3.11;3134300
+2018-06-01;Veículos;3.68;157675
+2018-07-01;Arrendamento;2.00;968
+2018-07-01;BNDES;1.13;50329
+2018-07-01;Cartão de crédito;6.06;207605
+2018-07-01;Cartão parcelado;2.09;18354
+2018-07-01;Cartão rotativo;36.16;33735
+2018-07-01;Cheque especial;13.27;23925
+2018-07-01;Consignado de servidores;2.35;184163
+2018-07-01;Consignado do INSS;2.12;121740
+2018-07-01;Consignado privado;4.48;19131
+2018-07-01;Crédito rural;2.68;177505
+2018-07-01;Demais direcionados;2.96;4790
+2018-07-01;Desconto de cheques;1.60;977
+2018-07-01;Empresas;2.51;1420406
+2018-07-01;Imobiliário;1.68;583772
+2018-07-01;Outros bens;10.59;9680
+2018-07-01;Outros livres;7.58;26190
+2018-07-01;Pessoal sem consignação;7.61;108367
+2018-07-01;Pessoas;3.56;1709381
+2018-07-01;Pessoas, crédito livre;5.10;892986
+2018-07-01;Pessoas, direcionado;1.87;816395
+2018-07-01;Renegociação de dívidas;15.69;31407
+2018-07-01;Rural a taxa de mercado;3.07;14674
+2018-07-01;Rural a taxa regulada;2.65;162831
+2018-07-01;Total geral;3.08;3129787
+2018-07-01;Veículos;3.67;158832
+2018-08-01;Arrendamento;1.77;962
+2018-08-01;BNDES;1.46;50719
+2018-08-01;Cartão de crédito;6.02;211036
+2018-08-01;Cartão parcelado;2.22;18764
+2018-08-01;Cartão rotativo;36.49;33657
+2018-08-01;Cheque especial;14.13;23422
+2018-08-01;Consignado de servidores;2.28;185839
+2018-08-01;Consignado do INSS;2.14;122879
+2018-08-01;Consignado privado;4.43;19400
+2018-08-01;Crédito rural;2.67;181934
+2018-08-01;Demais direcionados;4.10;4820
+2018-08-01;Desconto de cheques;1.53;984
+2018-08-01;Empresas;2.56;1433832
+2018-08-01;Imobiliário;1.65;584965
+2018-08-01;Outros bens;10.47;9952
+2018-08-01;Outros livres;7.19;28047
+2018-08-01;Pessoal sem consignação;7.57;109755
+2018-08-01;Pessoas;3.55;1727715
+2018-08-01;Pessoas, crédito livre;5.07;905277
+2018-08-01;Pessoas, direcionado;1.87;822437
+2018-08-01;Renegociação de dívidas;15.76;31831
+2018-08-01;Rural a taxa de mercado;3.42;14563
+2018-08-01;Rural a taxa regulada;2.61;167371
+2018-08-01;Total geral;3.10;3161546
+2018-08-01;Veículos;3.55;161170
+2018-09-01;Arrendamento;1.64;965
+2018-09-01;BNDES;1.43;51091
+2018-09-01;Cartão de crédito;6.15;207594
+2018-09-01;Cartão parcelado;2.38;19315
+2018-09-01;Cartão rotativo;36.59;33614
+2018-09-01;Cheque especial;14.00;22747
+2018-09-01;Consignado de servidores;2.23;186787
+2018-09-01;Consignado do INSS;2.19;123667
+2018-09-01;Consignado privado;4.38;19573
+2018-09-01;Crédito rural;2.70;184970
+2018-09-01;Demais direcionados;3.15;4771
+2018-09-01;Desconto de cheques;1.50;980
+2018-09-01;Empresas;2.66;1440419
+2018-09-01;Imobiliário;1.47;589954
+2018-09-01;Outros bens;10.44;10014
+2018-09-01;Outros livres;7.03;27934
+2018-09-01;Pessoal sem consignação;7.47;109508
+2018-09-01;Pessoas;3.47;1736442
+2018-09-01;Pessoas, crédito livre;5.05;905658
+2018-09-01;Pessoas, direcionado;1.75;830785
+2018-09-01;Renegociação de dívidas;15.44;33067
+2018-09-01;Rural a taxa de mercado;3.74;14749
+2018-09-01;Rural a taxa regulada;2.61;170221
+2018-09-01;Total geral;3.11;3176862
+2018-09-01;Veículos;3.50;162820
+2018-10-01;Arrendamento;1.61;974
+2018-10-01;BNDES;1.26;51808
+2018-10-01;Cartão de crédito;6.01;213552
+2018-10-01;Cartão parcelado;2.92;19749
+2018-10-01;Cartão rotativo;36.46;33622
+2018-10-01;Cheque especial;14.09;24368
+2018-10-01;Consignado de servidores;2.25;188142
+2018-10-01;Consignado do INSS;2.21;124923
+2018-10-01;Consignado privado;4.36;19686
+2018-10-01;Crédito rural;2.74;186535
+2018-10-01;Demais direcionados;2.85;4816
+2018-10-01;Desconto de cheques;1.61;968
+2018-10-01;Empresas;2.72;1416929
+2018-10-01;Imobiliário;1.40;592611
+2018-10-01;Outros bens;10.33;10095
+2018-10-01;Outros livres;6.25;27374
+2018-10-01;Pessoal sem consignação;7.47;111162
+2018-10-01;Pessoas;3.43;1755273
+2018-10-01;Pessoas, crédito livre;5.01;919504
+2018-10-01;Pessoas, direcionado;1.70;835769
+2018-10-01;Renegociação de dívidas;15.46;33403
+2018-10-01;Rural a taxa de mercado;3.87;14944
+2018-10-01;Rural a taxa regulada;2.64;171591
+2018-10-01;Total geral;3.11;3172201
+2018-10-01;Veículos;3.42;164856
+2018-11-01;Arrendamento;1.55;985
+2018-11-01;BNDES;1.14;52402
+2018-11-01;Cartão de crédito;5.64;228904
+2018-11-01;Cartão parcelado;3.18;20118
+2018-11-01;Cartão rotativo;35.06;35028
+2018-11-01;Cheque especial;13.58;24029
+2018-11-01;Consignado de servidores;2.17;189392
+2018-11-01;Consignado do INSS;2.22;125511
+2018-11-01;Consignado privado;4.27;19687
+2018-11-01;Crédito rural;2.61;188509
+2018-11-01;Demais direcionados;3.28;4909
+2018-11-01;Desconto de cheques;1.61;1010
+2018-11-01;Empresas;2.61;1427335
+2018-11-01;Imobiliário;1.40;595382
+2018-11-01;Outros bens;10.16;10319
+2018-11-01;Outros livres;5.44;28431
+2018-11-01;Pessoal sem consignação;7.49;112589
+2018-11-01;Pessoas;3.35;1783344
+2018-11-01;Pessoas, crédito livre;4.85;942140
+2018-11-01;Pessoas, direcionado;1.66;841205
+2018-11-01;Renegociação de dívidas;15.03;33706
+2018-11-01;Rural a taxa de mercado;3.37;15223
+2018-11-01;Rural a taxa regulada;2.55;173286
+2018-11-01;Total geral;3.02;3210680
+2018-11-01;Veículos;3.39;167579
+2018-12-01;Arrendamento;1.44;1007
+2018-12-01;BNDES;1.07;53101
+2018-12-01;Cartão de crédito;5.54;237742
+2018-12-01;Cartão parcelado;2.85;20206
+2018-12-01;Cartão rotativo;36.62;34366
+2018-12-01;Cheque especial;15.36;21974
+2018-12-01;Consignado de servidores;2.21;189485
+2018-12-01;Consignado do INSS;2.29;126364
+2018-12-01;Consignado privado;4.39;19801
+2018-12-01;Crédito rural;2.49;190838
+2018-12-01;Demais direcionados;2.93;5132
+2018-12-01;Desconto de cheques;1.67;1014
+2018-12-01;Empresas;2.47;1461595
+2018-12-01;Imobiliário;1.24;598331
+2018-12-01;Outros bens;10.09;10435
+2018-12-01;Outros livres;5.81;29249
+2018-12-01;Pessoal sem consignação;7.42;113155
+2018-12-01;Pessoas;3.30;1801739
+2018-12-01;Pessoas, crédito livre;4.88;954336
+2018-12-01;Pessoas, direcionado;1.52;847403
+2018-12-01;Renegociação de dívidas;15.22;33824
+2018-12-01;Rural a taxa de mercado;3.06;16070
+2018-12-01;Rural a taxa regulada;2.44;174768
+2018-12-01;Total geral;2.93;3263335
+2018-12-01;Veículos;3.37;170287
+2019-01-01;Arrendamento;1.57;1010
+2019-01-01;BNDES;1.05;53555
+2019-01-01;Cartão de crédito;5.59;237489
+2019-01-01;Cartão parcelado;3.17;20658
+2019-01-01;Cartão rotativo;35.77;35279
+2019-01-01;Cheque especial;14.24;24156
+2019-01-01;Consignado de servidores;2.17;191631
+2019-01-01;Consignado do INSS;2.30;127324
+2019-01-01;Consignado privado;4.38;20175
+2019-01-01;Crédito rural;2.60;190868
+2019-01-01;Demais direcionados;5.16;5141
+2019-01-01;Desconto de cheques;1.72;1010
+2019-01-01;Empresas;2.53;1422825
+2019-01-01;Imobiliário;1.42;598348
+2019-01-01;Outros bens;9.94;10593
+2019-01-01;Outros livres;6.12;28620
+2019-01-01;Pessoal sem consignação;7.39;115710
+2019-01-01;Pessoas;3.39;1812785
+2019-01-01;Pessoas, crédito livre;4.89;964875
+2019-01-01;Pessoas, direcionado;1.67;847910
+2019-01-01;Renegociação de dívidas;15.40;34242
+2019-01-01;Rural a taxa de mercado;3.23;17874
+2019-01-01;Rural a taxa regulada;2.53;172993
+2019-01-01;Total geral;3.01;3235610
+2019-01-01;Veículos;3.37;172914
+2019-02-01;Arrendamento;1.47;1011
+2019-02-01;BNDES;1.28;54461
+2019-02-01;Cartão de crédito;5.66;231561
+2019-02-01;Cartão parcelado;3.20;21301
+2019-02-01;Cartão rotativo;33.66;36909
+2019-02-01;Cheque especial;13.23;24860
+2019-02-01;Consignado de servidores;2.03;193617
+2019-02-01;Consignado do INSS;2.28;129314
+2019-02-01;Consignado privado;4.16;20461
+2019-02-01;Crédito rural;2.64;191281
+2019-02-01;Demais direcionados;3.12;5130
+2019-02-01;Desconto de cheques;1.75;1032
+2019-02-01;Empresas;2.46;1424553
+2019-02-01;Imobiliário;1.46;602171
+2019-02-01;Outros bens;9.67;10795
+2019-02-01;Outros livres;5.89;29375
+2019-02-01;Pessoal sem consignação;7.25;117521
+2019-02-01;Pessoas;3.35;1822145
+2019-02-01;Pessoas, crédito livre;4.78;969103
+2019-02-01;Pessoas, direcionado;1.73;853042
+2019-02-01;Renegociação de dívidas;14.97;34511
+2019-02-01;Rural a taxa de mercado;3.25;19786
+2019-02-01;Rural a taxa regulada;2.57;171495
+2019-02-01;Total geral;2.96;3246698
+2019-02-01;Veículos;3.27;175044
+2019-03-01;Arrendamento;1.48;1037
+2019-03-01;BNDES;1.10;54339
+2019-03-01;Cartão de crédito;5.68;232907
+2019-03-01;Cartão parcelado;3.19;22057
+2019-03-01;Cartão rotativo;34.57;36243
+2019-03-01;Cheque especial;13.37;24469
+2019-03-01;Consignado de servidores;2.02;195533
+2019-03-01;Consignado do INSS;2.29;130730
+2019-03-01;Consignado privado;4.16;20685
+2019-03-01;Crédito rural;2.72;192007
+2019-03-01;Demais direcionados;2.53;5099
+2019-03-01;Desconto de cheques;1.76;1022
+2019-03-01;Empresas;2.55;1437028
+2019-03-01;Imobiliário;1.59;605213
+2019-03-01;Outros bens;9.85;10723
+2019-03-01;Outros livres;5.58;30447
+2019-03-01;Pessoal sem consignação;7.40;119412
+2019-03-01;Pessoas;3.41;1835214
+2019-03-01;Pessoas, crédito livre;4.81;978556
+2019-03-01;Pessoas, direcionado;1.82;856658
+2019-03-01;Renegociação de dívidas;15.06;34850
+2019-03-01;Rural a taxa de mercado;3.10;21913
+2019-03-01;Rural a taxa regulada;2.67;170095
+2019-03-01;Total geral;3.04;3272242
+2019-03-01;Veículos;3.30;176740
+2019-04-01;Arrendamento;1.56;1048
+2019-04-01;BNDES;1.04;54208
+2019-04-01;Cartão de crédito;5.73;236728
+2019-04-01;Cartão parcelado;3.35;22598
+2019-04-01;Cartão rotativo;34.32;37304
+2019-04-01;Cheque especial;13.36;25681
+2019-04-01;Consignado de servidores;1.97;197605
+2019-04-01;Consignado do INSS;2.29;132117
+2019-04-01;Consignado privado;4.12;20994
+2019-04-01;Crédito rural;2.64;191735
+2019-04-01;Demais direcionados;4.03;5202
+2019-04-01;Desconto de cheques;1.92;1007
+2019-04-01;Empresas;2.63;1420388
+2019-04-01;Imobiliário;1.57;607564
+2019-04-01;Outros bens;9.95;10855
+2019-04-01;Outros livres;5.46;31027
+2019-04-01;Pessoal sem consignação;7.38;121332
+2019-04-01;Pessoas;3.41;1851479
+2019-04-01;Pessoas, crédito livre;4.81;992769
+2019-04-01;Pessoas, direcionado;1.79;858709
+2019-04-01;Renegociação de dívidas;15.15;35302
+2019-04-01;Rural a taxa de mercado;2.56;24756
+2019-04-01;Rural a taxa regulada;2.65;166980
+2019-04-01;Total geral;3.07;3271867
+2019-04-01;Veículos;3.28;179073
+2019-05-01;Arrendamento;1.54;1066
+2019-05-01;BNDES;0.91;52292
+2019-05-01;Cartão de crédito;5.74;242805
+2019-05-01;Cartão parcelado;3.69;23483
+2019-05-01;Cartão rotativo;34.84;37486
+2019-05-01;Cheque especial;14.40;25431
+2019-05-01;Consignado de servidores;2.02;200291
+2019-05-01;Consignado do INSS;2.33;133203
+2019-05-01;Consignado privado;4.12;21463
+2019-05-01;Crédito rural;2.53;192029
+2019-05-01;Demais direcionados;2.98;5366
+2019-05-01;Desconto de cheques;1.96;1026
+2019-05-01;Empresas;2.63;1421487
+2019-05-01;Imobiliário;1.61;610527
+2019-05-01;Outros bens;10.10;11060
+2019-05-01;Outros livres;5.30;31240
+2019-05-01;Pessoal sem consignação;7.61;124175
+2019-05-01;Pessoas;3.46;1869587
+2019-05-01;Pessoas, crédito livre;4.89;1009374
+2019-05-01;Pessoas, direcionado;1.78;860213
+2019-05-01;Renegociação de dívidas;15.01;35887
+2019-05-01;Rural a taxa de mercado;1.89;28466
+2019-05-01;Rural a taxa regulada;2.64;163562
+2019-05-01;Total geral;3.10;3291074
+2019-05-01;Veículos;3.35;181727
+2019-06-01;Arrendamento;1.49;1084
+2019-06-01;BNDES;0.84;51568
+2019-06-01;Cartão de crédito;5.65;241462
+2019-06-01;Cartão parcelado;3.02;23962
+2019-06-01;Cartão rotativo;33.59;38457
+2019-06-01;Cheque especial;14.05;25804
+2019-06-01;Consignado de servidores;2.01;202857
+2019-06-01;Consignado do INSS;2.32;133668
+2019-06-01;Consignado privado;3.99;21791
+2019-06-01;Crédito rural;2.42;192666
+2019-06-01;Demais direcionados;3.29;5527
+2019-06-01;Desconto de cheques;1.87;1034
+2019-06-01;Empresas;2.45;1420250
+2019-06-01;Imobiliário;1.50;614880
+2019-06-01;Outros bens;10.25;11184
+2019-06-01;Outros livres;5.17;31300
+2019-06-01;Pessoal sem consignação;7.76;125953
+2019-06-01;Pessoas;3.40;1881250
+2019-06-01;Pessoas, crédito livre;4.87;1016608
+2019-06-01;Pessoas, direcionado;1.68;864642
+2019-06-01;Renegociação de dívidas;14.74;36391
+2019-06-01;Rural a taxa de mercado;1.50;31161
+2019-06-01;Rural a taxa regulada;2.60;161506
+2019-06-01;Total geral;2.99;3301500
+2019-06-01;Veículos;3.37;184080
+2019-07-01;Arrendamento;1.50;1117
+2019-07-01;BNDES;0.81;51273
+2019-07-01;Cartão de crédito;5.67;250200
+2019-07-01;Cartão parcelado;3.28;24395
+2019-07-01;Cartão rotativo;34.92;38257
+2019-07-01;Cheque especial;14.43;26124
+2019-07-01;Consignado de servidores;2.02;205657
+2019-07-01;Consignado do INSS;2.34;135009
+2019-07-01;Consignado privado;4.00;22201
+2019-07-01;Crédito rural;2.43;189716
+2019-07-01;Demais direcionados;3.65;5719
+2019-07-01;Desconto de cheques;1.83;1017
+2019-07-01;Empresas;2.57;1397913
+2019-07-01;Imobiliário;1.64;618102
+2019-07-01;Outros bens;10.31;11348
+2019-07-01;Outros livres;5.55;31146
+2019-07-01;Pessoal sem consignação;7.88;126705
+2019-07-01;Pessoas;3.49;1898176
+2019-07-01;Pessoas, crédito livre;4.92;1033367
+2019-07-01;Pessoas, direcionado;1.77;864809
+2019-07-01;Renegociação de dívidas;14.78;37032
+2019-07-01;Rural a taxa de mercado;1.56;31726
+2019-07-01;Rural a taxa regulada;2.61;157990
+2019-07-01;Total geral;3.10;3296089
+2019-07-01;Veículos;3.40;185810
+2019-08-01;Arrendamento;1.68;1116
+2019-08-01;BNDES;1.24;51621
+2019-08-01;Cartão de crédito;6.00;253774
+2019-08-01;Cartão parcelado;3.48;24800
+2019-08-01;Cartão rotativo;35.98;39897
+2019-08-01;Cheque especial;14.73;26144
+2019-08-01;Consignado de servidores;1.93;208439
+2019-08-01;Consignado do INSS;2.38;136041
+2019-08-01;Consignado privado;3.95;22571
+2019-08-01;Crédito rural;2.46;194064
+2019-08-01;Demais direcionados;3.32;5894
+2019-08-01;Desconto de cheques;1.72;1032
+2019-08-01;Empresas;2.51;1412195
+2019-08-01;Imobiliário;1.65;620225
+2019-08-01;Outros bens;10.29;11564
+2019-08-01;Outros livres;5.58;33264
+2019-08-01;Pessoal sem consignação;7.64;127712
+2019-08-01;Pessoas;3.53;1920681
+2019-08-01;Pessoas, crédito livre;4.95;1048878
+2019-08-01;Pessoas, direcionado;1.81;871803
+2019-08-01;Renegociação de dívidas;14.55;37563
+2019-08-01;Rural a taxa de mercado;1.75;32540
+2019-08-01;Rural a taxa regulada;2.61;161524
+2019-08-01;Total geral;3.10;3332876
+2019-08-01;Veículos;3.38;189657
+2019-09-01;Arrendamento;1.60;1097
+2019-09-01;BNDES;1.08;52139
+2019-09-01;Cartão de crédito;6.18;256056
+2019-09-01;Cartão parcelado;3.77;24863
+2019-09-01;Cartão rotativo;36.19;41109
+2019-09-01;Cheque especial;15.69;26368
+2019-09-01;Consignado de servidores;1.97;212502
+2019-09-01;Consignado do INSS;2.48;136733
+2019-09-01;Consignado privado;3.97;22922
+2019-09-01;Crédito rural;2.62;197140
+2019-09-01;Demais direcionados;4.09;5996
+2019-09-01;Desconto de cheques;1.69;1026
+2019-09-01;Empresas;2.45;1428459
+2019-09-01;Imobiliário;1.62;624421
+2019-09-01;Outros bens;10.28;11745
+2019-09-01;Outros livres;5.69;33150
+2019-09-01;Pessoal sem consignação;7.86;128675
+2019-09-01;Pessoas;3.60;1940168
+2019-09-01;Pessoas, crédito livre;5.07;1060473
+2019-09-01;Pessoas, direcionado;1.82;879695
+2019-09-01;Renegociação de dívidas;14.56;37709
+2019-09-01;Rural a taxa de mercado;2.16;33124
+2019-09-01;Rural a taxa regulada;2.72;164016
+2019-09-01;Total geral;3.11;3368627
+2019-09-01;Veículos;3.41;192489
+2019-10-01;Arrendamento;1.55;1068
+2019-10-01;BNDES;0.96;53046
+2019-10-01;Cartão de crédito;6.17;260702
+2019-10-01;Cartão parcelado;4.05;25010
+2019-10-01;Cartão rotativo;37.02;40662
+2019-10-01;Cheque especial;16.18;26382
+2019-10-01;Consignado de servidores;1.94;215925
+2019-10-01;Consignado do INSS;2.51;137961
+2019-10-01;Consignado privado;3.95;23198
+2019-10-01;Crédito rural;2.65;199207
+2019-10-01;Demais direcionados;2.64;6218
+2019-10-01;Desconto de cheques;1.66;1013
+2019-10-01;Empresas;2.41;1416602
+2019-10-01;Imobiliário;1.56;629061
+2019-10-01;Outros bens;10.10;11996
+2019-10-01;Outros livres;5.72;32511
+2019-10-01;Pessoal sem consignação;7.90;130769
+2019-10-01;Pessoas;3.58;1963605
+2019-10-01;Pessoas, crédito livre;5.07;1076075
+2019-10-01;Pessoas, direcionado;1.78;887530
+2019-10-01;Renegociação de dívidas;14.46;38424
+2019-10-01;Rural a taxa de mercado;2.23;33477
+2019-10-01;Rural a taxa regulada;2.74;165730
+2019-10-01;Total geral;3.09;3380207
+2019-10-01;Veículos;3.37;196124
+2019-11-01;Arrendamento;1.70;1034
+2019-11-01;BNDES;0.86;54038
+2019-11-01;Cartão de crédito;6.16;267446
+2019-11-01;Cartão parcelado;4.42;24920
+2019-11-01;Cartão rotativo;36.93;41569
+2019-11-01;Cheque especial;15.94;25500
+2019-11-01;Consignado de servidores;1.90;217556
+2019-11-01;Consignado do INSS;2.53;138403
+2019-11-01;Consignado privado;4.02;23355
+2019-11-01;Crédito rural;2.61;201236
+2019-11-01;Demais direcionados;2.10;6428
+2019-11-01;Desconto de cheques;1.82;1040
+2019-11-01;Empresas;2.33;1436270
+2019-11-01;Imobiliário;1.62;633599
+2019-11-01;Outros bens;9.94;12238
+2019-11-01;Outros livres;5.63;33842
+2019-11-01;Pessoal sem consignação;7.91;132502
+2019-11-01;Pessoas;3.59;1986910
+2019-11-01;Pessoas, crédito livre;5.06;1091609
+2019-11-01;Pessoas, direcionado;1.80;895302
+2019-11-01;Renegociação de dívidas;14.52;38852
+2019-11-01;Rural a taxa de mercado;2.18;34430
+2019-11-01;Rural a taxa regulada;2.69;166806
+2019-11-01;Total geral;3.06;3423180
+2019-11-01;Veículos;3.42;199841
+2019-12-01;Arrendamento;1.85;1004
+2019-12-01;BNDES;0.85;54685
+2019-12-01;Cartão de crédito;6.04;280473
+2019-12-01;Cartão parcelado;4.96;24542
+2019-12-01;Cartão rotativo;38.05;41267
+2019-12-01;Cheque especial;17.57;24151
+2019-12-01;Consignado de servidores;1.92;221789
+2019-12-01;Consignado do INSS;2.56;138667
+2019-12-01;Consignado privado;4.14;23355
+2019-12-01;Crédito rural;2.58;204421
+2019-12-01;Demais direcionados;2.15;6774
+2019-12-01;Desconto de cheques;1.88;1042
+2019-12-01;Empresas;2.21;1459823
+2019-12-01;Imobiliário;1.43;638138
+2019-12-01;Outros bens;9.78;12532
+2019-12-01;Outros livres;5.75;33707
+2019-12-01;Pessoal sem consignação;8.13;132280
+2019-12-01;Pessoas;3.56;2015994
+2019-12-01;Pessoas, crédito livre;5.10;1111976
+2019-12-01;Pessoas, direcionado;1.67;904018
+2019-12-01;Renegociação de dívidas;14.55;39390
+2019-12-01;Rural a taxa de mercado;2.13;35721
+2019-12-01;Rural a taxa regulada;2.68;168700
+2019-12-01;Total geral;2.99;3475816
+2019-12-01;Veículos;3.49;203586
+2020-01-01;Arrendamento;1.93;978
+2020-01-01;BNDES;0.87;55227
+2020-01-01;Cartão de crédito;5.73;277750
+2020-01-01;Cartão parcelado;5.06;24656
+2020-01-01;Cartão rotativo;34.71;42254
+2020-01-01;Cheque especial;16.71;25671
+2020-01-01;Consignado de servidores;1.92;224525
+2020-01-01;Consignado do INSS;2.59;140272
+2020-01-01;Consignado privado;4.16;23793
+2020-01-01;Crédito rural;2.68;206194
+2020-01-01;Demais direcionados;3.45;6777
+2020-01-01;Desconto de cheques;1.90;1034
+2020-01-01;Empresas;2.26;1432633
+2020-01-01;Imobiliário;1.68;640356
+2020-01-01;Outros bens;9.73;12713
+2020-01-01;Outros livres;5.69;35132
+2020-01-01;Pessoal sem consignação;8.17;135038
+2020-01-01;Pessoas;3.63;2032571
+2020-01-01;Pessoas, crédito livre;5.05;1124016
+2020-01-01;Pessoas, direcionado;1.87;908555
+2020-01-01;Renegociação de dívidas;14.85;40136
+2020-01-01;Rural a taxa de mercado;2.24;36347
+2020-01-01;Rural a taxa regulada;2.78;169847
+2020-01-01;Total geral;3.06;3465204
+2020-01-01;Veículos;3.56;206975
+2020-02-01;Arrendamento;2.08;962
+2020-02-01;BNDES;0.94;55493
+2020-02-01;Cartão de crédito;6.33;270656
+2020-02-01;Cartão parcelado;5.24;25142
+2020-02-01;Cartão rotativo;36.09;43787
+2020-02-01;Cheque especial;15.47;26630
+2020-02-01;Consignado de servidores;1.87;226999
+2020-02-01;Consignado do INSS;2.61;142045
+2020-02-01;Consignado privado;4.22;24244
+2020-02-01;Crédito rural;2.79;207329
+2020-02-01;Demais direcionados;3.57;6799
+2020-02-01;Desconto de cheques;1.92;1047
+2020-02-01;Empresas;2.23;1442997
+2020-02-01;Imobiliário;1.72;643191
+2020-02-01;Outros bens;9.67;12831
+2020-02-01;Outros livres;5.61;37184
+2020-02-01;Pessoal sem consignação;8.08;136862
+2020-02-01;Pessoas;3.72;2041600
+2020-02-01;Pessoas, crédito livre;5.17;1128787
+2020-02-01;Pessoas, direcionado;1.93;912812
+2020-02-01;Renegociação de dívidas;15.04;40327
+2020-02-01;Rural a taxa de mercado;2.36;37150
+2020-02-01;Rural a taxa regulada;2.89;170179
+2020-02-01;Total geral;3.10;3484597
+2020-02-01;Veículos;3.64;209001
+2020-03-01;Arrendamento;2.33;938
+2020-03-01;BNDES;0.91;55618
+2020-03-01;Cartão de crédito;6.63;261852
+2020-03-01;Cartão parcelado;4.65;29507
+2020-03-01;Cartão rotativo;38.97;41002
+2020-03-01;Cheque especial;15.32;25897
+2020-03-01;Consignado de servidores;1.89;229298
+2020-03-01;Consignado do INSS;2.60;143300
+2020-03-01;Consignado privado;4.27;24105
+2020-03-01;Crédito rural;2.79;208325
+2020-03-01;Demais direcionados;2.34;6757
+2020-03-01;Desconto de cheques;2.03;993
+2020-03-01;Empresas;2.22;1535239
+2020-03-01;Imobiliário;2.42;647763
+2020-03-01;Outros bens;9.77;12725
+2020-03-01;Outros livres;5.32;40410
+2020-03-01;Pessoal sem consignação;8.39;137734
+2020-03-01;Pessoas;4.00;2048038
+2020-03-01;Pessoas, crédito livre;5.29;1129575
+2020-03-01;Pessoas, direcionado;2.42;918463
+2020-03-01;Renegociação de dívidas;14.80;43013
+2020-03-01;Rural a taxa de mercado;2.22;38744
+2020-03-01;Rural a taxa regulada;2.92;169581
+2020-03-01;Total geral;3.24;3583277
+2020-03-01;Veículos;3.82;209310
+2020-04-01;Arrendamento;2.74;911
+2020-04-01;BNDES;0.85;54977
+2020-04-01;Cartão de crédito;7.57;236889
+2020-04-01;Cartão parcelado;4.68;30480
+2020-04-01;Cartão rotativo;39.32;41954
+2020-04-01;Cheque especial;15.99;24649
+2020-04-01;Consignado de servidores;1.96;230005
+2020-04-01;Consignado do INSS;2.65;143346
+2020-04-01;Consignado privado;4.27;23922
+2020-04-01;Crédito rural;2.66;207533
+2020-04-01;Demais direcionados;3.65;6958
+2020-04-01;Desconto de cheques;2.27;915
+2020-04-01;Empresas;2.35;1555394
+2020-04-01;Imobiliário;2.39;653820
+2020-04-01;Outros bens;10.49;12239
+2020-04-01;Outros livres;4.68;40461
+2020-04-01;Pessoal sem consignação;8.62;138854
+2020-04-01;Pessoas;4.13;2028719
+2020-04-01;Pessoas, crédito livre;5.60;1105431
+2020-04-01;Pessoas, direcionado;2.36;923289
+2020-04-01;Renegociação de dívidas;14.30;47307
+2020-04-01;Rural a taxa de mercado;1.87;39928
+2020-04-01;Rural a taxa regulada;2.84;167605
+2020-04-01;Total geral;3.36;3584114
+2020-04-01;Veículos;4.26;205933
+2020-05-01;Arrendamento;3.23;878
+2020-05-01;BNDES;0.80;52740
+2020-05-01;Cartão de crédito;7.81;232114
+2020-05-01;Cartão parcelado;5.05;30375
+2020-05-01;Cartão rotativo;41.71;39797
+2020-05-01;Cheque especial;17.03;22236
+2020-05-01;Consignado de servidores;2.06;230971
+2020-05-01;Consignado do INSS;2.69;142797
+2020-05-01;Consignado privado;4.18;24143
+2020-05-01;Crédito rural;2.48;207856
+2020-05-01;Demais direcionados;2.98;6842
+2020-05-01;Desconto de cheques;2.54;867
+2020-05-01;Empresas;2.36;1569394
+2020-05-01;Imobiliário;2.05;660112
+2020-05-01;Outros bens;11.07;12081
+2020-05-01;Outros livres;5.30;40305
+2020-05-01;Pessoal sem consignação;8.57;138135
+2020-05-01;Pessoas;4.04;2026822
+2020-05-01;Pessoas, crédito livre;5.69;1099272
+2020-05-01;Pessoas, direcionado;2.08;927550
+2020-05-01;Renegociação de dívidas;12.57;50204
+2020-05-01;Rural a taxa de mercado;1.63;42463
+2020-05-01;Rural a taxa regulada;2.69;165393
+2020-05-01;Total geral;3.31;3596217
+2020-05-01;Veículos;4.59;204541
+2020-06-01;Arrendamento;3.83;846
+2020-06-01;BNDES;0.76;52050
+2020-06-01;Cartão de crédito;7.53;235498
+2020-06-01;Cartão parcelado;4.97;29240
+2020-06-01;Cartão rotativo;42.62;38204
+2020-06-01;Cheque especial;16.64;21565
+2020-06-01;Consignado de servidores;2.04;232311
+2020-06-01;Consignado do INSS;2.63;143687
+2020-06-01;Consignado privado;4.20;23982
+2020-06-01;Crédito rural;2.27;208084
+2020-06-01;Demais direcionados;1.88;6968
+2020-06-01;Desconto de cheques;2.71;822
+2020-06-01;Empresas;2.02;1583140
+2020-06-01;Imobiliário;1.51;667005
+2020-06-01;Outros bens;10.96;12171
+2020-06-01;Outros livres;5.18;40612
+2020-06-01;Pessoal sem consignação;7.91;137492
+2020-06-01;Pessoas;3.67;2040209
+2020-06-01;Pessoas, crédito livre;5.39;1106100
+2020-06-01;Pessoas, direcionado;1.65;934109
+2020-06-01;Renegociação de dívidas;10.46;52462
+2020-06-01;Rural a taxa de mercado;1.34;43549
+2020-06-01;Rural a taxa regulada;2.51;164535
+2020-06-01;Total geral;2.95;3623349
+2020-06-01;Veículos;4.33;204654
+2020-07-01;Arrendamento;3.95;820
+2020-07-01;BNDES;0.83;51819
+2020-07-01;Cartão de crédito;7.35;242362
+2020-07-01;Cartão parcelado;5.04;28266
+2020-07-01;Cartão rotativo;44.26;36995
+2020-07-01;Cheque especial;16.50;19955
+2020-07-01;Consignado de servidores;2.17;234680
+2020-07-01;Consignado do INSS;2.61;145191
+2020-07-01;Consignado privado;4.18;24444
+2020-07-01;Crédito rural;2.22;209084
+2020-07-01;Demais direcionados;3.70;6856
+2020-07-01;Desconto de cheques;2.72;802
+2020-07-01;Empresas;1.92;1611299
+2020-07-01;Imobiliário;1.34;674164
+2020-07-01;Outros bens;10.60;12251
+2020-07-01;Outros livres;5.77;39288
+2020-07-01;Pessoal sem consignação;7.52;138021
+2020-07-01;Pessoas;3.52;2059494
+2020-07-01;Pessoas, crédito livre;5.20;1117570
+2020-07-01;Pessoas, direcionado;1.52;941924
+2020-07-01;Renegociação de dívidas;9.07;53988
+2020-07-01;Rural a taxa de mercado;1.44;42846
+2020-07-01;Rural a taxa regulada;2.42;166238
+2020-07-01;Total geral;2.82;3670793
+2020-07-01;Veículos;4.00;205769
+2020-08-01;Arrendamento;3.90;790
+2020-08-01;BNDES;1.16;52681
+2020-08-01;Cartão de crédito;6.80;248836
+2020-08-01;Cartão parcelado;4.95;27285
+2020-08-01;Cartão rotativo;43.98;35392
+2020-08-01;Cheque especial;15.92;19825
+2020-08-01;Consignado de servidores;2.40;235799
+2020-08-01;Consignado do INSS;2.64;147694
+2020-08-01;Consignado privado;4.26;24419
+2020-08-01;Crédito rural;2.19;214692
+2020-08-01;Demais direcionados;3.55;6780
+2020-08-01;Desconto de cheques;2.22;809
+2020-08-01;Empresas;1.87;1651429
+2020-08-01;Imobiliário;1.22;682347
+2020-08-01;Outros bens;9.95;12633
+2020-08-01;Outros livres;5.91;40553
+2020-08-01;Pessoal sem consignação;7.03;138870
+2020-08-01;Pessoas;3.35;2091204
+2020-08-01;Pessoas, crédito livre;4.95;1134704
+2020-08-01;Pessoas, direcionado;1.44;956501
+2020-08-01;Renegociação de dívidas;7.67;57726
+2020-08-01;Rural a taxa de mercado;1.63;45760
+2020-08-01;Rural a taxa regulada;2.33;168932
+2020-08-01;Total geral;2.70;3742633
+2020-08-01;Veículos;3.69;206750
+2020-09-01;Arrendamento;3.90;759
+2020-09-01;BNDES;1.00;53705
+2020-09-01;Cartão de crédito;6.29;255334
+2020-09-01;Cartão parcelado;4.72;26530
+2020-09-01;Cartão rotativo;43.07;34353
+2020-09-01;Cheque especial;14.97;19443
+2020-09-01;Consignado de servidores;2.87;240451
+2020-09-01;Consignado do INSS;2.59;148085
+2020-09-01;Consignado privado;4.21;24517
+2020-09-01;Crédito rural;2.07;219193
+2020-09-01;Demais direcionados;3.29;6524
+2020-09-01;Desconto de cheques;2.08;787
+2020-09-01;Empresas;1.58;1699340
+2020-09-01;Imobiliário;1.15;689897
+2020-09-01;Outros bens;9.24;13192
+2020-09-01;Outros livres;5.55;41406
+2020-09-01;Pessoal sem consignação;6.11;141779
+2020-09-01;Pessoas;3.19;2122170
+2020-09-01;Pessoas, crédito livre;4.73;1152851
+2020-09-01;Pessoas, direcionado;1.36;969319
+2020-09-01;Renegociação de dívidas;7.20;57873
+2020-09-01;Rural a taxa de mercado;1.54;46032
+2020-09-01;Rural a taxa regulada;2.21;173162
+2020-09-01;Total geral;2.47;3821510
+2020-09-01;Veículos;3.51;209224
+2020-10-01;Arrendamento;3.99;730
+2020-10-01;BNDES;0.83;54972
+2020-10-01;Cartão de crédito;5.86;260458
+2020-10-01;Cartão parcelado;4.80;26371
+2020-10-01;Cartão rotativo;41.83;33422
+2020-10-01;Cheque especial;13.37;19517
+2020-10-01;Consignado de servidores;3.23;243235
+2020-10-01;Consignado do INSS;2.48;155803
+2020-10-01;Consignado privado;4.22;24611
+2020-10-01;Crédito rural;1.91;223537
+2020-10-01;Demais direcionados;3.86;6865
+2020-10-01;Desconto de cheques;1.76;798
+2020-10-01;Empresas;1.51;1721265
+2020-10-01;Imobiliário;1.17;697502
+2020-10-01;Outros bens;8.58;13808
+2020-10-01;Outros livres;5.46;41692
+2020-10-01;Pessoal sem consignação;5.94;145403
+2020-10-01;Pessoas;3.11;2158151
+2020-10-01;Pessoas, crédito livre;4.59;1175274
+2020-10-01;Pessoas, direcionado;1.33;982876
+2020-10-01;Renegociação de dívidas;7.40;57001
+2020-10-01;Rural a taxa de mercado;1.52;46756
+2020-10-01;Rural a taxa regulada;2.01;176782
+2020-10-01;Total geral;2.40;3879416
+2020-10-01;Veículos;3.29;212218
+2020-11-01;Arrendamento;3.90;700
+2020-11-01;BNDES;0.70;55667
+2020-11-01;Cartão de crédito;4.83;277840
+2020-11-01;Cartão parcelado;4.70;26508
+2020-11-01;Cartão rotativo;36.10;33676
+2020-11-01;Cheque especial;12.71;19382
+2020-11-01;Consignado de servidores;3.17;246190
+2020-11-01;Consignado do INSS;2.40;162277
+2020-11-01;Consignado privado;4.27;24772
+2020-11-01;Crédito rural;1.82;227098
+2020-11-01;Demais direcionados;3.24;7367
+2020-11-01;Desconto de cheques;1.61;813
+2020-11-01;Empresas;1.33;1753163
+2020-11-01;Imobiliário;1.29;705340
+2020-11-01;Outros bens;7.92;14532
+2020-11-01;Outros livres;5.69;39628
+2020-11-01;Pessoal sem consignação;5.93;146098
+2020-11-01;Pessoas;3.02;2204823
+2020-11-01;Pessoas, crédito livre;4.36;1209351
+2020-11-01;Pessoas, direcionado;1.38;995472
+2020-11-01;Renegociação de dívidas;8.43;61060
+2020-11-01;Rural a taxa de mercado;1.44;50750
+2020-11-01;Rural a taxa regulada;1.93;176349
+2020-11-01;Total geral;2.27;3957987
+2020-11-01;Veículos;3.16;216058
+2020-12-01;Arrendamento;3.86;670
+2020-12-01;BNDES;0.61;56564
+2020-12-01;Cartão de crédito;4.48;284091
+2020-12-01;Cartão parcelado;4.79;25849
+2020-12-01;Cartão rotativo;37.24;30844
+2020-12-01;Cheque especial;13.44;17819
+2020-12-01;Consignado de servidores;3.05;248064
+2020-12-01;Consignado do INSS;2.36;166293
+2020-12-01;Consignado privado;4.33;24753
+2020-12-01;Crédito rural;1.72;232396
+2020-12-01;Demais direcionados;3.06;7890
+2020-12-01;Desconto de cheques;1.57;797
+2020-12-01;Empresas;1.24;1782181
+2020-12-01;Imobiliário;1.14;713536
+2020-12-01;Outros bens;7.25;15269
+2020-12-01;Outros livres;5.45;39576
+2020-12-01;Pessoal sem consignação;5.36;150534
+2020-12-01;Pessoas;2.89;2239152
+2020-12-01;Pessoas, crédito livre;4.23;1228766
+2020-12-01;Pessoas, direcionado;1.25;1010385
+2020-12-01;Renegociação de dívidas;10.14;60621
+2020-12-01;Rural a taxa de mercado;1.34;54427
+2020-12-01;Rural a taxa regulada;1.84;177969
+2020-12-01;Total geral;2.16;4021333
+2020-12-01;Veículos;3.08;220279
+2021-01-01;Arrendamento;3.87;647
+2021-01-01;BNDES;0.62;57081
+2021-01-01;Cartão de crédito;4.37;277281
+2021-01-01;Cartão parcelado;4.69;26424
+2021-01-01;Cartão rotativo;34.54;31467
+2021-01-01;Cheque especial;11.40;19505
+2021-01-01;Consignado de servidores;2.92;250935
+2021-01-01;Consignado do INSS;2.35;167114
+2021-01-01;Consignado privado;4.24;24956
+2021-01-01;Crédito rural;1.72;235591
+2021-01-01;Demais direcionados;3.91;7969
+2021-01-01;Desconto de cheques;1.33;824
+2021-01-01;Empresas;1.25;1766189
+2021-01-01;Imobiliário;1.32;718184
+2021-01-01;Outros bens;6.88;15585
+2021-01-01;Outros livres;5.27;40590
+2021-01-01;Pessoal sem consignação;5.33;153528
+2021-01-01;Pessoas;2.93;2252298
+2021-01-01;Pessoas, crédito livre;4.20;1233473
+2021-01-01;Pessoas, direcionado;1.38;1018825
+2021-01-01;Renegociação de dívidas;11.33;60487
+2021-01-01;Rural a taxa de mercado;1.31;57281
+2021-01-01;Rural a taxa regulada;1.85;178310
+2021-01-01;Total geral;2.19;4018486
+2021-01-01;Veículos;3.09;222021
+2021-02-01;Arrendamento;3.84;630
+2021-02-01;BNDES;0.65;57145
+2021-02-01;Cartão de crédito;4.15;273938
+2021-02-01;Cartão parcelado;4.48;27227
+2021-02-01;Cartão rotativo;30.53;33225
+2021-02-01;Cheque especial;10.43;20274
+2021-02-01;Consignado de servidores;2.84;253730
+2021-02-01;Consignado do INSS;2.37;167935
+2021-02-01;Consignado privado;4.24;25204
+2021-02-01;Crédito rural;1.71;238781
+2021-02-01;Demais direcionados;3.57;8141
+2021-02-01;Desconto de cheques;1.10;855
+2021-02-01;Empresas;1.40;1776160
+2021-02-01;Imobiliário;1.57;724472
+2021-02-01;Outros bens;6.53;16013
+2021-02-01;Outros livres;5.18;40877
+2021-02-01;Pessoal sem consignação;5.28;157338
+2021-02-01;Pessoas;2.97;2269640
+2021-02-01;Pessoas, crédito livre;4.13;1241099
+2021-02-01;Pessoas, direcionado;1.56;1028541
+2021-02-01;Renegociação de dívidas;12.01;60323
+2021-02-01;Rural a taxa de mercado;1.19;59840
+2021-02-01;Rural a taxa regulada;1.88;178941
+2021-02-01;Total geral;2.28;4045800
+2021-02-01;Veículos;3.04;223984
+2021-03-01;Arrendamento;3.61;614
+2021-03-01;BNDES;0.58;56932
+2021-03-01;Cartão de crédito;3.89;275602
+2021-03-01;Cartão parcelado;4.30;28791
+2021-03-01;Cartão rotativo;30.23;31364
+2021-03-01;Cheque especial;9.78;20486
+2021-03-01;Consignado de servidores;2.71;256809
+2021-03-01;Consignado do INSS;2.39;169270
+2021-03-01;Consignado privado;4.20;25369
+2021-03-01;Crédito rural;1.68;243613
+2021-03-01;Demais direcionados;2.53;8378
+2021-03-01;Desconto de cheques;0.94;856
+2021-03-01;Empresas;1.25;1811045
+2021-03-01;Imobiliário;1.52;732879
+2021-03-01;Outros bens;6.54;16493
+2021-03-01;Outros livres;4.77;41206
+2021-03-01;Pessoal sem consignação;5.34;162520
+2021-03-01;Pessoas;2.92;2295877
+2021-03-01;Pessoas, crédito livre;4.09;1254077
+2021-03-01;Pessoas, direcionado;1.51;1041800
+2021-03-01;Renegociação de dívidas;12.84;60552
+2021-03-01;Rural a taxa de mercado;1.06;65157
+2021-03-01;Rural a taxa regulada;1.90;178456
+2021-03-01;Total geral;2.18;4106923
+2021-03-01;Veículos;3.10;224298
+2021-04-01;Arrendamento;3.43;603
+2021-04-01;BNDES;0.52;56129
+2021-04-01;Cartão de crédito;3.79;278001
+2021-04-01;Cartão parcelado;4.45;29043
+2021-04-01;Cartão rotativo;28.79;32097
+2021-04-01;Cheque especial;9.44;20858
+2021-04-01;Consignado de servidores;2.63;261335
+2021-04-01;Consignado do INSS;2.40;174113
+2021-04-01;Consignado privado;4.10;25722
+2021-04-01;Crédito rural;1.58;245939
+2021-04-01;Demais direcionados;1.74;8517
+2021-04-01;Desconto de cheques;0.81;876
+2021-04-01;Empresas;1.33;1806698
+2021-04-01;Imobiliário;1.63;741132
+2021-04-01;Outros bens;6.77;16861
+2021-04-01;Outros livres;4.81;38806
+2021-04-01;Pessoal sem consignação;5.41;166218
+2021-04-01;Pessoas;2.95;2320817
+2021-04-01;Pessoas, crédito livre;4.10;1269101
+2021-04-01;Pessoas, direcionado;1.56;1051717
+2021-04-01;Renegociação de dívidas;13.64;60275
+2021-04-01;Rural a taxa de mercado;0.87;69579
+2021-04-01;Rural a taxa regulada;1.85;176360
+2021-04-01;Total geral;2.24;4127515
+2021-04-01;Veículos;3.20;225432
+2021-05-01;Arrendamento;3.68;599
+2021-05-01;BNDES;0.46;53474
+2021-05-01;Cartão de crédito;3.86;292512
+2021-05-01;Cartão parcelado;4.70;29653
+2021-05-01;Cartão rotativo;30.02;32949
+2021-05-01;Cheque especial;9.75;21841
+2021-05-01;Consignado de servidores;2.67;266377
+2021-05-01;Consignado do INSS;2.48;177339
+2021-05-01;Consignado privado;4.09;26162
+2021-05-01;Crédito rural;1.47;250680
+2021-05-01;Demais direcionados;1.82;8830
+2021-05-01;Desconto de cheques;0.80;911
+2021-05-01;Empresas;1.57;1816868
+2021-05-01;Imobiliário;1.71;750507
+2021-05-01;Outros bens;6.96;17351
+2021-05-01;Outros livres;4.72;37367
+2021-05-01;Pessoal sem consignação;5.28;169473
+2021-05-01;Pessoas;3.01;2360372
+2021-05-01;Pessoas, crédito livre;4.17;1296883
+2021-05-01;Pessoas, direcionado;1.60;1063489
+2021-05-01;Renegociação de dívidas;14.21;60048
+2021-05-01;Rural a taxa de mercado;0.73;74712
+2021-05-01;Rural a taxa regulada;1.78;175968
+2021-05-01;Total geral;2.39;4177240
+2021-05-01;Veículos;3.37;226901
+2021-06-01;Arrendamento;3.45;597
+2021-06-01;BNDES;0.40;52603
+2021-06-01;Cartão de crédito;3.97;300354
+2021-06-01;Cartão parcelado;4.45;30060
+2021-06-01;Cartão rotativo;31.12;33996
+2021-06-01;Cheque especial;9.45;21896
+2021-06-01;Consignado de servidores;2.58;270645
+2021-06-01;Consignado do INSS;2.50;180065
+2021-06-01;Consignado privado;4.03;27245
+2021-06-01;Crédito rural;1.31;257038
+2021-06-01;Demais direcionados;1.75;9193
+2021-06-01;Desconto de cheques;0.78;927
+2021-06-01;Empresas;1.54;1816584
+2021-06-01;Imobiliário;1.58;759823
+2021-06-01;Outros bens;7.06;17887
+2021-06-01;Outros livres;4.59;36842
+2021-06-01;Pessoal sem consignação;5.20;174103
+2021-06-01;Pessoas;2.91;2397429
+2021-06-01;Pessoas, crédito livre;4.10;1318772
+2021-06-01;Pessoas, direcionado;1.47;1078657
+2021-06-01;Renegociação de dívidas;12.96;59077
+2021-06-01;Rural a taxa de mercado;0.49;79518
+2021-06-01;Rural a taxa regulada;1.67;177520
+2021-06-01;Total geral;2.32;4214012
+2021-06-01;Veículos;3.39;229134
+2021-07-01;Arrendamento;3.26;634
+2021-07-01;BNDES;0.40;52839
+2021-07-01;Cartão de crédito;4.04;309602
+2021-07-01;Cartão parcelado;4.60;30491
+2021-07-01;Cartão rotativo;32.73;33927
+2021-07-01;Cheque especial;11.35;21561
+2021-07-01;Consignado de servidores;2.59;273912
+2021-07-01;Consignado do INSS;2.62;182519
+2021-07-01;Consignado privado;4.08;27729
+2021-07-01;Crédito rural;1.30;264022
+2021-07-01;Demais direcionados;1.58;9525
+2021-07-01;Desconto de cheques;0.75;948
+2021-07-01;Empresas;1.58;1833179
+2021-07-01;Imobiliário;1.56;769562
+2021-07-01;Outros bens;7.21;18690
+2021-07-01;Outros livres;4.63;38772
+2021-07-01;Pessoal sem consignação;5.08;179436
+2021-07-01;Pessoas;2.94;2438686
+2021-07-01;Pessoas, crédito livre;4.16;1342740
+2021-07-01;Pessoas, direcionado;1.45;1095946
+2021-07-01;Renegociação de dívidas;13.15;59157
+2021-07-01;Rural a taxa de mercado;0.61;84241
+2021-07-01;Rural a taxa regulada;1.63;179780
+2021-07-01;Total geral;2.36;4271865
+2021-07-01;Veículos;3.42;229779
+2021-08-01;Arrendamento;2.70;670
+2021-08-01;BNDES;0.43;54119
+2021-08-01;Cartão de crédito;4.13;321256
+2021-08-01;Cartão parcelado;4.70;31404
+2021-08-01;Cartão rotativo;33.09;35588
+2021-08-01;Cheque especial;10.17;22397
+2021-08-01;Consignado de servidores;2.60;278964
+2021-08-01;Consignado do INSS;2.78;184539
+2021-08-01;Consignado privado;4.10;28344
+2021-08-01;Crédito rural;1.31;275775
+2021-08-01;Demais direcionados;2.78;9785
+2021-08-01;Desconto de cheques;0.70;960
+2021-08-01;Empresas;1.56;1851006
+2021-08-01;Imobiliário;1.53;780429
+2021-08-01;Outros bens;7.30;19362
+2021-08-01;Outros livres;4.68;39104
+2021-08-01;Pessoal sem consignação;5.17;186993
+2021-08-01;Pessoas;2.96;2495054
+2021-08-01;Pessoas, crédito livre;4.20;1374948
+2021-08-01;Pessoas, direcionado;1.44;1120106
+2021-08-01;Renegociação de dívidas;13.07;59520
+2021-08-01;Rural a taxa de mercado;0.73;89414
+2021-08-01;Rural a taxa regulada;1.59;186360
+2021-08-01;Total geral;2.37;4346060
+2021-08-01;Veículos;3.43;232838
+2021-09-01;Arrendamento;2.36;671
+2021-09-01;BNDES;0.39;54872
+2021-09-01;Cartão de crédito;4.67;331766
+2021-09-01;Cartão parcelado;5.01;32502
+2021-09-01;Cartão rotativo;36.81;37595
+2021-09-01;Cheque especial;10.00;23433
+2021-09-01;Consignado de servidores;2.49;283523
+2021-09-01;Consignado do INSS;2.79;186893
+2021-09-01;Consignado privado;4.18;28236
+2021-09-01;Crédito rural;1.29;285821
+2021-09-01;Demais direcionados;1.89;9866
+2021-09-01;Desconto de cheques;0.72;1017
+2021-09-01;Empresas;1.43;1894119
+2021-09-01;Imobiliário;1.55;790205
+2021-09-01;Outros bens;7.37;20054
+2021-09-01;Outros livres;4.56;40938
+2021-09-01;Pessoal sem consignação;5.13;194531
+2021-09-01;Pessoas;3.01;2546936
+2021-09-01;Pessoas, crédito livre;4.29;1406169
+2021-09-01;Pessoas, direcionado;1.44;1140767
+2021-09-01;Renegociação de dívidas;12.63;59682
+2021-09-01;Rural a taxa de mercado;0.76;93459
+2021-09-01;Rural a taxa regulada;1.55;192362
+2021-09-01;Total geral;2.34;4441056
+2021-09-01;Veículos;3.46;235428
+2021-10-01;Arrendamento;2.32;657
+2021-10-01;BNDES;0.33;55812
+2021-10-01;Cartão de crédito;4.83;347109
+2021-10-01;Cartão parcelado;5.14;33866
+2021-10-01;Cartão rotativo;37.43;40146
+2021-10-01;Cheque especial;9.72;23457
+2021-10-01;Consignado de servidores;2.33;286549
+2021-10-01;Consignado do INSS;2.69;188719
+2021-10-01;Consignado privado;4.18;28785
+2021-10-01;Crédito rural;1.23;295010
+2021-10-01;Demais direcionados;2.68;9889
+2021-10-01;Desconto de cheques;0.77;1053
+2021-10-01;Empresas;1.43;1910940
+2021-10-01;Imobiliário;1.46;799502
+2021-10-01;Outros bens;7.30;20659
+2021-10-01;Outros livres;4.12;41960
+2021-10-01;Pessoal sem consignação;5.16;203215
+2021-10-01;Pessoas;2.99;2601017
+2021-10-01;Pessoas, crédito livre;4.31;1440803
+2021-10-01;Pessoas, direcionado;1.36;1160214
+2021-10-01;Renegociação de dívidas;12.99;60459
+2021-10-01;Rural a taxa de mercado;0.71;94901
+2021-10-01;Rural a taxa regulada;1.47;200109
+2021-10-01;Total geral;2.33;4511956
+2021-10-01;Veículos;3.54;238182
+2021-11-01;Arrendamento;2.32;657
+2021-11-01;BNDES;0.29;56493
+2021-11-01;Cartão de crédito;4.78;377143
+2021-11-01;Cartão parcelado;5.50;35280
+2021-11-01;Cartão rotativo;36.81;43641
+2021-11-01;Cheque especial;10.02;24725
+2021-11-01;Consignado de servidores;2.33;289788
+2021-11-01;Consignado do INSS;2.78;190966
+2021-11-01;Consignado privado;4.24;29169
+2021-11-01;Crédito rural;1.17;304193
+2021-11-01;Demais direcionados;1.61;10000
+2021-11-01;Desconto de cheques;0.83;1097
+2021-11-01;Empresas;1.46;1933111
+2021-11-01;Imobiliário;1.46;808606
+2021-11-01;Outros bens;7.27;21284
+2021-11-01;Outros livres;3.97;42797
+2021-11-01;Pessoal sem consignação;5.01;207094
+2021-11-01;Pessoas;3.01;2664395
+2021-11-01;Pessoas, crédito livre;4.34;1485103
+2021-11-01;Pessoas, direcionado;1.34;1179293
+2021-11-01;Renegociação de dívidas;13.36;61545
+2021-11-01;Rural a taxa de mercado;0.64;97383
+2021-11-01;Rural a taxa regulada;1.42;206810
+2021-11-01;Total geral;2.36;4597507
+2021-11-01;Veículos;3.70;238838
+2021-12-01;Arrendamento;2.07;678
+2021-12-01;BNDES;0.29;57162
+2021-12-01;Cartão de crédito;5.00;391349
+2021-12-01;Cartão parcelado;5.60;36111
+2021-12-01;Cartão rotativo;39.59;44294
+2021-12-01;Cheque especial;11.51;22810
+2021-12-01;Consignado de servidores;2.35;291756
+2021-12-01;Consignado do INSS;2.84;192417
+2021-12-01;Consignado privado;4.63;29443
+2021-12-01;Crédito rural;1.10;313674
+2021-12-01;Demais direcionados;4.27;10326
+2021-12-01;Desconto de cheques;0.79;1175
+2021-12-01;Empresas;1.40;1974391
+2021-12-01;Imobiliário;1.38;816282
+2021-12-01;Outros bens;6.99;21689
+2021-12-01;Outros livres;3.72;42364
+2021-12-01;Pessoal sem consignação;5.21;212176
+2021-12-01;Pessoas;3.05;2708461
+2021-12-01;Pessoas, crédito livre;4.45;1511016
+2021-12-01;Pessoas, direcionado;1.27;1197446
+2021-12-01;Renegociação de dívidas;12.66;63920
+2021-12-01;Rural a taxa de mercado;0.59;99784
+2021-12-01;Rural a taxa regulada;1.34;213890
+2021-12-01;Total geral;2.35;4682852
+2021-12-01;Veículos;3.79;241240
+2022-01-01;Arrendamento;2.11;655
+2022-01-01;BNDES;0.31;57773
+2022-01-01;Cartão de crédito;5.49;391287
+2022-01-01;Cartão parcelado;5.61;37480
+2022-01-01;Cartão rotativo;39.92;48504
+2022-01-01;Cheque especial;10.92;26047
+2022-01-01;Consignado de servidores;2.35;292738
+2022-01-01;Consignado do INSS;2.88;192078
+2022-01-01;Consignado privado;5.00;29844
+2022-01-01;Crédito rural;1.09;319123
+2022-01-01;Demais direcionados;3.46;10233
+2022-01-01;Desconto de cheques;0.84;1239
+2022-01-01;Empresas;1.46;1947035
+2022-01-01;Imobiliário;1.60;822505
+2022-01-01;Outros bens;7.22;21962
+2022-01-01;Outros livres;3.79;41744
+2022-01-01;Pessoal sem consignação;5.51;219734
+2022-01-01;Pessoas;3.26;2735096
+2022-01-01;Pessoas, crédito livre;4.72;1525461
+2022-01-01;Pessoas, direcionado;1.42;1209634
+2022-01-01;Renegociação de dívidas;13.29;65670
+2022-01-01;Rural a taxa de mercado;0.61;101434
+2022-01-01;Rural a taxa regulada;1.32;217689
+2022-01-01;Total geral;2.51;4682131
+2022-01-01;Veículos;4.01;242464
+2022-02-01;Arrendamento;1.96;655
+2022-02-01;BNDES;0.34;57991
+2022-02-01;Cartão de crédito;5.79;393468
+2022-02-01;Cartão parcelado;5.56;39243
+2022-02-01;Cartão rotativo;38.32;53717
+2022-02-01;Cheque especial;11.08;25571
+2022-02-01;Consignado de servidores;2.32;294754
+2022-02-01;Consignado do INSS;2.91;191573
+2022-02-01;Consignado privado;4.80;29995
+2022-02-01;Crédito rural;1.06;322872
+2022-02-01;Demais direcionados;3.09;10283
+2022-02-01;Desconto de cheques;0.93;1302
+2022-02-01;Empresas;1.44;1971524
+2022-02-01;Imobiliário;1.86;829827
+2022-02-01;Outros bens;7.31;22275
+2022-02-01;Outros livres;4.05;41490
+2022-02-01;Pessoal sem consignação;5.57;223617
+2022-02-01;Pessoas;3.38;2756295
+2022-02-01;Pessoas, crédito livre;4.81;1535322
+2022-02-01;Pessoas, direcionado;1.59;1220973
+2022-02-01;Renegociação de dívidas;12.88;66551
+2022-02-01;Rural a taxa de mercado;0.56;104216
+2022-02-01;Rural a taxa regulada;1.30;218656
+2022-02-01;Total geral;2.57;4727818
+2022-02-01;Veículos;4.08;244071
+2022-03-01;Arrendamento;2.13;659
+2022-03-01;BNDES;0.32;57900
+2022-03-01;Cartão de crédito;5.86;410725
+2022-03-01;Cartão parcelado;5.71;41401
+2022-03-01;Cartão rotativo;41.36;52458
+2022-03-01;Cheque especial;11.12;27121
+2022-03-01;Consignado de servidores;2.27;297568
+2022-03-01;Consignado do INSS;2.83;193930
+2022-03-01;Consignado privado;4.85;30156
+2022-03-01;Crédito rural;1.04;324237
+2022-03-01;Demais direcionados;5.09;10226
+2022-03-01;Desconto de cheques;1.04;1295
+2022-03-01;Empresas;1.55;1994119
+2022-03-01;Imobiliário;1.80;841773
+2022-03-01;Outros bens;7.74;22530
+2022-03-01;Outros livres;4.00;40955
+2022-03-01;Pessoal sem consignação;6.00;228771
+2022-03-01;Pessoas;3.45;2800464
+2022-03-01;Pessoas, crédito livre;4.94;1566329
+2022-03-01;Pessoas, direcionado;1.55;1234135
+2022-03-01;Renegociação de dívidas;13.20;67673
+2022-03-01;Rural a taxa de mercado;0.57;106789
+2022-03-01;Rural a taxa regulada;1.28;217447
+2022-03-01;Total geral;2.66;4794583
+2022-03-01;Veículos;4.29;244946
+2022-04-01;Arrendamento;1.84;692
+2022-04-01;BNDES;0.29;57159
+2022-04-01;Cartão de crédito;6.33;418904
+2022-04-01;Cartão parcelado;5.93;42779
+2022-04-01;Cartão rotativo;43.03;55676
+2022-04-01;Cheque especial;11.11;27574
+2022-04-01;Consignado de servidores;2.27;300789
+2022-04-01;Consignado do INSS;2.67;204059
+2022-04-01;Consignado privado;4.84;30551
+2022-04-01;Crédito rural;1.00;322634
+2022-04-01;Demais direcionados;4.72;10794
+2022-04-01;Desconto de cheques;1.00;1332
+2022-04-01;Empresas;1.57;2003312
+2022-04-01;Imobiliário;1.71;845088
+2022-04-01;Outros bens;7.46;22749
+2022-04-01;Outros livres;3.65;41378
+2022-04-01;Pessoal sem consignação;6.19;231938
+2022-04-01;Pessoas;3.54;2830420
+2022-04-01;Pessoas, crédito livre;5.13;1594745
+2022-04-01;Pessoas, direcionado;1.48;1235675
+2022-04-01;Renegociação de dívidas;14.18;69340
+2022-04-01;Rural a taxa de mercado;0.54;108103
+2022-04-01;Rural a taxa regulada;1.24;214531
+2022-04-01;Total geral;2.72;4833732
+2022-04-01;Veículos;4.51;245439
+2022-05-01;Arrendamento;1.97;689
+2022-05-01;BNDES;0.29;54552
+2022-05-01;Cartão de crédito;6.58;434643
+2022-05-01;Cartão parcelado;5.59;43806
+2022-05-01;Cartão rotativo;45.15;57885
+2022-05-01;Cheque especial;11.51;28496
+2022-05-01;Consignado de servidores;2.33;303925
+2022-05-01;Consignado do INSS;2.62;208836
+2022-05-01;Consignado privado;4.97;30933
+2022-05-01;Crédito rural;0.96;324729
+2022-05-01;Demais direcionados;5.50;11388
+2022-05-01;Desconto de cheques;1.12;1364
+2022-05-01;Empresas;1.57;2013726
+2022-05-01;Imobiliário;1.63;858722
+2022-05-01;Outros bens;7.57;22989
+2022-05-01;Outros livres;3.65;42807
+2022-05-01;Pessoal sem consignação;6.61;235852
+2022-05-01;Pessoas;3.65;2875671
+2022-05-01;Pessoas, crédito livre;5.35;1626279
+2022-05-01;Pessoas, direcionado;1.42;1249392
+2022-05-01;Renegociação de dívidas;14.95;69041
+2022-05-01;Rural a taxa de mercado;0.42;115412
+2022-05-01;Rural a taxa regulada;1.25;209317
+2022-05-01;Total geral;2.79;4889397
+2022-05-01;Veículos;4.81;246705
+2022-06-01;Arrendamento;2.25;685
+2022-06-01;BNDES;0.27;53643
+2022-06-01;Cartão de crédito;6.64;440123
+2022-06-01;Cartão parcelado;6.00;45097
+2022-06-01;Cartão rotativo;44.37;59759
+2022-06-01;Cheque especial;11.56;28685
+2022-06-01;Consignado de servidores;2.28;306030
+2022-06-01;Consignado do INSS;2.43;211707
+2022-06-01;Consignado privado;4.67;31423
+2022-06-01;Crédito rural;0.89;332503
+2022-06-01;Demais direcionados;3.50;12035
+2022-06-01;Desconto de cheques;1.10;1429
+2022-06-01;Empresas;1.52;2052569
+2022-06-01;Imobiliário;1.45;869329
+2022-06-01;Outros bens;7.72;23106
+2022-06-01;Outros livres;3.12;45940
+2022-06-01;Pessoal sem consignação;6.86;238667
+2022-06-01;Pessoas;3.57;2913035
+2022-06-01;Pessoas, crédito livre;5.34;1645526
+2022-06-01;Pessoas, direcionado;1.28;1267509
+2022-06-01;Renegociação de dívidas;14.46;69893
+2022-06-01;Rural a taxa de mercado;0.36;121184
+2022-06-01;Rural a taxa regulada;1.20;211319
+2022-06-01;Total geral;2.73;4965603
+2022-06-01;Veículos;4.84;247837
+2022-07-01;Arrendamento;2.02;665
+2022-07-01;BNDES;0.31;53277
+2022-07-01;Cartão de crédito;7.10;447688
+2022-07-01;Cartão parcelado;6.53;46460
+2022-07-01;Cartão rotativo;46.26;62090
+2022-07-01;Cheque especial;11.61;28456
+2022-07-01;Consignado de servidores;2.26;309065
+2022-07-01;Consignado do INSS;2.49;214350
+2022-07-01;Consignado privado;4.51;31919
+2022-07-01;Crédito rural;0.89;339126
+2022-07-01;Demais direcionados;3.89;12472
+2022-07-01;Desconto de cheques;1.11;1482
+2022-07-01;Empresas;1.60;2047038
+2022-07-01;Imobiliário;1.49;881188
+2022-07-01;Outros bens;8.00;23527
+2022-07-01;Outros livres;2.96;46671
+2022-07-01;Pessoal sem consignação;7.20;241111
+2022-07-01;Pessoas;3.71;2952207
+2022-07-01;Pessoas, crédito livre;5.56;1666145
+2022-07-01;Pessoas, direcionado;1.30;1286062
+2022-07-01;Renegociação de dívidas;14.88;72571
+2022-07-01;Rural a taxa de mercado;0.40;126453
+2022-07-01;Rural a taxa regulada;1.19;212673
+2022-07-01;Total geral;2.84;4999244
+2022-07-01;Veículos;4.99;248639
+2022-08-01;Arrendamento;1.91;700
+2022-08-01;BNDES;0.41;56617
+2022-08-01;Cartão de crédito;7.33;455599
+2022-08-01;Cartão parcelado;6.04;45588
+2022-08-01;Cartão rotativo;46.97;65175
+2022-08-01;Cheque especial;12.53;29678
+2022-08-01;Consignado de servidores;2.19;310397
+2022-08-01;Consignado do INSS;2.26;216586
+2022-08-01;Consignado privado;5.40;32828
+2022-08-01;Crédito rural;0.90;360059
+2022-08-01;Demais direcionados;5.20;12756
+2022-08-01;Desconto de cheques;1.27;1453
+2022-08-01;Empresas;1.62;2064183
+2022-08-01;Imobiliário;1.45;889582
+2022-08-01;Outros bens;7.74;23578
+2022-08-01;Outros livres;2.90;46633
+2022-08-01;Pessoal sem consignação;7.59;243261
+2022-08-01;Pessoas;3.78;3008528
+2022-08-01;Pessoas, crédito livre;5.72;1689513
+2022-08-01;Pessoas, direcionado;1.29;1319015
+2022-08-01;Renegociação de dívidas;14.85;77836
+2022-08-01;Rural a taxa de mercado;0.48;134469
+2022-08-01;Rural a taxa regulada;1.14;225590
+2022-08-01;Total geral;2.90;5072711
+2022-08-01;Veículos;5.14;250965
+2022-09-01;Arrendamento;1.81;712
+2022-09-01;BNDES;0.35;58734
+2022-09-01;Cartão de crédito;7.61;460091
+2022-09-01;Cartão parcelado;6.55;47417
+2022-09-01;Cartão rotativo;46.24;69006
+2022-09-01;Cheque especial;12.74;29838
+2022-09-01;Consignado de servidores;2.14;313905
+2022-09-01;Consignado do INSS;1.96;218503
+2022-09-01;Consignado privado;5.36;33125
+2022-09-01;Crédito rural;0.86;374549
+2022-09-01;Demais direcionados;8.50;13024
+2022-09-01;Desconto de cheques;1.33;1493
+2022-09-01;Empresas;1.65;2109806
+2022-09-01;Imobiliário;1.39;900670
+2022-09-01;Outros bens;7.94;23726
+2022-09-01;Outros livres;2.78;49114
+2022-09-01;Pessoal sem consignação;7.75;245777
+2022-09-01;Pessoas;3.80;3054969
+2022-09-01;Pessoas, crédito livre;5.80;1707991
+2022-09-01;Pessoas, direcionado;1.27;1346979
+2022-09-01;Renegociação de dívidas;15.05;79026
+2022-09-01;Rural a taxa de mercado;0.48;136043
+2022-09-01;Rural a taxa regulada;1.08;238506
+2022-09-01;Total geral;2.92;5164775
+2022-09-01;Veículos;5.23;252682
+2022-10-01;Arrendamento;1.73;728
+2022-10-01;BNDES;0.32;60165
+2022-10-01;Cartão de crédito;7.87;468459
+2022-10-01;Cartão parcelado;6.95;49854
+2022-10-01;Cartão rotativo;47.19;70758
+2022-10-01;Cheque especial;12.53;31115
+2022-10-01;Consignado de servidores;2.10;317759
+2022-10-01;Consignado do INSS;1.98;221477
+2022-10-01;Consignado privado;4.35;41463
+2022-10-01;Crédito rural;0.80;386926
+2022-10-01;Demais direcionados;12.63;12954
+2022-10-01;Desconto de cheques;1.41;1494
+2022-10-01;Empresas;1.77;2105856
+2022-10-01;Imobiliário;1.46;910510
+2022-10-01;Outros bens;8.14;23874
+2022-10-01;Outros livres;2.58;48909
+2022-10-01;Pessoal sem consignação;7.89;248752
+2022-10-01;Pessoas;3.89;3110134
+2022-10-01;Pessoas, crédito livre;5.91;1739579
+2022-10-01;Pessoas, direcionado;1.33;1370555
+2022-10-01;Renegociação de dívidas;15.45;81235
+2022-10-01;Rural a taxa de mercado;0.51;139930
+2022-10-01;Rural a taxa regulada;0.96;246996
+2022-10-01;Total geral;3.04;5215990
+2022-10-01;Veículos;5.40;254314
+2022-11-01;Arrendamento;1.56;718
+2022-11-01;BNDES;0.31;61080
+2022-11-01;Cartão de crédito;7.84;484555
+2022-11-01;Cartão parcelado;6.89;50516
+2022-11-01;Cartão rotativo;46.86;73656
+2022-11-01;Cheque especial;12.65;30764
+2022-11-01;Consignado de servidores;2.08;317745
+2022-11-01;Consignado do INSS;1.97;224606
+2022-11-01;Consignado privado;4.36;41864
+2022-11-01;Crédito rural;0.78;395980
+2022-11-01;Demais direcionados;16.77;12866
+2022-11-01;Desconto de cheques;1.69;1507
+2022-11-01;Empresas;1.81;2130312
+2022-11-01;Imobiliário;1.50;921705
+2022-11-01;Outros bens;7.74;24159
+2022-11-01;Outros livres;2.45;47873
+2022-11-01;Pessoal sem consignação;8.06;250277
+2022-11-01;Pessoas;3.92;3155345
+2022-11-01;Pessoas, crédito livre;5.92;1763714
+2022-11-01;Pessoas, direcionado;1.38;1391631
+2022-11-01;Renegociação de dívidas;14.70;83138
+2022-11-01;Rural a taxa de mercado;0.48;142174
+2022-11-01;Rural a taxa regulada;0.94;253806
+2022-11-01;Total geral;3.07;5285657
+2022-11-01;Veículos;5.55;256508
+2022-12-01;Arrendamento;1.27;772
+2022-12-01;BNDES;0.33;61987
+2022-12-01;Cartão de crédito;7.94;493424
+2022-12-01;Cartão parcelado;7.45;50412
+2022-12-01;Cartão rotativo;48.89;72434
+2022-12-01;Cheque especial;13.55;28589
+2022-12-01;Consignado de servidores;2.10;321038
+2022-12-01;Consignado do INSS;2.00;224882
+2022-12-01;Consignado privado;4.60;41911
+2022-12-01;Crédito rural;0.77;407666
+2022-12-01;Demais direcionados;18.52;12575
+2022-12-01;Desconto de cheques;1.52;1546
+2022-12-01;Empresas;1.80;2178236
+2022-12-01;Imobiliário;1.42;931014
+2022-12-01;Outros bens;7.45;24475
+2022-12-01;Outros livres;2.50;48222
+2022-12-01;Pessoal sem consignação;8.14;251615
+2022-12-01;Pessoas;3.94;3187833
+2022-12-01;Pessoas, crédito livre;6.02;1774592
+2022-12-01;Pessoas, direcionado;1.33;1413241
+2022-12-01;Renegociação de dívidas;16.15;79668
+2022-12-01;Rural a taxa de mercado;0.51;144180
+2022-12-01;Rural a taxa regulada;0.90;263486
+2022-12-01;Total geral;3.07;5366069
+2022-12-01;Veículos;5.46;258449
+2023-01-01;Arrendamento;1.15;812
+2023-01-01;BNDES;0.35;62509
+2023-01-01;Cartão de crédito;8.29;493432
+2023-01-01;Cartão parcelado;8.09;51699
+2023-01-01;Cartão rotativo;49.93;73490
+2023-01-01;Cheque especial;13.40;31756
+2023-01-01;Consignado de servidores;2.27;323744
+2023-01-01;Consignado do INSS;2.04;232024
+2023-01-01;Consignado privado;3.88;41313
+2023-01-01;Crédito rural;0.82;414407
+2023-01-01;Demais direcionados;19.70;12503
+2023-01-01;Desconto de cheques;1.64;1563
+2023-01-01;Empresas;1.94;2151399
+2023-01-01;Imobiliário;1.58;938541
+2023-01-01;Outros bens;7.71;24612
+2023-01-01;Outros livres;2.69;47854
+2023-01-01;Pessoal sem consignação;8.27;255040
+2023-01-01;Pessoas;4.11;3221831
+2023-01-01;Pessoas, crédito livre;6.22;1793873
+2023-01-01;Pessoas, direcionado;1.46;1427959
+2023-01-01;Renegociação de dívidas;16.97;81389
+2023-01-01;Rural a taxa de mercado;0.61;146622
+2023-01-01;Rural a taxa regulada;0.93;267785
+2023-01-01;Total geral;3.24;5373231
+2023-01-01;Veículos;5.59;260332
+2023-02-01;Arrendamento;1.19;769
+2023-02-01;BNDES;0.39;63006
+2023-02-01;Cartão de crédito;8.63;483999
+2023-02-01;Cartão parcelado;8.59;52869
+2023-02-01;Cartão rotativo;48.17;77202
+2023-02-01;Cheque especial;12.00;33125
+2023-02-01;Consignado de servidores;2.20;326349
+2023-02-01;Consignado do INSS;2.00;234817
+2023-02-01;Consignado privado;3.81;41492
+2023-02-01;Crédito rural;0.83;420224
+2023-02-01;Demais direcionados;21.10;12383
+2023-02-01;Desconto de cheques;1.76;1587
+2023-02-01;Empresas;2.17;2136105
+2023-02-01;Imobiliário;1.71;945457
+2023-02-01;Outros bens;8.00;24486
+2023-02-01;Outros livres;2.71;48510
+2023-02-01;Pessoal sem consignação;8.15;256097
+2023-02-01;Pessoas;4.16;3234845
+2023-02-01;Pessoas, crédito livre;6.25;1793773
+2023-02-01;Pessoas, direcionado;1.56;1441072
+2023-02-01;Renegociação de dívidas;16.97;81892
+2023-02-01;Rural a taxa de mercado;0.63;150342
+2023-02-01;Rural a taxa regulada;0.94;269883
+2023-02-01;Total geral;3.36;5370950
+2023-02-01;Veículos;5.67;260651
+2023-03-01;Arrendamento;1.09;787
+2023-03-01;BNDES;0.36;63316
+2023-03-01;Cartão de crédito;8.61;496637
+2023-03-01;Cartão parcelado;8.28;59299
+2023-03-01;Cartão rotativo;52.25;72445
+2023-03-01;Cheque especial;12.40;31945
+2023-03-01;Consignado de servidores;2.14;328285
+2023-03-01;Consignado do INSS;1.91;235939
+2023-03-01;Consignado privado;3.79;41458
+2023-03-01;Crédito rural;0.82;427347
+2023-03-01;Demais direcionados;21.79;12425
+2023-03-01;Desconto de cheques;1.95;1577
+2023-03-01;Empresas;2.20;2154900
+2023-03-01;Imobiliário;1.67;956837
+2023-03-01;Outros bens;8.26;24399
+2023-03-01;Outros livres;2.76;48434
+2023-03-01;Pessoal sem consignação;8.14;255144
+2023-03-01;Pessoas;4.11;3269910
+2023-03-01;Pessoas, crédito livre;6.19;1809985
+2023-03-01;Pessoas, direcionado;1.52;1459925
+2023-03-01;Renegociação de dívidas;16.30;82478
+2023-03-01;Rural a taxa de mercado;0.60;156766
+2023-03-01;Rural a taxa regulada;0.95;270581
+2023-03-01;Total geral;3.35;5424811
+2023-03-01;Veículos;5.53;262902
+2023-04-01;Arrendamento;1.06;784
+2023-04-01;BNDES;0.35;62567
+2023-04-01;Cartão de crédito;8.92;493607
+2023-04-01;Cartão parcelado;8.68;59654
+2023-04-01;Cartão rotativo;52.22;74371
+2023-04-01;Cheque especial;12.63;32255
+2023-04-01;Consignado de servidores;2.15;330491
+2023-04-01;Consignado do INSS;1.96;238166
+2023-04-01;Consignado privado;3.88;41263
+2023-04-01;Crédito rural;0.84;422607
+2023-04-01;Demais direcionados;21.53;12230
+2023-04-01;Desconto de cheques;2.05;1576
+2023-04-01;Empresas;2.45;2145000
+2023-04-01;Imobiliário;1.86;965601
+2023-04-01;Outros bens;8.46;24093
+2023-04-01;Outros livres;2.87;47758
+2023-04-01;Pessoal sem consignação;8.15;260037
+2023-04-01;Pessoas;4.26;3281308
+2023-04-01;Pessoas, crédito livre;6.35;1818303
+2023-04-01;Pessoas, direcionado;1.66;1463005
+2023-04-01;Renegociação de dívidas;17.36;83786
+2023-04-01;Rural a taxa de mercado;0.62;157722
+2023-04-01;Rural a taxa regulada;0.97;264885
+2023-04-01;Total geral;3.54;5426307
+2023-04-01;Veículos;5.58;264487
+2023-05-01;Arrendamento;0.84;758
+2023-05-01;BNDES;0.33;59242
+2023-05-01;Cartão de crédito;8.94;505435
+2023-05-01;Cartão parcelado;9.48;59888
+2023-05-01;Cartão rotativo;53.12;74364
+2023-05-01;Cheque especial;13.11;33493
+2023-05-01;Consignado de servidores;2.24;332780
+2023-05-01;Consignado do INSS;1.95;239246
+2023-05-01;Consignado privado;4.07;41155
+2023-05-01;Crédito rural;0.85;419653
+2023-05-01;Demais direcionados;21.16;12221
+2023-05-01;Desconto de cheques;2.22;1572
+2023-05-01;Empresas;2.58;2145530
+2023-05-01;Imobiliário;1.89;974866
+2023-05-01;Outros bens;8.78;23876
+2023-05-01;Outros livres;2.98;48785
+2023-05-01;Pessoal sem consignação;8.11;262949
+2023-05-01;Pessoas;4.35;3308178
+2023-05-01;Pessoas, crédito livre;6.47;1842198
+2023-05-01;Pessoas, direcionado;1.68;1465981
+2023-05-01;Renegociação de dívidas;18.20;85251
+2023-05-01;Rural a taxa de mercado;0.66;159749
+2023-05-01;Rural a taxa regulada;0.97;259903
+2023-05-01;Total geral;3.65;5453708
+2023-05-01;Veículos;5.74;266897
+2023-06-01;Arrendamento;0.77;743
+2023-06-01;BNDES;0.33;58873
+2023-06-01;Cartão de crédito;8.73;501357
+2023-06-01;Cartão parcelado;9.66;60263
+2023-06-01;Cartão rotativo;52.60;72127
+2023-06-01;Cheque especial;12.96;32742
+2023-06-01;Consignado de servidores;2.36;333715
+2023-06-01;Consignado do INSS;1.96;234705
+2023-06-01;Consignado privado;4.05;41143
+2023-06-01;Crédito rural;0.82;423486
+2023-06-01;Demais direcionados;17.96;11731
+2023-06-01;Desconto de cheques;2.25;1602
+2023-06-01;Empresas;2.63;2169613
+2023-06-01;Imobiliário;1.75;983640
+2023-06-01;Outros bens;8.37;23794
+2023-06-01;Outros livres;2.77;49183
+2023-06-01;Pessoal sem consignação;8.08;258786
+2023-06-01;Pessoas;4.25;3309846
+2023-06-01;Pessoas, crédito livre;6.42;1832115
+2023-06-01;Pessoas, direcionado;1.56;1477731
+2023-06-01;Renegociação de dívidas;18.93;85508
+2023-06-01;Rural a taxa de mercado;0.63;170029
+2023-06-01;Rural a taxa regulada;0.95;253458
+2023-06-01;Total geral;3.61;5479459
+2023-06-01;Veículos;5.59;268837
+2023-07-01;Arrendamento;0.75;721
+2023-07-01;BNDES;0.39;59693
+2023-07-01;Cartão de crédito;8.60;508132
+2023-07-01;Cartão parcelado;10.05;60664
+2023-07-01;Cartão rotativo;53.24;70609
+2023-07-01;Cheque especial;13.21;32765
+2023-07-01;Consignado de servidores;2.27;335003
+2023-07-01;Consignado do INSS;1.97;234123
+2023-07-01;Consignado privado;4.10;41170
+2023-07-01;Crédito rural;0.90;426959
+2023-07-01;Demais direcionados;18.36;11212
+2023-07-01;Desconto de cheques;2.26;1616
+2023-07-01;Empresas;2.73;2153541
+2023-07-01;Imobiliário;1.85;992762
+2023-07-01;Outros bens;8.41;23873
+2023-07-01;Outros livres;2.83;49250
+2023-07-01;Pessoal sem consignação;7.89;258014
+2023-07-01;Pessoas;4.22;3331330
+2023-07-01;Pessoas, crédito livre;6.31;1840704
+2023-07-01;Pessoas, direcionado;1.63;1490627
+2023-07-01;Renegociação de dívidas;18.04;85060
+2023-07-01;Rural a taxa de mercado;0.82;170144
+2023-07-01;Rural a taxa regulada;0.95;256816
+2023-07-01;Total geral;3.63;5484871
+2023-07-01;Veículos;5.54;270976
+2023-08-01;Arrendamento;0.66;772
+2023-08-01;BNDES;0.67;60996
+2023-08-01;Cartão de crédito;8.51;512544
+2023-08-01;Cartão parcelado;10.17;61446
+2023-08-01;Cartão rotativo;53.19;70161
+2023-08-01;Cheque especial;12.29;34348
+2023-08-01;Consignado de servidores;2.24;338191
+2023-08-01;Consignado do INSS;1.95;235651
+2023-08-01;Consignado privado;4.21;41314
+2023-08-01;Crédito rural;0.95;447972
+2023-08-01;Demais direcionados;10.03;12744
+2023-08-01;Desconto de cheques;2.32;1586
+2023-08-01;Empresas;2.82;2172658
+2023-08-01;Imobiliário;1.80;1002140
+2023-08-01;Outros bens;8.42;23867
+2023-08-01;Outros livres;2.90;50502
+2023-08-01;Pessoal sem consignação;7.55;261721
+2023-08-01;Pessoas;4.12;3386405
+2023-08-01;Pessoas, crédito livre;6.20;1862553
+2023-08-01;Pessoas, direcionado;1.58;1523852
+2023-08-01;Renegociação de dívidas;17.71;87127
+2023-08-01;Rural a taxa de mercado;0.99;177575
+2023-08-01;Rural a taxa regulada;0.93;270397
+2023-08-01;Total geral;3.61;5559063
+2023-08-01;Veículos;5.48;274930
+2023-09-01;Arrendamento;0.52;790
+2023-09-01;BNDES;0.65;62228
+2023-09-01;Cartão de crédito;8.39;505204
+2023-09-01;Cartão parcelado;10.51;59602
+2023-09-01;Cartão rotativo;53.09;67946
+2023-09-01;Cheque especial;11.93;34141
+2023-09-01;Consignado de servidores;2.20;339900
+2023-09-01;Consignado do INSS;1.92;238380
+2023-09-01;Consignado privado;5.25;41322
+2023-09-01;Crédito rural;0.97;458497
+2023-09-01;Demais direcionados;8.06;12644
+2023-09-01;Desconto de cheques;2.27;1599
+2023-09-01;Empresas;2.82;2215175
+2023-09-01;Imobiliário;1.71;1012868
+2023-09-01;Outros bens;8.47;23803
+2023-09-01;Outros livres;2.77;51692
+2023-09-01;Pessoal sem consignação;7.29;262805
+2023-09-01;Pessoas;4.00;3410769
+2023-09-01;Pessoas, crédito livre;6.07;1864531
+2023-09-01;Pessoas, direcionado;1.51;1546238
+2023-09-01;Renegociação de dívidas;17.15;86842
+2023-09-01;Rural a taxa de mercado;1.03;184702
+2023-09-01;Rural a taxa regulada;0.93;273795
+2023-09-01;Total geral;3.54;5625945
+2023-09-01;Veículos;5.40;278054
+2023-10-01;Arrendamento;0.38;779
+2023-10-01;BNDES;0.65;65530
+2023-10-01;Cartão de crédito;8.25;515275
+2023-10-01;Cartão parcelado;9.99;63909
+2023-10-01;Cartão rotativo;55.00;65640
+2023-10-01;Cheque especial;12.80;34573
+2023-10-01;Consignado de servidores;2.31;341891
+2023-10-01;Consignado do INSS;1.91;241287
+2023-10-01;Consignado privado;5.43;40973
+2023-10-01;Crédito rural;1.05;465695
+2023-10-01;Demais direcionados;9.18;9615
+2023-10-01;Desconto de cheques;2.31;1584
+2023-10-01;Empresas;2.92;2204808
+2023-10-01;Imobiliário;1.62;1022315
+2023-10-01;Outros bens;8.54;23797
+2023-10-01;Outros livres;2.90;52510
+2023-10-01;Pessoal sem consignação;7.11;266196
+2023-10-01;Pessoas;3.97;3449000
+2023-10-01;Pessoas, crédito livre;6.05;1885845
+2023-10-01;Pessoas, direcionado;1.46;1563155
+2023-10-01;Renegociação de dívidas;17.31;85291
+2023-10-01;Rural a taxa de mercado;1.11;189699
+2023-10-01;Rural a taxa regulada;1.02;275997
+2023-10-01;Total geral;3.56;5653808
+2023-10-01;Veículos;5.39;281688
+2023-11-01;Arrendamento;0.37;760
+2023-11-01;BNDES;0.64;67368
+2023-11-01;Cartão de crédito;7.63;535705
+2023-11-01;Cartão parcelado;9.62;67355
+2023-11-01;Cartão rotativo;53.21;64575
+2023-11-01;Cheque especial;15.60;34041
+2023-11-01;Consignado de servidores;2.32;339490
+2023-11-01;Consignado do INSS;1.92;244419
+2023-11-01;Consignado privado;5.75;41304
+2023-11-01;Crédito rural;1.11;471855
+2023-11-01;Demais direcionados;9.72;9467
+2023-11-01;Desconto de cheques;2.25;1634
+2023-11-01;Empresas;2.99;2220766
+2023-11-01;Imobiliário;1.55;1030974
+2023-11-01;Outros bens;8.30;23965
+2023-11-01;Outros livres;2.80;52661
+2023-11-01;Pessoal sem consignação;6.83;268383
+2023-11-01;Pessoas;3.88;3490337
+2023-11-01;Pessoas, crédito livre;5.91;1910673
+2023-11-01;Pessoas, direcionado;1.42;1579664
+2023-11-01;Renegociação de dívidas;16.91;85398
+2023-11-01;Rural a taxa de mercado;1.17;194167
+2023-11-01;Rural a taxa regulada;1.06;277688
+2023-11-01;Total geral;3.53;5711103
+2023-11-01;Veículos;5.47;282913
+2023-12-01;Arrendamento;0.34;773
+2023-12-01;BNDES;0.69;68907
+2023-12-01;Cartão de crédito;7.49;542522
+2023-12-01;Cartão parcelado;10.08;66500
+2023-12-01;Cartão rotativo;54.01;62851
+2023-12-01;Cheque especial;13.63;31164
+2023-12-01;Consignado de servidores;2.23;345094
+2023-12-01;Consignado do INSS;1.93;240011
+2023-12-01;Consignado privado;5.94;40903
+2023-12-01;Crédito rural;1.15;480070
+2023-12-01;Demais direcionados;9.80;9579
+2023-12-01;Desconto de cheques;2.34;1656
+2023-12-01;Empresas;2.59;2283485
+2023-12-01;Imobiliário;1.44;1040749
+2023-12-01;Outros bens;8.18;24159
+2023-12-01;Outros livres;2.95;53018
+2023-12-01;Pessoal sem consignação;6.75;267016
+2023-12-01;Pessoas;3.75;3521672
+2023-12-01;Pessoas, crédito livre;5.73;1922367
+2023-12-01;Pessoas, direcionado;1.36;1599305
+2023-12-01;Renegociação de dívidas;15.69;86646
+2023-12-01;Rural a taxa de mercado;1.20;203596
+2023-12-01;Rural a taxa regulada;1.11;276474
+2023-12-01;Total geral;3.29;5805157
+2023-12-01;Veículos;5.29;289405
+2024-01-01;Arrendamento;0.09;740
+2024-01-01;BNDES;0.71;69992
+2024-01-01;Cartão de crédito;7.34;544558
+2024-01-01;Cartão parcelado;9.78;68389
+2024-01-01;Cartão rotativo;53.78;61884
+2024-01-01;Cheque especial;12.88;34635
+2024-01-01;Consignado de servidores;2.24;346749
+2024-01-01;Consignado do INSS;1.85;246489
+2024-01-01;Consignado privado;6.31;40942
+2024-01-01;Crédito rural;1.29;487700
+2024-01-01;Demais direcionados;5.70;9375
+2024-01-01;Desconto de cheques;2.88;1661
+2024-01-01;Empresas;2.77;2234362
+2024-01-01;Imobiliário;1.49;1045758
+2024-01-01;Outros bens;7.58;26980
+2024-01-01;Outros livres;3.37;47016
+2024-01-01;Pessoal sem consignação;6.63;277178
+2024-01-01;Pessoas;3.76;3560345
+2024-01-01;Pessoas, crédito livre;5.70;1947518
+2024-01-01;Pessoas, direcionado;1.43;1612827
+2024-01-01;Renegociação de dívidas;16.34;86825
+2024-01-01;Rural a taxa de mercado;1.39;209272
+2024-01-01;Rural a taxa regulada;1.20;278428
+2024-01-01;Total geral;3.38;5794707
+2024-01-01;Veículos;5.25;293747
+2024-02-01;Arrendamento;0.08;731
+2024-02-01;BNDES;0.72;69979
+2024-02-01;Cartão de crédito;7.40;534342
+2024-02-01;Cartão parcelado;9.64;70389
+2024-02-01;Cartão rotativo;52.58;62310
+2024-02-01;Cheque especial;12.13;35777
+2024-02-01;Consignado de servidores;2.20;348832
+2024-02-01;Consignado do INSS;1.77;251221
+2024-02-01;Consignado privado;6.66;40802
+2024-02-01;Crédito rural;1.34;494101
+2024-02-01;Demais direcionados;6.45;9297
+2024-02-01;Desconto de cheques;2.83;1678
+2024-02-01;Empresas;2.76;2235302
+2024-02-01;Imobiliário;1.56;1053419
+2024-02-01;Outros bens;7.66;26969
+2024-02-01;Outros livres;3.52;47476
+2024-02-01;Pessoal sem consignação;6.49;282474
+2024-02-01;Pessoas;3.76;3580652
+2024-02-01;Pessoas, crédito livre;5.66;1953857
+2024-02-01;Pessoas, direcionado;1.49;1626796
+2024-02-01;Renegociação de dívidas;16.76;86333
+2024-02-01;Rural a taxa de mercado;1.46;215763
+2024-02-01;Rural a taxa regulada;1.24;278337
+2024-02-01;Total geral;3.38;5815954
+2024-02-01;Veículos;5.11;297222
+2024-03-01;Arrendamento;0.39;786
+2024-03-01;BNDES;0.74;71745
+2024-03-01;Cartão de crédito;7.28;536243
+2024-03-01;Cartão parcelado;10.03;71256
+2024-03-01;Cartão rotativo;51.80;61518
+2024-03-01;Cheque especial;12.04;34978
+2024-03-01;Consignado de servidores;2.19;350829
+2024-03-01;Consignado do INSS;1.76;254261
+2024-03-01;Consignado privado;6.68;40631
+2024-03-01;Crédito rural;1.41;500316
+2024-03-01;Demais direcionados;4.14;9274
+2024-03-01;Desconto de cheques;2.82;1694
+2024-03-01;Empresas;2.71;2285775
+2024-03-01;Imobiliário;1.52;1063198
+2024-03-01;Outros bens;7.65;26989
+2024-03-01;Outros livres;3.58;48104
+2024-03-01;Pessoal sem consignação;6.44;287011
+2024-03-01;Pessoas;3.71;3613967
+2024-03-01;Pessoas, crédito livre;5.58;1969433
+2024-03-01;Pessoas, direcionado;1.48;1644534
+2024-03-01;Renegociação de dívidas;16.87;86107
+2024-03-01;Rural a taxa de mercado;1.55;223049
+2024-03-01;Rural a taxa regulada;1.29;277267
+2024-03-01;Total geral;3.33;5899742
+2024-03-01;Veículos;4.97;301801
+2024-04-01;Arrendamento;0.48;790
+2024-04-01;BNDES;0.71;71573
+2024-04-01;Cartão de crédito;7.46;542935
+2024-04-01;Cartão parcelado;10.14;73178
+2024-04-01;Cartão rotativo;53.06;62292
+2024-04-01;Cheque especial;11.51;35987
+2024-04-01;Consignado de servidores;2.18;353347
+2024-04-01;Consignado do INSS;1.71;256276
+2024-04-01;Consignado privado;6.50;39956
+2024-04-01;Crédito rural;1.46;502753
+2024-04-01;Demais direcionados;7.26;9363
+2024-04-01;Desconto de cheques;2.93;1659
+2024-04-01;Empresas;2.76;2268879
+2024-04-01;Imobiliário;1.50;1073207
+2024-04-01;Outros bens;7.67;26969
+2024-04-01;Outros livres;3.28;49809
+2024-04-01;Pessoal sem consignação;6.48;288878
+2024-04-01;Pessoas;3.75;3646659
+2024-04-01;Pessoas, crédito livre;5.63;1989763
+2024-04-01;Pessoas, direcionado;1.49;1656896
+2024-04-01;Renegociação de dívidas;17.72;86388
+2024-04-01;Rural a taxa de mercado;1.66;227186
+2024-04-01;Rural a taxa regulada;1.30;275567
+2024-04-01;Total geral;3.37;5915538
+2024-04-01;Veículos;4.89;306769
+2024-05-01;Arrendamento;0.40;773
+2024-05-01;BNDES;0.72;69230
+2024-05-01;Cartão de crédito;7.56;549396
+2024-05-01;Cartão parcelado;10.76;72812
+2024-05-01;Cartão rotativo;55.32;60849
+2024-05-01;Cheque especial;12.13;35172
+2024-05-01;Consignado de servidores;2.31;355164
+2024-05-01;Consignado do INSS;1.73;258426
+2024-05-01;Consignado privado;6.53;39865
+2024-05-01;Crédito rural;1.54;502438
+2024-05-01;Demais direcionados;8.72;9655
+2024-05-01;Desconto de cheques;3.27;1613
+2024-05-01;Empresas;2.80;2278309
+2024-05-01;Imobiliário;1.51;1085714
+2024-05-01;Outros bens;7.77;27008
+2024-05-01;Outros livres;3.57;49478
+2024-05-01;Pessoal sem consignação;6.53;294413
+2024-05-01;Pessoas;3.82;3675652
+2024-05-01;Pessoas, crédito livre;5.72;2008616
+2024-05-01;Pessoas, direcionado;1.52;1667035
+2024-05-01;Renegociação de dívidas;17.98;85703
+2024-05-01;Rural a taxa de mercado;1.80;230154
+2024-05-01;Rural a taxa regulada;1.31;272284
+2024-05-01;Total geral;3.43;5953960
+2024-05-01;Veículos;4.92;311604
+2024-06-01;Arrendamento;0.33;768
+2024-06-01;BNDES;0.77;70217
+2024-06-01;Cartão de crédito;7.47;550276
+2024-06-01;Cartão parcelado;11.01;71685
+2024-06-01;Cartão rotativo;53.09;62542
+2024-06-01;Cheque especial;12.37;33872
+2024-06-01;Consignado de servidores;2.21;357124
+2024-06-01;Consignado do INSS;1.68;261871
+2024-06-01;Consignado privado;6.53;39561
+2024-06-01;Crédito rural;1.56;501995
+2024-06-01;Demais direcionados;8.23;10126
+2024-06-01;Desconto de cheques;3.13;1585
+2024-06-01;Empresas;2.64;2336858
+2024-06-01;Imobiliário;1.38;1098295
+2024-06-01;Outros bens;7.70;26996
+2024-06-01;Outros livres;2.84;52090
+2024-06-01;Pessoal sem consignação;6.48;296499
+2024-06-01;Pessoas;3.71;3705041
+2024-06-01;Pessoas, crédito livre;5.59;2024407
+2024-06-01;Pessoas, direcionado;1.44;1680634
+2024-06-01;Renegociação de dívidas;17.85;86380
+2024-06-01;Rural a taxa de mercado;1.88;232224
+2024-06-01;Rural a taxa regulada;1.28;269771
+2024-06-01;Total geral;3.29;6041898
+2024-06-01;Veículos;4.63;317386
+2024-07-01;Arrendamento;0.33;762
+2024-07-01;BNDES;0.92;70293
+2024-07-01;Cartão de crédito;7.38;562579
+2024-07-01;Cartão parcelado;11.34;73609
+2024-07-01;Cartão rotativo;54.80;60453
+2024-07-01;Cheque especial;12.11;34735
+2024-07-01;Consignado de servidores;2.28;359338
+2024-07-01;Consignado do INSS;1.70;265249
+2024-07-01;Consignado privado;6.72;39535
+2024-07-01;Crédito rural;1.90;502382
+2024-07-01;Demais direcionados;7.17;10270
+2024-07-01;Desconto de cheques;3.33;1553
+2024-07-01;Empresas;2.52;2323362
+2024-07-01;Imobiliário;1.33;1110408
+2024-07-01;Outros bens;7.74;27135
+2024-07-01;Outros livres;3.19;52818
+2024-07-01;Pessoal sem consignação;6.59;300613
+2024-07-01;Pessoas;3.78;3745844
+2024-07-01;Pessoas, crédito livre;5.65;2052490
+2024-07-01;Pessoas, direcionado;1.51;1693354
+2024-07-01;Renegociação de dívidas;18.39;87027
+2024-07-01;Rural a taxa de mercado;2.58;229109
+2024-07-01;Rural a taxa regulada;1.33;273273
+2024-07-01;Total geral;3.30;6069205
+2024-07-01;Veículos;4.72;321147
+2024-08-01;Arrendamento;3.66;753
+2024-08-01;BNDES;1.40;72060
+2024-08-01;Cartão de crédito;7.51;562776
+2024-08-01;Cartão parcelado;11.49;73338
+2024-08-01;Cartão rotativo;55.39;61087
+2024-08-01;Cheque especial;11.80;34912
+2024-08-01;Consignado de servidores;2.27;361837
+2024-08-01;Consignado do INSS;1.71;268231
+2024-08-01;Consignado privado;6.66;39743
+2024-08-01;Crédito rural;2.18;513296
+2024-08-01;Demais direcionados;6.68;10402
+2024-08-01;Desconto de cheques;3.34;1568
+2024-08-01;Empresas;2.55;2344397
+2024-08-01;Imobiliário;1.32;1123337
+2024-08-01;Outros bens;7.69;27260
+2024-08-01;Outros livres;3.71;53672
+2024-08-01;Pessoal sem consignação;6.50;306733
+2024-08-01;Pessoas;3.82;3790900
+2024-08-01;Pessoas, crédito livre;5.65;2071804
+2024-08-01;Pessoas, direcionado;1.61;1719096
+2024-08-01;Renegociação de dívidas;18.35;86740
+2024-08-01;Rural a taxa de mercado;3.24;228715
+2024-08-01;Rural a taxa regulada;1.33;284581
+2024-08-01;Total geral;3.33;6135298
+2024-08-01;Veículos;4.65;327580
+2024-09-01;Arrendamento;3.63;754
+2024-09-01;BNDES;1.27;73620
+2024-09-01;Cartão de crédito;7.51;565217
+2024-09-01;Cartão parcelado;11.90;71654
+2024-09-01;Cartão rotativo;54.47;62238
+2024-09-01;Cheque especial;13.25;36670
+2024-09-01;Consignado de servidores;2.31;363807
+2024-09-01;Consignado do INSS;1.81;268391
+2024-09-01;Consignado privado;6.83;39604
+2024-09-01;Crédito rural;2.25;523574
+2024-09-01;Demais direcionados;7.35;10912
+2024-09-01;Desconto de cheques;3.28;1559
+2024-09-01;Empresas;2.56;2384828
+2024-09-01;Imobiliário;1.27;1135829
+2024-09-01;Outros bens;7.65;27354
+2024-09-01;Outros livres;3.95;51456
+2024-09-01;Pessoal sem consignação;6.49;313635
+2024-09-01;Pessoas;3.83;3831700
+2024-09-01;Pessoas, crédito livre;5.69;2087763
+2024-09-01;Pessoas, direcionado;1.60;1743936
+2024-09-01;Renegociação de dívidas;18.13;85903
+2024-09-01;Rural a taxa de mercado;3.42;232159
+2024-09-01;Rural a taxa regulada;1.33;291415
+2024-09-01;Total geral;3.34;6216528
+2024-09-01;Veículos;4.61;333415
+2024-10-01;Arrendamento;3.78;723
+2024-10-01;BNDES;1.35;75616
+2024-10-01;Cartão de crédito;7.30;573481
+2024-10-01;Cartão parcelado;11.79;72073
+2024-10-01;Cartão rotativo;55.05;60552
+2024-10-01;Cheque especial;11.69;36838
+2024-10-01;Consignado de servidores;2.26;366319
+2024-10-01;Consignado do INSS;1.79;268232
+2024-10-01;Consignado privado;7.82;39821
+2024-10-01;Crédito rural;2.36;527843
+2024-10-01;Demais direcionados;8.14;11242
+2024-10-01;Desconto de cheques;2.80;1515
+2024-10-01;Empresas;2.52;2397533
+2024-10-01;Imobiliário;1.25;1147127
+2024-10-01;Outros bens;7.74;27124
+2024-10-01;Outros livres;3.82;53471
+2024-10-01;Pessoal sem consignação;6.41;321420
+2024-10-01;Pessoas;3.79;3877584
+2024-10-01;Pessoas, crédito livre;5.59;2115756
+2024-10-01;Pessoas, direcionado;1.62;1761828
+2024-10-01;Renegociação de dívidas;18.07;86481
+2024-10-01;Rural a taxa de mercado;3.58;234010
+2024-10-01;Rural a taxa regulada;1.39;293833
+2024-10-01;Total geral;3.30;6275117
+2024-10-01;Veículos;4.53;340331
+2024-11-01;Arrendamento;4.44;614
+2024-11-01;BNDES;1.39;78448
+2024-11-01;Cartão de crédito;7.03;590535
+2024-11-01;Cartão parcelado;11.79;72480
+2024-11-01;Cartão rotativo;53.83;61227
+2024-11-01;Cheque especial;11.31;36131
+2024-11-01;Consignado de servidores;2.26;367569
+2024-11-01;Consignado do INSS;1.75;270100
+2024-11-01;Consignado privado;7.46;39769
+2024-11-01;Crédito rural;2.49;532532
+2024-11-01;Demais direcionados;5.05;11569
+2024-11-01;Desconto de cheques;2.82;1535
+2024-11-01;Empresas;2.50;2436022
+2024-11-01;Imobiliário;1.28;1157670
+2024-11-01;Outros bens;7.72;27561
+2024-11-01;Outros livres;3.70;55845
+2024-11-01;Pessoal sem consignação;6.37;326070
+2024-11-01;Pessoas;3.75;3929668
+2024-11-01;Pessoas, crédito livre;5.47;2149448
+2024-11-01;Pessoas, direcionado;1.67;1780220
+2024-11-01;Renegociação de dívidas;17.81;87925
+2024-11-01;Rural a taxa de mercado;3.82;234706
+2024-11-01;Rural a taxa regulada;1.44;297826
+2024-11-01;Total geral;3.27;6365690
+2024-11-01;Veículos;4.43;345795
+2024-12-01;Arrendamento;4.46;617
+2024-12-01;BNDES;1.32;82302
+2024-12-01;Cartão de crédito;6.84;610310
+2024-12-01;Cartão parcelado;11.78;71942
+2024-12-01;Cartão rotativo;54.70;60743
+2024-12-01;Cheque especial;12.65;35124
+2024-12-01;Consignado de servidores;2.26;365964
+2024-12-01;Consignado do INSS;1.61;271689
+2024-12-01;Consignado privado;7.39;40173
+2024-12-01;Crédito rural;2.33;537072
+2024-12-01;Demais direcionados;5.57;11923
+2024-12-01;Desconto de cheques;3.30;1544
+2024-12-01;Empresas;2.21;2499177
+2024-12-01;Imobiliário;1.09;1167195
+2024-12-01;Outros bens;5.23;26760
+2024-12-01;Outros livres;3.70;57202
+2024-12-01;Pessoal sem consignação;6.46;326582
+2024-12-01;Pessoas;3.63;3965425
+2024-12-01;Pessoas, crédito livre;5.40;2166932
+2024-12-01;Pessoas, direcionado;1.50;1798493
+2024-12-01;Renegociação de dívidas;18.04;87648
+2024-12-01;Rural a taxa de mercado;3.80;237768
+2024-12-01;Rural a taxa regulada;1.16;299304
+2024-12-01;Total geral;3.08;6464602
+2024-12-01;Veículos;4.27;343320
+2025-01-01;Arrendamento;2.04;583
+2025-01-01;BNDES;1.25;85523
+2025-01-01;Cartão de crédito;7.14;612743
+2025-01-01;Cartão parcelado;10.93;74312
+2025-01-01;Cartão rotativo;55.02;64588
+2025-01-01;Cheque especial;13.06;38325
+2025-01-01;Consignado de servidores;2.40;368487
+2025-01-01;Consignado do INSS;1.63;277278
+2025-01-01;Consignado privado;8.06;40751
+2025-01-01;Crédito rural;2.73;541214
+2025-01-01;Demais direcionados;4.12;12102
+2025-01-01;Desconto de cheques;3.01;1554
+2025-01-01;Empresas;2.43;2451957
+2025-01-01;Imobiliário;1.16;1176882
+2025-01-01;Outros bens;5.46;27093
+2025-01-01;Outros livres;4.18;55084
+2025-01-01;Pessoal sem consignação;7.09;336108
+2025-01-01;Pessoas;3.89;4013059
+2025-01-01;Pessoas, crédito livre;5.74;2197338
+2025-01-01;Pessoas, direcionado;1.65;1815720
+2025-01-01;Renegociação de dívidas;19.57;88818
+2025-01-01;Rural a taxa de mercado;4.39;239563
+2025-01-01;Rural a taxa regulada;1.42;301651
+2025-01-01;Total geral;3.34;6465016
+2025-01-01;Veículos;4.46;350514
+2025-02-01;Arrendamento;2.00;591
+2025-02-01;BNDES;1.24;87490
+2025-02-01;Cartão de crédito;7.43;605035
+2025-02-01;Cartão parcelado;11.26;76241
+2025-02-01;Cartão rotativo;54.54;66545
+2025-02-01;Cheque especial;13.02;38691
+2025-02-01;Consignado de servidores;2.28;371226
+2025-02-01;Consignado do INSS;1.67;281888
+2025-02-01;Consignado privado;7.97;40669
+2025-02-01;Crédito rural;2.96;545630
+2025-02-01;Demais direcionados;4.92;12291
+2025-02-01;Desconto de cheques;3.13;1586
+2025-02-01;Empresas;2.52;2477151
+2025-02-01;Imobiliário;1.18;1187950
+2025-02-01;Outros bens;6.16;24847
+2025-02-01;Outros livres;4.00;55774
+2025-02-01;Pessoal sem consignação;7.37;342096
+2025-02-01;Pessoas;3.96;4034293
+2025-02-01;Pessoas, crédito livre;5.81;2200929
+2025-02-01;Pessoas, direcionado;1.74;1833364
+2025-02-01;Renegociação de dívidas;18.97;86924
+2025-02-01;Rural a taxa de mercado;4.79;242379
+2025-02-01;Rural a taxa regulada;1.50;303252
+2025-02-01;Total geral;3.41;6511444
+2025-02-01;Veículos;4.54;351604
+2025-03-01;Arrendamento;1.93;592
+2025-03-01;BNDES;1.24;87844
+2025-03-01;Cartão de crédito;7.79;619928
+2025-03-01;Cartão parcelado;11.17;77916
+2025-03-01;Cartão rotativo;55.64;71011
+2025-03-01;Cheque especial;12.60;40065
+2025-03-01;Consignado de servidores;2.25;372627
+2025-03-01;Consignado do INSS;1.71;284960
+2025-03-01;Consignado privado;7.74;41617
+2025-03-01;Crédito rural;2.91;548309
+2025-03-01;Demais direcionados;6.15;12409
+2025-03-01;Desconto de cheques;3.46;1567
+2025-03-01;Empresas;2.49;2498262
+2025-03-01;Imobiliário;1.23;1199665
+2025-03-01;Outros bens;6.41;26593
+2025-03-01;Outros livres;4.30;55746
+2025-03-01;Pessoal sem consignação;7.32;345990
+2025-03-01;Pessoas;4.03;4078202
+2025-03-01;Pessoas, crédito livre;5.91;2229975
+2025-03-01;Pessoas, direcionado;1.75;1848228
+2025-03-01;Renegociação de dívidas;18.00;85303
+2025-03-01;Rural a taxa de mercado;4.67;245930
+2025-03-01;Rural a taxa regulada;1.47;302379
+2025-03-01;Total geral;3.44;6576464
+2025-03-01;Veículos;4.83;354987
+2025-04-01;Arrendamento;1.98;576
+2025-04-01;BNDES;1.25;87777
+2025-04-01;Cartão de crédito;8.24;625223
+2025-04-01;Cartão parcelado;11.49;78996
+2025-04-01;Cartão rotativo;56.79;74566
+2025-04-01;Cheque especial;12.94;40942
+2025-04-01;Consignado de servidores;2.31;375747
+2025-04-01;Consignado do INSS;1.78;286677
+2025-04-01;Consignado privado;7.17;44432
+2025-04-01;Crédito rural;3.25;545396
+2025-04-01;Demais direcionados;4.61;12558
+2025-04-01;Desconto de cheques;4.02;1508
+2025-04-01;Empresas;2.72;2512426
+2025-04-01;Imobiliário;1.26;1211400
+2025-04-01;Outros bens;6.95;26440
+2025-04-01;Outros livres;5.11;55736
+2025-04-01;Pessoal sem consignação;7.67;351433
+2025-04-01;Pessoas;4.25;4111522
+2025-04-01;Pessoas, crédito livre;6.21;2254391
+2025-04-01;Pessoas, direcionado;1.86;1857131
+2025-04-01;Renegociação de dívidas;19.21;86690
+2025-04-01;Rural a taxa de mercado;5.29;244976
+2025-04-01;Rural a taxa regulada;1.59;300420
+2025-04-01;Total geral;3.67;6623948
+2025-04-01;Veículos;4.99;358987
+2025-05-01;Arrendamento;1.99;581
+2025-05-01;BNDES;1.32;84841
+2025-05-01;Cartão de crédito;8.47;635415
+2025-05-01;Cartão parcelado;11.99;80161
+2025-05-01;Cartão rotativo;58.60;75294
+2025-05-01;Cheque especial;13.68;40675
+2025-05-01;Consignado de servidores;2.36;374527
+2025-05-01;Consignado do INSS;1.78;284851
+2025-05-01;Consignado privado;6.81;45438
+2025-05-01;Crédito rural;3.39;541326
+2025-05-01;Demais direcionados;3.97;13122
+2025-05-01;Desconto de cheques;3.81;1523
+2025-05-01;Empresas;2.67;2532708
+2025-05-01;Imobiliário;1.26;1223480
+2025-05-01;Outros bens;7.50;26504
+2025-05-01;Outros livres;5.16;56243
+2025-05-01;Pessoal sem consignação;7.91;354813
+2025-05-01;Pessoas;4.36;4133579
+2025-05-01;Pessoas, crédito livre;6.38;2270810
+2025-05-01;Pessoas, direcionado;1.90;1862769
+2025-05-01;Renegociação de dívidas;18.77;86638
+2025-05-01;Rural a taxa de mercado;5.55;244056
+2025-05-01;Rural a taxa regulada;1.61;297270
+2025-05-01;Total geral;3.72;6666287
+2025-05-01;Veículos;5.27;363602
+2025-06-01;Arrendamento;7.72;583
+2025-06-01;BNDES;1.42;85904
+2025-06-01;Cartão de crédito;8.51;639155
+2025-06-01;Cartão parcelado;12.82;79063
+2025-06-01;Cartão rotativo;57.17;77171
+2025-06-01;Cheque especial;13.96;41226
+2025-06-01;Consignado de servidores;2.46;376485
+2025-06-01;Consignado do INSS;1.80;281817
+2025-06-01;Consignado privado;6.56;46630
+2025-06-01;Crédito rural;3.55;540662
+2025-06-01;Demais direcionados;4.23;12369
+2025-06-01;Desconto de cheques;3.69;1523
+2025-06-01;Empresas;2.67;2547693
+2025-06-01;Imobiliário;1.13;1233638
+2025-06-01;Outros bens;7.62;26341
+2025-06-01;Outros livres;5.77;55994
+2025-06-01;Pessoal sem consignação;8.25;359296
+2025-06-01;Pessoas;4.41;4155970
+2025-06-01;Pessoas, crédito livre;6.50;2283397
+2025-06-01;Pessoas, direcionado;1.86;1872574
+2025-06-01;Renegociação de dívidas;18.92;87465
+2025-06-01;Rural a taxa de mercado;5.91;243164
+2025-06-01;Rural a taxa regulada;1.62;297498
+2025-06-01;Total geral;3.75;6703663
+2025-06-01;Veículos;5.27;366882
+2025-07-01;Arrendamento;9.46;584
+2025-07-01;BNDES;1.41;86207
+2025-07-01;Cartão de crédito;8.73;650117
+2025-07-01;Cartão parcelado;13.07;79195
+2025-07-01;Cartão rotativo;60.28;76810
+2025-07-01;Cheque especial;15.09;40878
+2025-07-01;Consignado de servidores;2.62;377622
+2025-07-01;Consignado do INSS;1.86;281770
+2025-07-01;Consignado privado;6.17;49877
+2025-07-01;Crédito rural;4.47;534838
+2025-07-01;Demais direcionados;2.68;13313
+2025-07-01;Desconto de cheques;3.75;1519
+2025-07-01;Empresas;2.79;2544400
+2025-07-01;Imobiliário;1.14;1244608
+2025-07-01;Outros bens;7.93;25998
+2025-07-01;Outros livres;5.42;57276
+2025-07-01;Pessoal sem consignação;8.66;365578
+2025-07-01;Pessoas;4.66;4188808
+2025-07-01;Pessoas, crédito livre;6.73;2309843
+2025-07-01;Pessoas, direcionado;2.12;1878966
+2025-07-01;Renegociação de dívidas;19.88;87414
+2025-07-01;Rural a taxa de mercado;7.77;237646
+2025-07-01;Rural a taxa regulada;1.83;297192
+2025-07-01;Total geral;3.96;6733209
+2025-07-01;Veículos;5.41;371209
+2025-08-01;Arrendamento;7.32;593
+2025-08-01;BNDES;2.24;87585
+2025-08-01;Cartão de crédito;8.96;654266
+2025-08-01;Cartão parcelado;13.09;79861
+2025-08-01;Cartão rotativo;60.49;79462
+2025-08-01;Cheque especial;14.97;41160
+2025-08-01;Consignado de servidores;2.81;379105
+2025-08-01;Consignado do INSS;1.80;281071
+2025-08-01;Consignado privado;5.42;54422
+2025-08-01;Crédito rural;5.23;542157
+2025-08-01;Demais direcionados;4.25;13343
+2025-08-01;Desconto de cheques;3.70;1529
+2025-08-01;Empresas;2.85;2546265
+2025-08-01;Imobiliário;1.18;1256772
+2025-08-01;Outros bens;8.37;26038
+2025-08-01;Outros livres;7.05;58172
+2025-08-01;Pessoal sem consignação;9.13;369249
+2025-08-01;Pessoas;4.92;4228171
+2025-08-01;Pessoas, crédito livre;6.97;2328314
+2025-08-01;Pessoas, direcionado;2.40;1899857
+2025-08-01;Renegociação de dívidas;20.64;88067
+2025-08-01;Rural a taxa de mercado;9.52;233567
+2025-08-01;Rural a taxa regulada;1.98;308590
+2025-08-01;Total geral;4.14;6774436
+2025-08-01;Veículos;5.50;374642
+2025-09-01;Arrendamento;0.55;571
+2025-09-01;BNDES;2.09;88462
+2025-09-01;Cartão de crédito;9.09;660346
+2025-09-01;Cartão parcelado;13.05;81130
+2025-09-01;Cartão rotativo;61.27;80509
+2025-09-01;Cheque especial;14.44;42561
+2025-09-01;Consignado de servidores;2.73;379919
+2025-09-01;Consignado do INSS;1.78;276846
+2025-09-01;Consignado privado;5.17;59724
+2025-09-01;Crédito rural;5.44;544560
+2025-09-01;Demais direcionados;4.93;13600
+2025-09-01;Desconto de cheques;3.35;1494
+2025-09-01;Empresas;2.77;2589817
+2025-09-01;Imobiliário;1.15;1269555
+2025-09-01;Outros bens;8.47;26020
+2025-09-01;Outros livres;7.04;59498
+2025-09-01;Pessoal sem consignação;8.78;373360
+2025-09-01;Pessoas;4.89;4262888
+2025-09-01;Pessoas, crédito livre;6.89;2346710
+2025-09-01;Pessoas, direcionado;2.43;1916178
+2025-09-01;Renegociação de dívidas;19.61;86522
+2025-09-01;Rural a taxa de mercado;10.11;229332
+2025-09-01;Rural a taxa regulada;2.04;315228
+2025-09-01;Total geral;4.09;6852705
+2025-09-01;Veículos;5.52;379850
+2025-10-01;Arrendamento;0.57;566
+2025-10-01;BNDES;2.32;90350
+2025-10-01;Cartão de crédito;8.66;678331
+2025-10-01;Cartão parcelado;12.72;84795
+2025-10-01;Cartão rotativo;57.67;82906
+2025-10-01;Cheque especial;15.79;42949
+2025-10-01;Consignado de servidores;2.77;382797
+2025-10-01;Consignado do INSS;1.79;278223
+2025-10-01;Consignado privado;5.15;65451
+2025-10-01;Crédito rural;6.22;548991
+2025-10-01;Demais direcionados;4.44;11885
+2025-10-01;Desconto de cheques;3.46;1484
+2025-10-01;Empresas;2.82;2597630
+2025-10-01;Imobiliário;1.18;1284171
+2025-10-01;Outros bens;9.33;26506
+2025-10-01;Outros livres;7.52;60713
+2025-10-01;Pessoal sem consignação;8.92;382612
+2025-10-01;Pessoas;4.99;4326256
+2025-10-01;Pessoas, crédito livre;6.86;2390860
+2025-10-01;Pessoas, direcionado;2.68;1935396
+2025-10-01;Renegociação de dívidas;19.73;85960
+2025-10-01;Rural a taxa de mercado;11.51;227330
+2025-10-01;Rural a taxa regulada;2.49;321661
+2025-10-01;Total geral;4.18;6923886
+2025-10-01;Veículos;5.52;385267
+2025-11-01;Arrendamento;1.10;564
+2025-11-01;BNDES;2.59;91422
+2025-11-01;Cartão de crédito;9.02;696050
+2025-11-01;Cartão parcelado;12.92;85715
+2025-11-01;Cartão rotativo;61.90;83567
+2025-11-01;Cheque especial;15.82;42308
+2025-11-01;Consignado de servidores;2.71;380682
+2025-11-01;Consignado do INSS;1.89;278841
+2025-11-01;Consignado privado;5.02;71311
+2025-11-01;Crédito rural;6.72;556061
+2025-11-01;Demais direcionados;4.34;13105
+2025-11-01;Desconto de cheques;3.43;1508
+2025-11-01;Empresas;2.75;2616902
+2025-11-01;Imobiliário;1.22;1297715
+2025-11-01;Outros bens;9.28;26736
+2025-11-01;Outros livres;7.71;62000
+2025-11-01;Pessoal sem consignação;8.91;389439
+2025-11-01;Pessoas;5.12;4387321
+2025-11-01;Pessoas, crédito livre;6.94;2429018
+2025-11-01;Pessoas, direcionado;2.87;1957668
+2025-11-01;Renegociação de dívidas;19.00;85164
+2025-11-01;Rural a taxa de mercado;12.36;229973
+2025-11-01;Rural a taxa regulada;2.73;326088
+2025-11-01;Total geral;4.24;7004223
+2025-11-01;Veículos;5.50;394415
+2025-12-01;Arrendamento;1.10;564
+2025-12-01;BNDES;2.51;94405
+2025-12-01;Cartão de crédito;8.89;718479
+2025-12-01;Cartão parcelado;13.05;86806
+2025-12-01;Cartão rotativo;64.49;81523
+2025-12-01;Cheque especial;17.33;40651
+2025-12-01;Consignado de servidores;2.92;379919
+2025-12-01;Consignado do INSS;1.91;278753
+2025-12-01;Consignado privado;5.51;76683
+2025-12-01;Crédito rural;6.58;558348
+2025-12-01;Demais direcionados;5.18;12790
+2025-12-01;Desconto de cheques;3.58;1506
+2025-12-01;Empresas;2.70;2701735
+2025-12-01;Imobiliário;1.06;1311347
+2025-12-01;Outros bens;8.15;26408
+2025-12-01;Outros livres;7.73;64402
+2025-12-01;Pessoal sem consignação;9.16;388304
+2025-12-01;Pessoas;5.12;4435517
+2025-12-01;Pessoas, crédito livre;7.06;2458626
+2025-12-01;Pessoas, direcionado;2.71;1976777
+2025-12-01;Renegociação de dívidas;19.37;85005
+2025-12-01;Rural a taxa de mercado;12.09;229985
+2025-12-01;Rural a taxa regulada;2.72;328363
+2025-12-01;Total geral;4.20;7137252
+2025-12-01;Veículos;5.69;397953
+2026-01-01;Arrendamento;1.05;590
+2026-01-01;BNDES;2.70;95045
+2026-01-01;Cartão de crédito;9.19;712094
+2026-01-01;Cartão parcelado;13.01;88920
+2026-01-01;Cartão rotativo;63.52;84836
+2026-01-01;Cheque especial;16.22;44136
+2026-01-01;Consignado de servidores;2.66;381080
+2026-01-01;Consignado do INSS;1.95;278299
+2026-01-01;Consignado privado;5.67;87519
+2026-01-01;Crédito rural;7.42;568431
+2026-01-01;Demais direcionados;6.28;12529
+2026-01-01;Desconto de cheques;3.52;1532
+2026-01-01;Empresas;2.87;2654220
+2026-01-01;Imobiliário;1.34;1321809
+2026-01-01;Outros bens;8.50;26383
+2026-01-01;Outros livres;8.36;63622
+2026-01-01;Pessoal sem consignação;9.49;395122
+2026-01-01;Pessoas;5.38;4476542
+2026-01-01;Pessoas, crédito livre;7.17;2478728
+2026-01-01;Pessoas, direcionado;3.15;1997705
+2026-01-01;Renegociação de dívidas;19.32;85055
+2026-01-01;Rural a taxa de mercado;13.54;237151
+2026-01-01;Rural a taxa regulada;3.03;331280
+2026-01-01;Total geral;4.44;7130762
+2026-01-01;Veículos;5.69;403296
+2026-02-01;Arrendamento;1.04;591
+2026-02-01;BNDES;2.78;96242
+2026-02-01;Cartão de crédito;9.37;700954
+2026-02-01;Cartão parcelado;12.99;91800
+2026-02-01;Cartão rotativo;60.74;88489
+2026-02-01;Cheque especial;16.09;44555
+2026-02-01;Consignado de servidores;2.70;382193
+2026-02-01;Consignado do INSS;2.07;282503
+2026-02-01;Consignado privado;6.57;92857
+2026-02-01;Crédito rural;7.72;575506
+2026-02-01;Demais direcionados;5.45;12185
+2026-02-01;Desconto de cheques;3.45;1497
+2026-02-01;Empresas;3.07;2656484
+2026-02-01;Imobiliário;1.37;1332870
+2026-02-01;Outros bens;8.79;25263
+2026-02-01;Outros livres;8.78;61198
+2026-02-01;Pessoal sem consignação;10.11;399866
+2026-02-01;Pessoas;5.56;4501299
+2026-02-01;Pessoas, crédito livre;7.42;2484498
+2026-02-01;Pessoas, direcionado;3.27;2016801
+2026-02-01;Renegociação de dívidas;19.62;84603
+2026-02-01;Rural a taxa de mercado;13.99;242190
+2026-02-01;Rural a taxa regulada;3.16;333316
+2026-02-01;Total geral;4.64;7157783
+2026-02-01;Veículos;5.99;408416
+2026-03-01;Arrendamento;1.16;561
+2026-03-01;BNDES;2.67;98184
+2026-03-01;Cartão de crédito;9.05;717746
+2026-03-01;Cartão parcelado;12.62;93519
+2026-03-01;Cartão rotativo;61.02;87107
+2026-03-01;Cheque especial;16.12;45377
+2026-03-01;Consignado de servidores;2.70;384548
+2026-03-01;Consignado do INSS;1.90;283772
+2026-03-01;Consignado privado;6.75;102058
+2026-03-01;Crédito rural;7.16;575781
+2026-03-01;Demais direcionados;5.80;11905
+2026-03-01;Desconto de cheques;3.51;1440
+2026-03-01;Empresas;3.06;2687535
+2026-03-01;Imobiliário;1.36;1349026
+2026-03-01;Outros bens;8.94;25268
+2026-03-01;Outros livres;8.34;62880
+2026-03-01;Pessoal sem consignação;9.73;399198
+2026-03-01;Pessoas;5.39;4553022
+2026-03-01;Pessoas, crédito livre;7.25;2518125
+2026-03-01;Pessoas, direcionado;3.09;2034943
+2026-03-01;Renegociação de dívidas;19.18;83652
+2026-03-01;Rural a taxa de mercado;12.79;241850
+2026-03-01;Rural a taxa regulada;3.08;333931
+2026-03-01;Total geral;4.52;7240557
+2026-03-01;Veículos;6.11;411626
+2026-04-01;Arrendamento;1.95;547
+2026-04-01;BNDES;2.67;98505
+2026-04-01;Cartão de crédito;9.21;723271
+2026-04-01;Cartão parcelado;12.71;94992
+2026-04-01;Cartão rotativo;60.61;90035
+2026-04-01;Cheque especial;15.55;44952
+2026-04-01;Consignado de servidores;2.59;385260
+2026-04-01;Consignado do INSS;1.98;281751
+2026-04-01;Consignado privado;7.45;104230
+2026-04-01;Crédito rural;7.51;574193
+2026-04-01;Demais direcionados;6.19;11511
+2026-04-01;Desconto de cheques;3.49;1423
+2026-04-01;Empresas;3.15;2685397
+2026-04-01;Imobiliário;1.41;1362188
+2026-04-01;Outros bens;9.10;25325
+2026-04-01;Outros livres;8.47;61713
+2026-04-01;Pessoal sem consignação;10.09;400741
+2026-04-01;Pessoas;5.51;4574368
+2026-04-01;Pessoas, crédito livre;7.37;2527970
+2026-04-01;Pessoas, direcionado;3.20;2046446
+2026-04-01;Renegociação de dívidas;18.52;83877
+2026-04-01;Rural a taxa de mercado;13.39;242882
+2026-04-01;Rural a taxa regulada;3.20;331311
+2026-04-01;Total geral;4.64;7259766
+2026-04-01;Veículos;6.24;414881
+2026-05-01;Arrendamento;5.10;527
+2026-05-01;BNDES;2.65;94323
+2026-05-01;Cartão de crédito;9.44;730896
+2026-05-01;Cartão parcelado;12.49;94419
+2026-05-01;Cartão rotativo;63.07;90436
+2026-05-01;Cheque especial;15.92;43816
+2026-05-01;Consignado de servidores;2.62;388663
+2026-05-01;Consignado do INSS;1.88;281196
+2026-05-01;Consignado privado;7.95;109170
+2026-05-01;Crédito rural;7.62;569859
+2026-05-01;Demais direcionados;6.52;11916
+2026-05-01;Desconto de cheques;3.49;1407
+2026-05-01;Empresas;3.25;2708154
+2026-05-01;Imobiliário;1.44;1378100
+2026-05-01;Outros bens;9.36;25372
+2026-05-01;Outros livres;8.53;63112
+2026-05-01;Pessoal sem consignação;10.44;402004
+2026-05-01;Pessoas;5.63;4597168
+2026-05-01;Pessoas, crédito livre;7.56;2542971
+2026-05-01;Pessoas, direcionado;3.23;2054197
+2026-05-01;Renegociação de dívidas;18.58;84364
+2026-05-01;Rural a taxa de mercado;13.45;243105
+2026-05-01;Rural a taxa regulada;3.28;326754
+2026-05-01;Total geral;4.75;7305322
+2026-05-01;Veículos;6.47;412443
+2026-06-01;Arrendamento;5.32;509
+2026-06-01;BNDES;2.62;96707
+2026-06-01;Cartão de crédito;9.11;728526
+2026-06-01;Cartão parcelado;10.47;90997
+2026-06-01;Cartão rotativo;62.65;90505
+2026-06-01;Cheque especial;16.26;44842
+2026-06-01;Consignado de servidores;2.58;390286
+2026-06-01;Consignado do INSS;1.95;281879
+2026-06-01;Consignado privado;8.68;113370
+2026-06-01;Crédito rural;7.48;562807
+2026-06-01;Demais direcionados;5.58;12355
+2026-06-01;Desconto de cheques;3.62;1371
+2026-06-01;Empresas;3.18;2750759
+2026-06-01;Imobiliário;1.25;1395366
+2026-06-01;Outros bens;9.54;25487
+2026-06-01;Outros livres;8.41;64493
+2026-06-01;Pessoal sem consignação;9.89;395330
+2026-06-01;Pessoas;5.43;4602967
+2026-06-01;Pessoas, crédito livre;7.38;2535732
+2026-06-01;Pessoas, direcionado;3.03;2067236
+2026-06-01;Renegociação de dívidas;17.16;84007
+2026-06-01;Rural a taxa de mercado;13.07;241609
+2026-06-01;Rural a taxa regulada;3.28;321198
+2026-06-01;Total geral;4.59;7353727
+2026-06-01;Veículos;6.57;405632
+2026-07-01;Arrendamento;5.55;493
+2026-07-01;BNDES;2.62;95848
+2026-07-01;Cartão de crédito;9.52;735351
+2026-07-01;Cartão parcelado;11.17;87521
+2026-07-01;Cartão rotativo;65.55;91691
+2026-07-01;Cheque especial;16.31;44743
+2026-07-01;Consignado de servidores;2.69;391722
+2026-07-01;Consignado do INSS;2.14;277052
+2026-07-01;Consignado privado;10.00;117814
+2026-07-01;Crédito rural;8.79;558285
+2026-07-01;Demais direcionados;4.06;12740
+2026-07-01;Desconto de cheques;3.56;1345
+2026-07-01;Empresas;3.32;2729062
+2026-07-01;Imobiliário;1.27;1414668
+2026-07-01;Outros bens;11.45;26452
+2026-07-01;Outros livres;8.15;64355
+2026-07-01;Pessoal sem consignação;10.65;398072
+2026-07-01;Pessoas;5.80;4633191
+2026-07-01;Pessoas, crédito livre;7.79;2551651
+2026-07-01;Pessoas, direcionado;3.37;2081540
+2026-07-01;Renegociação de dívidas;17.97;84674
+2026-07-01;Rural a taxa de mercado;15.55;240541
+2026-07-01;Rural a taxa regulada;3.67;317744
+2026-07-01;Total geral;4.88;7362252
+2026-07-01;Veículos;6.63;409577
+2026-08-01;Arrendamento;5.23;480
+2026-08-01;BNDES;3.19;97464
+2026-08-01;Cartão de crédito;9.97;743113
+2026-08-01;Cartão parcelado;11.56;88183
+2026-08-01;Cartão rotativo;66.12;96190
+2026-08-01;Cheque especial;15.51;45336
+2026-08-01;Consignado de servidores;2.72;392490
+2026-08-01;Consignado do INSS;2.22;277789
+2026-08-01;Consignado privado;10.57;122189
+2026-08-01;Crédito rural;9.67;561301
+2026-08-01;Demais direcionados;3.06;12902
+2026-08-01;Desconto de cheques;3.62;1341
+2026-08-01;Empresas;3.36;2732031
+2026-08-01;Imobiliário;1.24;1430924
+2026-08-01;Outros bens;11.72;26508
+2026-08-01;Outros livres;8.25;67072
+2026-08-01;Pessoal sem consignação;11.08;399960
+2026-08-01;Pessoas;6.04;4680486
+2026-08-01;Pessoas, crédito livre;8.04;2577895
+2026-08-01;Pessoas, direcionado;3.60;2102591
+2026-08-01;Renegociação de dívidas;18.70;85110
+2026-08-01;Rural a taxa de mercado;17.62;237697
+2026-08-01;Rural a taxa regulada;3.84;323604
+2026-08-01;Total geral;5.06;7412518
+2026-08-01;Veículos;6.56;416507
+2026-09-01;Arrendamento;4.64;476
+2026-09-01;BNDES;2.87;98648
+2026-09-01;Cartão de crédito;10.06;740674
+2026-09-01;Cartão parcelado;11.57;88938
+2026-09-01;Cartão rotativo;65.63;97864
+2026-09-01;Cheque especial;15.96;46171
+2026-09-01;Consignado de servidores;2.75;393225
+2026-09-01;Consignado do INSS;2.28;280892
+2026-09-01;Consignado privado;10.85;124381
+2026-09-01;Crédito rural;8.64;550873
+2026-09-01;Demais direcionados;3.12;12991
+2026-09-01;Desconto de cheques;3.75;1303
+2026-09-01;Empresas;3.30;2750675
+2026-09-01;Imobiliário;1.43;1443022
+2026-09-01;Outros bens;11.15;27249
+2026-09-01;Outros livres;7.97;68060
+2026-09-01;Pessoal sem consignação;11.11;398148
+2026-09-01;Pessoas;5.99;4688682
+2026-09-01;Pessoas, crédito livre;8.11;2583149
+2026-09-01;Pessoas, direcionado;3.40;2105533
+2026-09-01;Renegociação de dívidas;18.58;85030
+2026-09-01;Rural a taxa de mercado;15.91;225267
+2026-09-01;Rural a taxa regulada;3.61;325605
+2026-09-01;Total geral;5.00;7439357
+2026-09-01;Veículos;6.76;417540
+2026-10-01;Arrendamento;4.70;472
+2026-10-01;BNDES;3.45;100098
+2026-10-01;Cartão de crédito;10.11;738554
+2026-10-01;Cartão parcelado;11.79;88264
+2026-10-01;Cartão rotativo;65.84;97638
+2026-10-01;Cheque especial;16.04;46247
+2026-10-01;Consignado de servidores;2.67;393220
+2026-10-01;Consignado do INSS;2.44;281792
+2026-10-01;Consignado privado;10.90;129649
+2026-10-01;Crédito rural;9.57;550049
+2026-10-01;Demais direcionados;5.95;12634
+2026-10-01;Desconto de cheques;3.77;1259
+2026-10-01;Empresas;3.32;2742022
+2026-10-01;Imobiliário;1.35;1459512
+2026-10-01;Outros bens;11.70;26785
+2026-10-01;Outros livres;8.08;70960
+2026-10-01;Pessoal sem consignação;11.50;398510
+2026-10-01;Pessoas;6.14;4717056
+2026-10-01;Pessoas, crédito livre;8.21;2594763
+2026-10-01;Pessoas, direcionado;3.61;2122293
+2026-10-01;Renegociação de dívidas;19.52;85847
+2026-10-01;Rural a taxa de mercado;17.29;222549
+2026-10-01;Rural a taxa regulada;4.33;327500
+2026-10-01;Total geral;5.10;7459078
+2026-10-01;Veículos;6.63;421468
+2026-11-01;Arrendamento;4.96;451
+2026-11-01;BNDES;3.55;101201
+2026-11-01;Cartão de crédito;10.27;749348
+2026-11-01;Cartão parcelado;12.05;90141
+2026-11-01;Cartão rotativo;65.41;100997
+2026-11-01;Cheque especial;16.90;46537
+2026-11-01;Consignado de servidores;2.74;393406
+2026-11-01;Consignado do INSS;2.36;284102
+2026-11-01;Consignado privado;10.99;133638
+2026-11-01;Crédito rural;10.02;546591
+2026-11-01;Demais direcionados;4.00;12814
+2026-11-01;Desconto de cheques;3.78;1258
+2026-11-01;Empresas;3.35;2759775
+2026-11-01;Imobiliário;1.34;1475985
+2026-11-01;Outros bens;12.01;26994
+2026-11-01;Outros livres;8.28;72871
+2026-11-01;Pessoal sem consignação;11.80;400156
+2026-11-01;Pessoas;6.26;4756827
+2026-11-01;Pessoas, crédito livre;8.36;2620236
+2026-11-01;Pessoas, direcionado;3.69;2136591
+2026-11-01;Renegociação de dívidas;19.95;86121
+2026-11-01;Rural a taxa de mercado;17.77;220109
+2026-11-01;Rural a taxa regulada;4.80;326482
+2026-11-01;Total geral;5.19;7516601
+2026-11-01;Veículos;6.67;425354

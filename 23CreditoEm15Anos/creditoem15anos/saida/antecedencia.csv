@@ -1,0 +1,52 @@
+periodo;nome;meses de antecedencia;correlacao;pares
+primeira metade;Arrendamento;-12;0.40;76
+primeira metade;BNDES;5;0.62;83
+primeira metade;Cartão de crédito;4;0.78;84
+primeira metade;Cheque especial;-1;0.62;87
+primeira metade;Consignado de servidores;-12;0.62;76
+primeira metade;Consignado do INSS;-12;0.50;76
+primeira metade;Consignado privado;2;0.59;86
+primeira metade;Demais direcionados;12;0.14;76
+primeira metade;Desconto de cheques;9;0.68;79
+primeira metade;Imobiliário;11;0.37;77
+primeira metade;Outros bens;5;0.76;83
+primeira metade;Outros livres;12;0.49;76
+primeira metade;Pessoal sem consignação;0;0.75;88
+primeira metade;Renegociação de dívidas;-12;0.68;76
+primeira metade;Rural a taxa de mercado;-12;0.45;76
+primeira metade;Rural a taxa regulada;-4;0.38;84
+primeira metade;Veículos;-6;0.78;82
+segunda metade;Arrendamento;12;0.16;77
+segunda metade;BNDES;-3;0.60;86
+segunda metade;Cartão de crédito;-2;0.68;87
+segunda metade;Cheque especial;-1;0.80;88
+segunda metade;Consignado de servidores;-11;0.33;78
+segunda metade;Consignado do INSS;7;0.12;82
+segunda metade;Consignado privado;-12;0.41;77
+segunda metade;Demais direcionados;-2;0.39;87
+segunda metade;Desconto de cheques;-3;0.44;86
+segunda metade;Imobiliário;1;0.34;88
+segunda metade;Outros bens;-2;0.91;87
+segunda metade;Outros livres;-2;0.42;87
+segunda metade;Pessoal sem consignação;0;0.94;89
+segunda metade;Renegociação de dívidas;6;0.52;83
+segunda metade;Rural a taxa de mercado;0;0.48;89
+segunda metade;Rural a taxa regulada;-1;0.57;88
+segunda metade;Veículos;-1;0.84;88
+tudo;Arrendamento;-12;0.21;165
+tudo;BNDES;1;0.61;176
+tudo;Cartão de crédito;0;0.68;177
+tudo;Cheque especial;-1;0.68;176
+tudo;Consignado de servidores;-12;0.46;165
+tudo;Consignado do INSS;0;-0.05;177
+tudo;Consignado privado;-12;0.32;165
+tudo;Demais direcionados;0;0.26;177
+tudo;Desconto de cheques;-2;0.42;175
+tudo;Imobiliário;1;0.36;176
+tudo;Outros bens;0;0.73;177
+tudo;Outros livres;5;0.29;172
+tudo;Pessoal sem consignação;0;0.84;177
+tudo;Renegociação de dívidas;4;0.30;173
+tudo;Rural a taxa de mercado;2;0.43;175
+tudo;Rural a taxa regulada;-3;0.45;174
+tudo;Veículos;-3;0.78;174
