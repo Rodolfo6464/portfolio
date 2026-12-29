@@ -1,0 +1,91 @@
+grupo;mes;viva;baixo;alto;tipo
+Alimentação e hospedagem;12;81.6621;81.2656;82.0605;MEI
+Alimentação e hospedagem;24;72.001;71.528;72.4771;MEI
+Alimentação e hospedagem;36;55.7741;55.2282;56.3254;MEI
+Alimentação e hospedagem;48;46.7666;46.2029;47.3372;MEI
+Alimentação e hospedagem;60;38.937;38.3664;39.5161;MEI
+Beleza e serviços pessoais;12;86.4242;86.0443;86.8058;MEI
+Beleza e serviços pessoais;24;79.0256;78.5607;79.4933;MEI
+Beleza e serviços pessoais;36;67.3947;66.8361;67.9581;MEI
+Beleza e serviços pessoais;48;59.6273;59.0252;60.2355;MEI
+Beleza e serviços pessoais;60;52.6774;52.0433;53.3194;MEI
+Comércio;12;83.6446;83.4214;83.8684;MEI
+Comércio;24;74.4397;74.171;74.7094;MEI
+Comércio;36;61.7853;61.4766;62.0955;MEI
+Comércio;48;53.1442;52.8194;53.4709;MEI
+Comércio;60;45.4133;45.0792;45.7498;MEI
+Construção;12;80.5158;80.0013;81.0335;MEI
+Construção;24;72.3971;71.8006;72.9986;MEI
+Construção;36;57.5175;56.826;58.2175;MEI
+Construção;48;48.8782;48.1569;49.6103;MEI
+Construção;60;41.9871;41.2468;42.7406;MEI
+Educação e saúde;12;77.1299;76.5682;77.6957;MEI
+Educação e saúde;24;65.4541;64.7873;66.1277;MEI
+Educação e saúde;36;52.8349;52.0881;53.5925;MEI
+Educação e saúde;48;44.3353;43.5489;45.1358;MEI
+Educação e saúde;60;37.7637;36.9417;38.6041;MEI
+Indústria;12;84.1231;83.7096;84.5386;MEI
+Indústria;24;75.5673;75.0682;76.0698;MEI
+Indústria;36;63.3391;62.7588;63.9248;MEI
+Indústria;48;54.8276;54.2118;55.4505;MEI
+Indústria;60;47.3135;46.6738;47.962;MEI
+Outros;12;82.3889;81.6126;83.1725;MEI
+Outros;24;73.6839;72.7602;74.6192;MEI
+Outros;36;59.889;58.8135;60.9841;MEI
+Outros;48;50.8567;49.7224;52.0168;MEI
+Outros;60;43.6828;42.5112;44.8866;MEI
+Serviços a empresas;12;78.8994;78.5331;79.2673;MEI
+Serviços a empresas;24;68.318;67.8849;68.7539;MEI
+Serviços a empresas;36;54.571;54.0816;55.0647;MEI
+Serviços a empresas;48;46.5142;46.0042;47.0299;MEI
+Serviços a empresas;60;39.7637;39.2386;40.2958;MEI
+Transporte e entregas;12;76.3698;75.8987;76.8438;MEI
+Transporte e entregas;24;66.9878;66.4373;67.5428;MEI
+Transporte e entregas;36;53.4468;52.8164;54.0846;MEI
+Transporte e entregas;48;46.4074;45.7487;47.0757;MEI
+Transporte e entregas;60;39.8285;39.1431;40.5258;MEI
+Alimentação e hospedagem;12;94.0613;93.4995;94.6265;Demais empresas
+Alimentação e hospedagem;24;86.9046;86.0819;87.7351;Demais empresas
+Alimentação e hospedagem;36;78.4925;77.4584;79.5404;Demais empresas
+Alimentação e hospedagem;48;70.4251;69.2385;71.632;Demais empresas
+Alimentação e hospedagem;60;61.5769;60.26;62.9225;Demais empresas
+Beleza e serviços pessoais;12;95.6819;94.8612;96.5096;Demais empresas
+Beleza e serviços pessoais;24;91.1536;89.9815;92.3409;Demais empresas
+Beleza e serviços pessoais;36;85.0348;83.5153;86.5819;Demais empresas
+Beleza e serviços pessoais;48;79.2108;77.4333;81.0291;Demais empresas
+Beleza e serviços pessoais;60;73.5278;71.5381;75.5728;Demais empresas
+Comércio;12;94.5902;94.3389;94.8422;Demais empresas
+Comércio;24;88.6543;88.2932;89.0169;Demais empresas
+Comércio;36;81.2342;80.7752;81.6959;Demais empresas
+Comércio;48;73.7595;73.2247;74.2982;Demais empresas
+Comércio;60;66.3428;65.7464;66.9445;Demais empresas
+Construção;12;96.0695;95.6228;96.5182;Demais empresas
+Construção;24;90.5288;89.8339;91.2291;Demais empresas
+Construção;36;85.0576;84.1828;85.9416;Demais empresas
+Construção;48;79.0185;77.9821;80.0687;Demais empresas
+Construção;60;73.1448;71.9745;74.3341;Demais empresas
+Educação e saúde;12;94.6607;94.2837;95.0393;Demais empresas
+Educação e saúde;24;88.6786;88.1211;89.2396;Demais empresas
+Educação e saúde;36;83.0092;82.3127;83.7115;Demais empresas
+Educação e saúde;48;77.9082;77.0959;78.7291;Demais empresas
+Educação e saúde;60;73.2437;72.3207;74.1785;Demais empresas
+Indústria;12;96.1605;95.6946;96.6287;Demais empresas
+Indústria;24;91.3193;90.6184;92.0257;Demais empresas
+Indústria;36;86.0414;85.1549;86.9371;Demais empresas
+Indústria;48;80.1139;79.0599;81.1819;Demais empresas
+Indústria;60;73.8843;72.6817;75.1069;Demais empresas
+Outros;12;93.892;93.0761;94.7149;Demais empresas
+Outros;24;87.3972;86.2274;88.5829;Demais empresas
+Outros;36;79.5473;78.0659;81.0568;Demais empresas
+Outros;48;72.5576;70.8568;74.2992;Demais empresas
+Outros;60;65.7986;63.9089;67.7442;Demais empresas
+Serviços a empresas;12;94.4887;94.2153;94.763;Demais empresas
+Serviços a empresas;24;88.4326;88.0315;88.8354;Demais empresas
+Serviços a empresas;36;82.6294;82.1316;83.1303;Demais empresas
+Serviços a empresas;48;77.2769;76.6999;77.8584;Demais empresas
+Serviços a empresas;60;71.9004;71.248;72.5587;Demais empresas
+Transporte e entregas;12;95.8525;95.0301;96.682;Demais empresas
+Transporte e entregas;24;91.0802;89.8703;92.3064;Demais empresas
+Transporte e entregas;36;84.7767;83.2064;86.3766;Demais empresas
+Transporte e entregas;48;79.2509;77.4309;81.1137;Demais empresas
+Transporte e entregas;60;73.7484;71.7132;75.8414;Demais empresas

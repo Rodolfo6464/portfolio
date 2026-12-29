@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quanto tempo vive uma empresa · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Quanto tempo vive uma empresa</h1>
+<p class="lede">Quanto tempo as empresas abertas no Rio Grande do Norte desde 2015 continuam de pé, contando também as que ainda estão abertas. Usa o cadastro de CNPJ da Receita Federal.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo":"Quanto tempo vive uma empresa","resumo":"Quanto tempo as empresas abertas no Rio Grande do Norte desde 2015 continuam de pé, contando também as que ainda estão abertas. Usa o cadastro de CNPJ da Receita Federal.","kpis":[["4,1 anos","é o tempo em que metade dos MEIs já fechou"],["44%","dos MEIs seguem abertos aos 5 anos"],["68%","das microempresas seguem abertas aos 5 anos"],["466 mil","empresas do RN abertas desde 2015"]],"graficos":[{"tipo":"linhas","titulo":"Metade dos MEIs do RN fecha em cerca de 4,1 anos; nas microempresas, leva o dobro: 8,2","sub":"Parte das empresas ainda aberta conforme o tempo desde a abertura. Conta como fechada a baixada e a declarada inapta.","legenda":[["MEI","#7A1F2B"],["microempresa","#C98A93"],["pequeno porte","#B8C2CC"]],"rotulos":["abertura","6 meses","1 ano","1,5 anos","2 anos","2,5 anos","3 anos","3,5 anos","4 anos","4,5 anos","5 anos","5,5 anos","6 anos","6,5 anos","7 anos","7,5 anos","8 anos","8,5 anos","9 anos","9,5 anos","10 anos"],"ymin":0,"ymax":100,"passo":25,"fmt":{"c":0,"suf":"%"},"series":[{"cor":"#7A1F2B","v":[100,88.0673,81.7062,77.1241,72.429,65.3727,59.1526,54.5887,50.793,47.1733,43.5234,40.0811,36.602,33.8256,31.5885,29.528,27.5239,25.5257,23.5932,21.7881,20.1306]},{"cor":"#C98A93","v":[100,97.6042,94.57,91.615,88.457,84.9269,81.5243,78.0299,74.807,71.4061,68.0809,64.6152,61.1456,58.2749,55.696,53.1561,50.8413,48.4803,46.0913,43.8938,41.6931]},{"cor":"#B8C2CC","v":[100,97.5694,95.0841,92.4468,89.5731,86.2747,83.383,79.9891,77.1642,73.9357,71.1571,68.54,66.0312,63.3038,60.9861,58.7406,56.6987,54.8461,52.49,50.7898,48.359]}],"dicas":["<b>abertura<\/b>MEI: 100,0%<br>microempresa: 100,0%<br>pequeno porte: 100,0%","<b>6 meses<\/b>MEI: 88,1%<br>microempresa: 97,6%<br>pequeno porte: 97,6%","<b>1 ano<\/b>MEI: 81,7%<br>microempresa: 94,6%<br>pequeno porte: 95,1%","<b>1,5 anos<\/b>MEI: 77,1%<br>microempresa: 91,6%<br>pequeno porte: 92,4%","<b>2 anos<\/b>MEI: 72,4%<br>microempresa: 88,5%<br>pequeno porte: 89,6%","<b>2,5 anos<\/b>MEI: 65,4%<br>microempresa: 84,9%<br>pequeno porte: 86,3%","<b>3 anos<\/b>MEI: 59,2%<br>microempresa: 81,5%<br>pequeno porte: 83,4%","<b>3,5 anos<\/b>MEI: 54,6%<br>microempresa: 78,0%<br>pequeno porte: 80,0%","<b>4 anos<\/b>MEI: 50,8%<br>microempresa: 74,8%<br>pequeno porte: 77,2%","<b>4,5 anos<\/b>MEI: 47,2%<br>microempresa: 71,4%<br>pequeno porte: 73,9%","<b>5 anos<\/b>MEI: 43,5%<br>microempresa: 68,1%<br>pequeno porte: 71,2%","<b>5,5 anos<\/b>MEI: 40,1%<br>microempresa: 64,6%<br>pequeno porte: 68,5%","<b>6 anos<\/b>MEI: 36,6%<br>microempresa: 61,1%<br>pequeno porte: 66,0%","<b>6,5 anos<\/b>MEI: 33,8%<br>microempresa: 58,3%<br>pequeno porte: 63,3%","<b>7 anos<\/b>MEI: 31,6%<br>microempresa: 55,7%<br>pequeno porte: 61,0%","<b>7,5 anos<\/b>MEI: 29,5%<br>microempresa: 53,2%<br>pequeno porte: 58,7%","<b>8 anos<\/b>MEI: 27,5%<br>microempresa: 50,8%<br>pequeno porte: 56,7%","<b>8,5 anos<\/b>MEI: 25,5%<br>microempresa: 48,5%<br>pequeno porte: 54,8%","<b>9 anos<\/b>MEI: 23,6%<br>microempresa: 46,1%<br>pequeno porte: 52,5%","<b>9,5 anos<\/b>MEI: 21,8%<br>microempresa: 43,9%<br>pequeno porte: 50,8%","<b>10 anos<\/b>MEI: 20,1%<br>microempresa: 41,7%<br>pequeno porte: 48,4%"]},{"tipo":"barras","titulo":"Com os mesmos dados, a sobrevivência do MEI em 5 anos vai de 54% a 42%, conforme o que se chama de fechar","sub":"MEIs do RN abertos de 2021 a 2025, vistos em 31/12/2025: parte ainda aberta aos 5 anos.","linhas":[{"rotulo":"Só a baixa conta como fechamento","valor":"53,7%","v":53.6953,"cor":"#B8C2CC","dica":"<b>Só a baixa conta como fechamento<\/b>53,7% aos 5 anos<br>173.137 empresas"},{"rotulo":"Tirando as inaptas da conta","valor":"48,2%","v":48.1513,"cor":"#B8C2CC","dica":"<b>Tirando as inaptas da conta<\/b>48,2% aos 5 anos<br>163.567 empresas"},{"rotulo":"Recorte do Sebrae refeito aqui","valor":"44,5%","v":44.5208,"cor":"#B8C2CC","dica":"<b>Recorte do Sebrae refeito aqui<\/b>44,5% aos 5 anos<br>153.375 empresas"},{"rotulo":"Sebrae, publicado","valor":"43,6%","v":43.6,"cor":"#C98A93","dica":"<b>Sebrae, publicado<\/b>43,6% aos 5 anos<br>152.330 empresas"},{"rotulo":"Inapta também conta como fechada","valor":"41,9%","v":41.8846,"cor":"#7A1F2B","dica":"<b>Inapta também conta como fechada<\/b>41,9% aos 5 anos<br>173.137 empresas"}]},{"tipo":"linhas","titulo":"O fechamento no primeiro ano quase dobrou: de 13% dos MEIs abertos em 2019 para 25% dos abertos em 2025","sub":"Parte que fecha antes de completar um ano, por ano de abertura.","legenda":[["MEI","#7A1F2B"],["demais empresas","#C98A93"]],"rotulos":["2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"ymin":0,"ymax":30,"passo":10,"fmt":{"c":0,"suf":"%"},"series":[{"cor":"#7A1F2B","v":[13.6393,14.1567,14.53,15.8784,13.2478,13.3408,15.5005,18.7916,20.4903,23.112,25.0045]},{"cor":"#C98A93","v":[2.8878,3.738,3.6982,3.3186,4.067,4.0118,5.1259,5.9153,5.9386,6.5893,7.3873]}],"dicas":["<b>Abertas em 2015<\/b>MEI: 13,6%<br>demais empresas: 2,9%","<b>Abertas em 2016<\/b>MEI: 14,2%<br>demais empresas: 3,7%","<b>Abertas em 2017<\/b>MEI: 14,5%<br>demais empresas: 3,7%","<b>Abertas em 2018<\/b>MEI: 15,9%<br>demais empresas: 3,3%","<b>Abertas em 2019<\/b>MEI: 13,2%<br>demais empresas: 4,1%","<b>Abertas em 2020<\/b>MEI: 13,3%<br>demais empresas: 4,0%","<b>Abertas em 2021<\/b>MEI: 15,5%<br>demais empresas: 5,1%","<b>Abertas em 2022<\/b>MEI: 18,8%<br>demais empresas: 5,9%","<b>Abertas em 2023<\/b>MEI: 20,5%<br>demais empresas: 5,9%","<b>Abertas em 2024<\/b>MEI: 23,1%<br>demais empresas: 6,6%","<b>Abertas em 2025<\/b>MEI: 25,0%<br>demais empresas: 7,4%"]},{"tipo":"barras","titulo":"Beleza e serviços pessoais é o setor em que o MEI mais dura; educação e saúde, o que menos dura","sub":"Parte dos MEIs ainda aberta aos 5 anos, por setor.","linhas":[{"rotulo":"Beleza e serviços pessoais","valor":"53%","v":52.6774,"cor":"#7A1F2B","dica":"<b>Beleza e serviços pessoais<\/b>52,7% aos 5 anos<br>margem: de 52,0% a 53,3%<br>demais empresas do setor: 73,5%"},{"rotulo":"Indústria","valor":"47%","v":47.3135,"cor":"#B8C2CC","dica":"<b>Indústria<\/b>47,3% aos 5 anos<br>margem: de 46,7% a 48,0%<br>demais empresas do setor: 73,9%"},{"rotulo":"Comércio","valor":"45%","v":45.4133,"cor":"#B8C2CC","dica":"<b>Comércio<\/b>45,4% aos 5 anos<br>margem: de 45,1% a 45,7%<br>demais empresas do setor: 66,3%"},{"rotulo":"Construção","valor":"42%","v":41.9871,"cor":"#B8C2CC","dica":"<b>Construção<\/b>42,0% aos 5 anos<br>margem: de 41,2% a 42,7%<br>demais empresas do setor: 73,1%"},{"rotulo":"Transporte e entregas","valor":"40%","v":39.8285,"cor":"#B8C2CC","dica":"<b>Transporte e entregas<\/b>39,8% aos 5 anos<br>margem: de 39,1% a 40,5%<br>demais empresas do setor: 73,7%"},{"rotulo":"Serviços a empresas","valor":"40%","v":39.7637,"cor":"#B8C2CC","dica":"<b>Serviços a empresas<\/b>39,8% aos 5 anos<br>margem: de 39,2% a 40,3%<br>demais empresas do setor: 71,9%"},{"rotulo":"Alimentação e hospedagem","valor":"39%","v":38.937,"cor":"#B8C2CC","dica":"<b>Alimentação e hospedagem<\/b>38,9% aos 5 anos<br>margem: de 38,4% a 39,5%<br>demais empresas do setor: 61,6%"},{"rotulo":"Educação e saúde","valor":"38%","v":37.7637,"cor":"#7A1F2B","dica":"<b>Educação e saúde<\/b>37,8% aos 5 anos<br>margem: de 36,9% a 38,6%<br>demais empresas do setor: 73,2%"}]}],"perguntas":[["Por que não tirar a média de quem fechou?","Porque ela só olha quem já morreu. Os MEIs que fecharam duraram em média 2,6 anos, mas 47% ainda estão abertos e ficariam de fora. A análise de sobrevivência usa também o tempo de quem está aberto."],["O que é inapta?","É a empresa que passou anos sem entregar declaração e a Receita marcou. Muitas pararam de funcionar sem dar baixa. A data é a da marcação, então a parada real foi antes, e a queda da curva depois do segundo ano aparece com atraso."],["Por que a conta não é igual à do Sebrae?","O estudo do Sebrae usa só empresas ativas ou baixadas e o porte de hoje. Refeito assim, o resultado fica a menos de um ponto do publicado, 44,5% contra 43,6%. Aqui entram as inaptas, e o MEI é quem nasceu MEI, mesmo que depois tenha crescido."],["Por que mais gente fecha no primeiro ano?","O cadastro não diz. Pode ser negócio que não deu certo, emprego com carteira que apareceu ou MEI aberto só para um contrato. O dado mostra a mudança, não a causa."],["Fechar é fracassar?","Não necessariamente. Quem fecha pode ter arrumado emprego, mudado de ramo ou aberto outro CNPJ."],["E a baixa em massa de 2018?","A Receita baixou milhares de MEIs de uma vez. Sem eles, a sobrevivência em 5 anos passa de 43,5% para 43,6%: não muda a conclusão."],["Quais são os limites?","Vale para o CNPJ, não para a loja: há empresa aberta no papel que não funciona. O porte é o de hoje, menos o do MEI. O cadastro é uma foto de dezembro de 2026, com o estado atual de cada empresa."]],"passos":[["Separar o RN","501 mil matrizes abertas desde 2015, tiradas de 75 milhões de estabelecimentos. Ficam 466 mil sem associações, igrejas, condomínios e órgãos públicos."],["Tirar a identificação","Sem nome e sem CNPJ; só um número de ordem."],["Definir o fechamento","Duas regras: só a baixa, ou a baixa e a inapta."],["Estimar a curva","Kaplan-Meier, que aproveita o tempo de quem ainda está aberto."],["Comparar com o publicado","O recorte do Sebrae refeito com os mesmos dados."]],"conferencia":[["Contra o Sebrae","44,5% contra 43,6% publicados, com 153.375 contra 152.330 empresas"],["Curvas refeitas em Python, sem pacote","960 pontos, todos iguais até a terceira casa"],["Vida plantada em dados simulados","mediana de 60 meses recuperada com mais de 60% ainda abertas"],["Conta feita no papel","quatro empresas, mesmo resultado"]],"arquivos":[["analise.R","Curvas, medianas e comparações","R"],["conferir.py","Refaz as curvas em outra linguagem","Python"],["preparar.py","Recorta o cadastro da Receita","Python"],["dados/empresas.csv.gz","501 mil empresas, sem identificação","R"],["saida/","Resultados","Excel"],["tests/","Testes","testthat"]],"rodar":"Na pasta quantoviveumaempresa, no R: <code>install.packages(c(\"data.table\", \"jsonlite\", \"testthat\", \"survival\"))<\/code>. Depois <code>Rscript analise.R<\/code> (15 segundos) e <code>Rscript gerarpagina.R<\/code>. <code>Rscript tests/rodar.R<\/code> roda os testes.","fonte":"Fonte: Receita Federal, <a href=\"https://arquivos.receitafederal.gov.br/\">cadastro de CNPJ<\/a>, dezembro de 2026. Comparação: <a href=\"https://datasebrae.com.br/wp-content/uploads/2026/03/Relatorio-tecnico-Sobrevivencia-das-empresas-mercantis-brasileiras-2021-2025.pdf\">Sebrae, Sobrevivência das empresas mercantis brasileiras 2021 a 2025<\/a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
