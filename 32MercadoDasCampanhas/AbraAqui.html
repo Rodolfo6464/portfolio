@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O mercado das campanhas · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>O mercado das campanhas</h1>
+<p class="lede">Quem vende para as campanhas eleitorais. São R$ 6,3 bilhões gastos em 5.569 cidades em 2024, cruzados em PostgreSQL com a data de abertura das 163 mil empresas que receberam.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "O mercado das campanhas", "resumo": "Quem vende para as campanhas eleitorais. São R$ 6,3 bilhões gastos em 5.569 cidades em 2024, cruzados em PostgreSQL com a data de abertura das 163 mil empresas que receberam.", "kpis": [["94%", "do anúncio em rede social vai para o Facebook e dois meios de pagamento"], ["54%", "das cidades têm rivais à prefeitura na mesma gráfica"], ["R$ 346 mi", "foram para empresas com menos de um ano"], ["R$ 143 mi", "gastos no RN; 94% do que foi para empresas ficou no estado"]], "graficos": [{"tipo": "barras", "titulo": "No país, só o anúncio em rede social é concentrado: dez empresas levam 95%", "sub": "Parte das dez maiores empresas em cada mercado das campanhas de 2024.", "linhas": [{"rotulo": "Anúncio em rede social", "valor": "95%", "v": 95.0, "cor": "#7A1F2B", "dica": "<b>Anúncio em rede social</b>R$ 315 mi em 3.067 empresas<br>maior empresa: 63,2%<br>índice de concentração: 4.589"}, {"rotulo": "Pesquisa eleitoral", "valor": "31%", "v": 31.0, "cor": "#B8C2CC", "dica": "<b>Pesquisa eleitoral</b>R$ 42 mi em 500 empresas<br>maior empresa: 5,8%<br>índice de concentração: 143"}, {"rotulo": "Pessoal e militância", "valor": "26%", "v": 25.9, "cor": "#B8C2CC", "dica": "<b>Pessoal e militância</b>R$ 48 mi em 3.818 empresas<br>maior empresa: 5,3%<br>índice de concentração: 112"}, {"rotulo": "Contabilidade", "valor": "7%", "v": 7.0, "cor": "#B8C2CC", "dica": "<b>Contabilidade</b>R$ 188 mi em 3.445 empresas<br>maior empresa: 1,7%<br>índice de concentração: 15"}, {"rotulo": "Produção e comunicação", "valor": "6%", "v": 6.5, "cor": "#B8C2CC", "dica": "<b>Produção e comunicação</b>R$ 481 mi em 27.134 empresas<br>maior empresa: 1,0%<br>índice de concentração: 13"}, {"rotulo": "Advocacia", "valor": "6%", "v": 5.9, "cor": "#B8C2CC", "dica": "<b>Advocacia</b>R$ 263 mi em 4.062 empresas<br>maior empresa: 1,0%<br>índice de concentração: 14"}, {"rotulo": "Gráfica e adesivos", "valor": "4%", "v": 4.4, "cor": "#B8C2CC", "dica": "<b>Gráfica e adesivos</b>R$ 1.675 mi em 39.702 empresas<br>maior empresa: 0,7%<br>índice de concentração: 5"}, {"rotulo": "Carro e combustível", "valor": "2%", "v": 2.4, "cor": "#B8C2CC", "dica": "<b>Carro e combustível</b>R$ 279 mi em 29.631 empresas<br>maior empresa: 0,4%<br>índice de concentração: 3"}]}, {"tipo": "barras", "titulo": "Na cidade é o contrário: na contabilidade, a maior empresa fica com 71% do gasto", "sub": "Parte da maior empresa no que os candidatos da cidade gastaram. Cidade do meio, entre as que têm dez ou mais candidatos comprando naquele mercado.", "linhas": [{"rotulo": "Contabilidade", "valor": "71%", "v": 70.7, "cor": "#7A1F2B", "dica": "<b>Contabilidade</b>1.287 cidades<br>empresas na cidade do meio: 2<br>uma empresa com mais da metade: 84% das cidades"}, {"rotulo": "Advocacia", "valor": "67%", "v": 67.4, "cor": "#B8C2CC", "dica": "<b>Advocacia</b>778 cidades<br>empresas na cidade do meio: 2<br>uma empresa com mais da metade: 76% das cidades"}, {"rotulo": "Carro e combustível", "valor": "43%", "v": 43.0, "cor": "#B8C2CC", "dica": "<b>Carro e combustível</b>1.537 cidades<br>empresas na cidade do meio: 8<br>uma empresa com mais da metade: 38% das cidades"}, {"rotulo": "Gráfica e adesivos", "valor": "41%", "v": 40.6, "cor": "#B8C2CC", "dica": "<b>Gráfica e adesivos</b>5.045 cidades<br>empresas na cidade do meio: 12<br>uma empresa com mais da metade: 32% das cidades"}, {"rotulo": "Produção e comunicação", "valor": "40%", "v": 40.0, "cor": "#B8C2CC", "dica": "<b>Produção e comunicação</b>1.942 cidades<br>empresas na cidade do meio: 12<br>uma empresa com mais da metade: 31% das cidades"}]}, {"tipo": "barras", "titulo": "Em 54% das cidades, rivais na disputa pela prefeitura usaram a mesma gráfica; o mesmo advogado, em 4,5%", "sub": "Cidades em que dois ou mais candidatos a prefeito compraram da mesma empresa, entre as que têm ao menos dois comprando naquele mercado.", "linhas": [{"rotulo": "Gráfica e adesivos", "valor": "54%", "v": 54.2, "cor": "#7A1F2B", "dica": "<b>Gráfica e adesivos</b>2.850 de 5.256 cidades"}, {"rotulo": "Carro e combustível", "valor": "41%", "v": 40.8, "cor": "#B8C2CC", "dica": "<b>Carro e combustível</b>1.045 de 2.563 cidades"}, {"rotulo": "Contabilidade", "valor": "27%", "v": 26.6, "cor": "#B8C2CC", "dica": "<b>Contabilidade</b>546 de 2.052 cidades"}, {"rotulo": "Produção e comunicação", "valor": "27%", "v": 26.6, "cor": "#B8C2CC", "dica": "<b>Produção e comunicação</b>812 de 3.047 cidades"}, {"rotulo": "Advocacia", "valor": "4%", "v": 4.5, "cor": "#B8C2CC", "dica": "<b>Advocacia</b>74 de 1.655 cidades"}]}, {"tipo": "colunas", "titulo": "Agosto de 2024, mês em que a campanha começou, teve 2,5 vezes mais empresas abertas que a média do semestre", "sub": "Mês de abertura das empresas que venderam para campanhas em 2024. A propaganda foi liberada em 16 de agosto.", "rotulos": ["jan 23", "fev 23", "mar 23", "abr 23", "mai 23", "jun 23", "jul 23", "ago 23", "set 23", "out 23", "nov 23", "dez 23", "jan 24", "fev 24", "mar 24", "abr 24", "mai 24", "jun 24", "jul 24", "ago 24", "set 24"], "girar": true, "max": 3500, "grade": [0, 1000, 2000, 3000], "fmt": {}, "series": [{"cor": "#B8C2CC", "cores": ["#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#B8C2CC", "#7A1F2B", "#B8C2CC"], "v": [1188.0, 1069.0, 1186.0, 940.0, 1112.0, 1042.0, 1058.0, 1226.0, 1075.0, 1114.0, 937.0, 818.0, 1340.0, 1200.0, 1203.0, 1358.0, 1252.0, 1199.0, 1663.0, 3199.0, 1206.0]}], "dicas": ["<b>jan 23</b>1.188 empresas", "<b>fev 23</b>1.069 empresas", "<b>mar 23</b>1.186 empresas", "<b>abr 23</b>940 empresas", "<b>mai 23</b>1.112 empresas", "<b>jun 23</b>1.042 empresas", "<b>jul 23</b>1.058 empresas", "<b>ago 23</b>1.226 empresas", "<b>set 23</b>1.075 empresas", "<b>out 23</b>1.114 empresas", "<b>nov 23</b>937 empresas", "<b>dez 23</b>818 empresas", "<b>jan 24</b>1.340 empresas", "<b>fev 24</b>1.200 empresas", "<b>mar 24</b>1.203 empresas", "<b>abr 24</b>1.358 empresas", "<b>mai 24</b>1.252 empresas", "<b>jun 24</b>1.199 empresas", "<b>jul 24</b>1.663 empresas", "<b>ago 24</b>3.199 empresas", "<b>set 24</b>1.206 empresas"]}, {"tipo": "barras", "titulo": "Empresas com menos de um ano receberam R$ 346 milhões, 9% do total", "sub": "Parte do gasto de cada mercado que foi para empresa aberta havia menos de um ano no mês da venda. Sem Facebook, Dlocal e Adyen.", "linhas": [{"rotulo": "Outros", "valor": "15%", "v": 15.059999999999999, "cor": "#7A1F2B", "dica": "<b>Outros</b>15,1% do gasto"}, {"rotulo": "Anúncio em rede social", "valor": "13%", "v": 13.14, "cor": "#B8C2CC", "dica": "<b>Anúncio em rede social</b>13,1% do gasto"}, {"rotulo": "Produção e comunicação", "valor": "10%", "v": 10.43, "cor": "#B8C2CC", "dica": "<b>Produção e comunicação</b>10,4% do gasto"}, {"rotulo": "Pessoal e militância", "valor": "10%", "v": 10.32, "cor": "#B8C2CC", "dica": "<b>Pessoal e militância</b>10,3% do gasto"}, {"rotulo": "Advocacia", "valor": "9%", "v": 8.55, "cor": "#B8C2CC", "dica": "<b>Advocacia</b>8,6% do gasto"}, {"rotulo": "Gráfica e adesivos", "valor": "6%", "v": 6.03, "cor": "#B8C2CC", "dica": "<b>Gráfica e adesivos</b>6,0% do gasto"}, {"rotulo": "Contabilidade", "valor": "6%", "v": 5.8100000000000005, "cor": "#B8C2CC", "dica": "<b>Contabilidade</b>5,8% do gasto"}, {"rotulo": "Pesquisa eleitoral", "valor": "4%", "v": 3.73, "cor": "#B8C2CC", "dica": "<b>Pesquisa eleitoral</b>3,7% do gasto"}, {"rotulo": "Carro e combustível", "valor": "3%", "v": 3.08, "cor": "#B8C2CC", "dica": "<b>Carro e combustível</b>3,1% do gasto"}]}], "perguntas": [["Usar a mesma gráfica que o rival é irregular?", "Não. Em cidade pequena pode haver uma gráfica só. O número mostra como o mercado é, não aponta problema. Advogado quase nunca se repete; uma explicação provável é o conflito de interesse."], ["Empresa nova é sinal de fraude?", "Também não. Campanha é um trabalho que dura dois meses, e é comum abrir empresa para isso. O dado serve para escolher o que olhar primeiro, não para acusar."], ["Quem são Dlocal e Adyen?", "Empresas que processam pagamento. Elas aparecem como quem recebeu, mas o anúncio foi comprado em alguma plataforma que o arquivo não diz qual é. Sozinho, o Facebook tem 63%."], ["Aparece nome de candidato ou de empresa?", "Não. Candidatos, partidos, cidades e empresas viraram números, fora essas três plataformas. Pessoas físicas entram só como soma."], ["Por que não bate com os R$ 6,6 bilhões da imprensa?", "Tirei doações entre candidatos, que não são compra, e este arquivo não inclui o gasto feito pelos partidos."], ["Quais são os limites?", "A data da despesa é a declarada, e uso o meio do mês para calcular a idade da empresa. Os R$ 1,6 milhões em vendas mais de um mês antes da abertura podem ser erro de data. Filiais contam como empresas separadas. Candidatos substituídos podem contar como rivais."]], "passos": [["Ler as contas", "4,5 milhões de linhas do TSE, de todas as cidades."], ["Ligar à Receita", "Data de abertura das empresas, buscada entre 74,8 milhões de estabelecimentos do cadastro de dezembro de 2026."], ["Tirar os nomes", "Antes de carregar no banco, tudo vira número."], ["Reunir 9 mercados", "Expressões regulares juntam os tipos de despesa do TSE."], ["Medir no país e na cidade", "Funções de janela calculam parte das maiores, índice de concentração e rivais em comum."]], "conferencia": [["Facebook contra a imprensa", "R$ 199 milhões em anúncios; a <a href=\"https://www.infomoney.com.br/politica/facebook-foi-a-empresa-que-mais-recebeu-verbas-eleitorais-em-2024/\">notícia</a> fala em quase R$ 200 milhões"], ["Empresas ligadas à Receita", "99,9% das empresas e 99,99% do valor"], ["Concentração, rivais, idade e abertura", "refeitas em DuckDB e Python, iguais"], ["Arquivos sem nome nem documento", "um teste confere os cabeçalhos"]], "arquivos": [["sql/", "Esquema, mercados e análises", "PostgreSQL"], ["carregar.py", "Carrega, roda o SQL e grava saida/", "Python"], ["preparar.py", "Junta TSE e Receita e tira os nomes", "Python"], ["dados/", "Despesas e empresas, em números", "PostgreSQL"], ["saida/", "Resultados", "Excel"], ["tests/", "Oito testes", "pytest"]], "rodar": "Com um PostgreSQL ligado, na pasta mercadodascampanhas: <code>pip install -r requirements.txt</code>, <code>python carregar.py</code> e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. A conexão usa as variáveis PGHOST, PGPORT, PGUSER, PGDATABASE e PGPASSWORD.", "fonte": "Fontes: TSE, <a href=\"https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2024\">prestação de contas de 2024</a>, arquivo de 28 de dezembro de 2026; Receita Federal, cadastro do CNPJ de dezembro de 2026."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
