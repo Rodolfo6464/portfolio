@@ -1,0 +1,21 @@
+/// Tamanho do corte simulado, de 0% a 100%
+table pCorte
+	lineageTag: 83e6d5a5-f977-561f-af54-3e9150699848
+
+	column Corte
+		dataType: double
+		formatString: 0%
+		lineageTag: 2437f063-4516-5c0e-9fa1-88e52065d3c0
+		summarizeBy: none
+		sourceColumn: Corte
+
+	partition pCorte = m
+		mode: import
+		source =
+				let
+				    Lista = List.Transform({0..10}, each _ / 10),
+				    Tabela = Table.FromList(Lista, Splitter.SplitByNothing(), {"Corte"}),
+				    Tipos = Table.TransformColumnTypes(Tabela, {{"Corte", type number}})
+				in
+				    Tipos
+

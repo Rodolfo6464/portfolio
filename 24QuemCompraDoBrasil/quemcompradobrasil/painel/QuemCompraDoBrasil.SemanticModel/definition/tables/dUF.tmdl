@@ -1,0 +1,33 @@
+/// Estados de origem do produto. ND é a exportação sem estado declarado
+table dUF
+	lineageTag: 2a2fc39c-f7ba-5372-a52d-a3999971fb11
+
+	column UF
+		dataType: string
+		isKey
+		lineageTag: cf38e0a0-8714-5166-b278-7756d28aa8ae
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Estado
+		dataType: string
+		lineageTag: 94e7d952-5b31-5584-9075-f96619cb99b1
+		summarizeBy: none
+		sourceColumn: Estado
+
+	column Regiao
+		dataType: string
+		lineageTag: 446636ec-e2b4-589c-a70b-18c4ebdd7be3
+		summarizeBy: none
+		sourceColumn: Regiao
+
+	partition dUF = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "dUF.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"UF", type text}, {"Estado", type text}, {"Regiao", type text}}, "en-US")
+				in
+				    Tipos
+

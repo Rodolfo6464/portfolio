@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quem compra do Brasil · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Quem compra do Brasil</h1>
+<p class="lede">Painel em Power BI que mostra de quais países e produtos cada estado depende para exportar, com uma simulação de corte do maior comprador.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "Quem compra do Brasil", "resumo": "Painel em Power BI que mostra de quais países e produtos cada estado depende para exportar, com uma simulação de corte do maior comprador.", "kpis": [["US$ 357 bi", "exportados de janeiro a novembro de 2026, 12% a mais que um ano antes"], ["29%", "foram para a China"], ["7", "estados com mais de 40% nas mãos de um só país"], ["32%", "do que o RN exporta vai para o Panamá"]], "graficos": [{"tipo": "barras", "titulo": "Em 7 estados, um só país compra mais de 40% do que é exportado", "sub": "Parte da exportação que vai para o maior comprador, de janeiro a novembro de 2026. Os dez mais dependentes e o Rio Grande do Norte.", "linhas": [{"rotulo": "PI · China", "valor": "66%", "v": 66.4238, "cor": "#B8C2CC", "dica": "<b>Piauí</b>exporta US$ 1,4 bi<br>países que somam 80%: 3<br>um ano antes: China, 73%"}, {"rotulo": "SE · Estados Unidos", "valor": "60%", "v": 60.0897, "cor": "#B8C2CC", "dica": "<b>Sergipe</b>exporta US$ 0,4 bi<br>países que somam 80%: 3<br>um ano antes: Estados Unidos, 38%"}, {"rotulo": "TO · China", "valor": "54%", "v": 53.876, "cor": "#B8C2CC", "dica": "<b>Tocantins</b>exporta US$ 3,0 bi<br>países que somam 80%: 10<br>um ano antes: China, 57%"}, {"rotulo": "MS · China", "valor": "46%", "v": 45.5271, "cor": "#B8C2CC", "dica": "<b>Mato Grosso do Sul</b>exporta US$ 11,3 bi<br>países que somam 80%: 16<br>um ano antes: China, 45%"}, {"rotulo": "CE · Estados Unidos", "valor": "42%", "v": 42.4317, "cor": "#B8C2CC", "dica": "<b>Ceará</b>exporta US$ 2,2 bi<br>países que somam 80%: 10<br>um ano antes: Estados Unidos, 48%"}, {"rotulo": "RJ · China", "valor": "42%", "v": 42.1609, "cor": "#B8C2CC", "dica": "<b>Rio de Janeiro</b>exporta US$ 61,4 bi<br>países que somam 80%: 9<br>um ano antes: China, 38%"}, {"rotulo": "GO · China", "valor": "41%", "v": 40.5656, "cor": "#B8C2CC", "dica": "<b>Goiás</b>exporta US$ 13,0 bi<br>países que somam 80%: 17<br>um ano antes: China, 45%"}, {"rotulo": "PA · China", "valor": "38%", "v": 38.0204, "cor": "#B8C2CC", "dica": "<b>Pará</b>exporta US$ 23,4 bi<br>países que somam 80%: 14<br>um ano antes: China, 46%"}, {"rotulo": "MA · China", "valor": "38%", "v": 37.7463, "cor": "#B8C2CC", "dica": "<b>Maranhão</b>exporta US$ 4,7 bi<br>países que somam 80%: 5<br>um ano antes: China, 36%"}, {"rotulo": "AL · China", "valor": "38%", "v": 37.6531, "cor": "#B8C2CC", "dica": "<b>Alagoas</b>exporta US$ 0,6 bi<br>países que somam 80%: 8<br>um ano antes: Canadá, 21%"}, {"rotulo": "RN · Panamá", "valor": "32%", "v": 32.4975, "cor": "#7A1F2B", "dica": "<b>Rio Grande do Norte</b>exporta US$ 1,4 bi<br>países que somam 80%: 7<br>um ano antes: Panamá, 46%"}]}, {"tipo": "barras", "titulo": "Soja e sementes para a China é 62% de tudo o que o Piauí exporta", "sub": "Maior combinação de produto e país em cada estado, em parte da exportação. Janeiro a novembro de 2026.", "linhas": [{"rotulo": "PI · Soja e sementes para China", "valor": "62%", "v": 62.3807, "cor": "#7A1F2B", "dica": "<b>Piauí</b>Soja e sementes para China<br>US$ 851 mi"}, {"rotulo": "SE · Petróleo e combustíveis para Estados Unidos", "valor": "55%", "v": 55.0004, "cor": "#B8C2CC", "dica": "<b>Sergipe</b>Petróleo e combustíveis para Estados Unidos<br>US$ 223 mi"}, {"rotulo": "TO · Soja e sementes para China", "valor": "44%", "v": 44.1073, "cor": "#B8C2CC", "dica": "<b>Tocantins</b>Soja e sementes para China<br>US$ 1.325 mi"}, {"rotulo": "RJ · Petróleo e combustíveis para China", "valor": "40%", "v": 40.023, "cor": "#B8C2CC", "dica": "<b>Rio de Janeiro</b>Petróleo e combustíveis para China<br>US$ 24.583 mi"}, {"rotulo": "AL · Minérios para China", "valor": "38%", "v": 37.556, "cor": "#B8C2CC", "dica": "<b>Alagoas</b>Minérios para China<br>US$ 234 mi"}, {"rotulo": "MA · Soja e sementes para China", "valor": "36%", "v": 36.3238, "cor": "#B8C2CC", "dica": "<b>Maranhão</b>Soja e sementes para China<br>US$ 1.694 mi"}, {"rotulo": "RN · Petróleo e combustíveis para Panamá", "valor": "32%", "v": 32.4975, "cor": "#B8C2CC", "dica": "<b>Rio Grande do Norte</b>Petróleo e combustíveis para Panamá<br>US$ 440 mi"}, {"rotulo": "CE · Ferro e aço para Estados Unidos", "valor": "31%", "v": 31.4905, "cor": "#B8C2CC", "dica": "<b>Ceará</b>Ferro e aço para Estados Unidos<br>US$ 699 mi"}, {"rotulo": "PA · Minérios para China", "valor": "31%", "v": 30.9556, "cor": "#B8C2CC", "dica": "<b>Pará</b>Minérios para China<br>US$ 7.247 mi"}, {"rotulo": "GO · Soja e sementes para China", "valor": "29%", "v": 28.8554, "cor": "#B8C2CC", "dica": "<b>Goiás</b>Soja e sementes para China<br>US$ 3.738 mi"}]}, {"tipo": "linhas", "titulo": "A venda aos Estados Unidos caiu para US$ 2,3 bi em out 25 e voltou a US$ 4,4 bi em 2026", "sub": "Exportação do Brasil por mês, em US$ bilhões.", "legenda": [["China", "#B8C2CC"], ["Estados Unidos", "#7A1F2B"]], "rotulos": ["jan 24", "fev 24", "mar 24", "abr 24", "mai 24", "jun 24", "jul 24", "ago 24", "set 24", "out 24", "nov 24", "dez 24", "jan 25", "fev 25", "mar 25", "abr 25", "mai 25", "jun 25", "jul 25", "ago 25", "set 25", "out 25", "nov 25", "dez 25", "jan 26", "fev 26", "mar 26", "abr 26", "mai 26", "jun 26", "jul 26", "ago 26", "set 26", "out 26", "nov 26"], "ymin": 0, "ymax": 14, "passo": 2, "fmt": {}, "series": [{"cor": "#B8C2CC", "v": [7.8126, 6.7761, 8.281, 9.5243, 9.5875, 9.5914, 10.1726, 7.2457, 7.4325, 6.9022, 5.8645, 5.1815, 5.5148, 5.206, 8.9037, 8.7628, 9.5905, 9.8775, 9.8243, 9.3608, 8.543, 9.0679, 8.1633, 7.1257, 6.2243, 7.2465, 10.6005, 11.7052, 10.1802, 12.0667, 10.5339, 8.1019, 7.8492, 8.3826, 8.9528]}, {"cor": "#7A1F2B", "v": [3.3579, 2.6056, 3.7744, 2.9262, 3.2349, 3.2838, 3.574, 3.3907, 3.2312, 3.5701, 3.7033, 3.7165, 3.2225, 3.1672, 3.1827, 3.5167, 3.5951, 3.3469, 3.8286, 2.8451, 2.6658, 2.3075, 2.5918, 3.4123, 2.3747, 2.529, 2.8591, 3.1577, 2.9859, 3.4201, 3.5075, 3.0736, 3.5304, 4.3798, 3.7705]}], "dicas": ["<b>jan 24</b>China: US$ 7,8 bi<br>Estados Unidos: US$ 3,4 bi", "<b>fev 24</b>China: US$ 6,8 bi<br>Estados Unidos: US$ 2,6 bi", "<b>mar 24</b>China: US$ 8,3 bi<br>Estados Unidos: US$ 3,8 bi", "<b>abr 24</b>China: US$ 9,5 bi<br>Estados Unidos: US$ 2,9 bi", "<b>mai 24</b>China: US$ 9,6 bi<br>Estados Unidos: US$ 3,2 bi", "<b>jun 24</b>China: US$ 9,6 bi<br>Estados Unidos: US$ 3,3 bi", "<b>jul 24</b>China: US$ 10,2 bi<br>Estados Unidos: US$ 3,6 bi", "<b>ago 24</b>China: US$ 7,2 bi<br>Estados Unidos: US$ 3,4 bi", "<b>set 24</b>China: US$ 7,4 bi<br>Estados Unidos: US$ 3,2 bi", "<b>out 24</b>China: US$ 6,9 bi<br>Estados Unidos: US$ 3,6 bi", "<b>nov 24</b>China: US$ 5,9 bi<br>Estados Unidos: US$ 3,7 bi", "<b>dez 24</b>China: US$ 5,2 bi<br>Estados Unidos: US$ 3,7 bi", "<b>jan 25</b>China: US$ 5,5 bi<br>Estados Unidos: US$ 3,2 bi", "<b>fev 25</b>China: US$ 5,2 bi<br>Estados Unidos: US$ 3,2 bi", "<b>mar 25</b>China: US$ 8,9 bi<br>Estados Unidos: US$ 3,2 bi", "<b>abr 25</b>China: US$ 8,8 bi<br>Estados Unidos: US$ 3,5 bi", "<b>mai 25</b>China: US$ 9,6 bi<br>Estados Unidos: US$ 3,6 bi", "<b>jun 25</b>China: US$ 9,9 bi<br>Estados Unidos: US$ 3,3 bi", "<b>jul 25</b>China: US$ 9,8 bi<br>Estados Unidos: US$ 3,8 bi", "<b>ago 25</b>China: US$ 9,4 bi<br>Estados Unidos: US$ 2,8 bi", "<b>set 25</b>China: US$ 8,5 bi<br>Estados Unidos: US$ 2,7 bi", "<b>out 25</b>China: US$ 9,1 bi<br>Estados Unidos: US$ 2,3 bi", "<b>nov 25</b>China: US$ 8,2 bi<br>Estados Unidos: US$ 2,6 bi", "<b>dez 25</b>China: US$ 7,1 bi<br>Estados Unidos: US$ 3,4 bi", "<b>jan 26</b>China: US$ 6,2 bi<br>Estados Unidos: US$ 2,4 bi", "<b>fev 26</b>China: US$ 7,2 bi<br>Estados Unidos: US$ 2,5 bi", "<b>mar 26</b>China: US$ 10,6 bi<br>Estados Unidos: US$ 2,9 bi", "<b>abr 26</b>China: US$ 11,7 bi<br>Estados Unidos: US$ 3,2 bi", "<b>mai 26</b>China: US$ 10,2 bi<br>Estados Unidos: US$ 3,0 bi", "<b>jun 26</b>China: US$ 12,1 bi<br>Estados Unidos: US$ 3,4 bi", "<b>jul 26</b>China: US$ 10,5 bi<br>Estados Unidos: US$ 3,5 bi", "<b>ago 26</b>China: US$ 8,1 bi<br>Estados Unidos: US$ 3,1 bi", "<b>set 26</b>China: US$ 7,8 bi<br>Estados Unidos: US$ 3,5 bi", "<b>out 26</b>China: US$ 8,4 bi<br>Estados Unidos: US$ 4,4 bi", "<b>nov 26</b>China: US$ 9,0 bi<br>Estados Unidos: US$ 3,8 bi"]}, {"tipo": "tabela", "titulo": "O maior comprador do Rio Grande do Norte mudou 4 vezes desde 2019", "sub": "De janeiro a novembro de cada ano.", "cab": ["Ano", "Maior comprador", "Parte", "US$ milhões"], "linhas": [["2019", "Estados Unidos", "30,5%", "107"], ["2020", "Estados Unidos", "21,5%", "57"], ["2021", "Singapura", "31,4%", "143"], ["2022", "Singapura", "49,1%", "331"], ["2023", "Países Baixos (Holanda)", "32,8%", "228"], ["2024", "Singapura", "19,0%", "199"], ["2025", "Panamá", "46,0%", "468"], ["2026", "Panamá", "32,5%", "440"]]}, {"tipo": "barras", "titulo": "Se o maior comprador cortasse 20%, o Rio de Janeiro perderia US$ 5,2 bilhões em 11 meses", "sub": "Simulação hipotética, em US$ milhões: ninguém compra no lugar e o preço não muda. No painel, o tamanho do corte é escolhido na tela.", "linhas": [{"rotulo": "RJ · China", "valor": "5.179", "v": 5179.170367813141, "cor": "#7A1F2B", "dica": "<b>Rio de Janeiro</b>8,4% da própria exportação"}, {"rotulo": "MG · China", "valor": "2.773", "v": 2772.6567350493006, "cor": "#B8C2CC", "dica": "<b>Minas Gerais</b>6,9% da própria exportação"}, {"rotulo": "SP · Estados Unidos", "valor": "2.463", "v": 2463.0002348896, "cor": "#B8C2CC", "dica": "<b>São Paulo</b>3,5% da própria exportação"}, {"rotulo": "MT · China", "valor": "2.261", "v": 2261.34158703804, "cor": "#B8C2CC", "dica": "<b>Mato Grosso</b>7,1% da própria exportação"}, {"rotulo": "PA · China", "valor": "1.780", "v": 1780.1515895636, "cor": "#B8C2CC", "dica": "<b>Pará</b>7,6% da própria exportação"}, {"rotulo": "GO · China", "valor": "1.051", "v": 1051.0507286843201, "cor": "#B8C2CC", "dica": "<b>Goiás</b>8,1% da própria exportação"}, {"rotulo": "PR · China", "valor": "1.028", "v": 1027.725997732, "cor": "#B8C2CC", "dica": "<b>Paraná</b>4,4% da própria exportação"}, {"rotulo": "MS · China", "valor": "1.025", "v": 1025.05952884326, "cor": "#B8C2CC", "dica": "<b>Mato Grosso do Sul</b>9,1% da própria exportação"}]}], "perguntas": [["O RN vende mesmo para o Panamá?", "O país é o destino declarado no embarque. O que vai para lá é petróleo e combustível, e o Panamá é um ponto de passagem e armazenagem. O consumidor final pode ser outro, e a base não mostra."], ["O que mais mudou no RN?", "O ouro. A venda de ouro e pedras para o Canadá chegou a US$ 243 milhões em 2026, e o Canadá virou o segundo comprador. As frutas seguem para Países Baixos, Reino Unido e Espanha."], ["A queda para os Estados Unidos foi a tarifa?", "Os meses coincidem com a sobretaxa de agosto de 2025, mas o painel só mostra o valor. Provar a causa exige separar produtos taxados e isentos, e isso não foi feito aqui."], ["Depender de um país é ruim?", "É um risco, não um defeito. Soja para a China é bom negócio, mas uma mudança de regra lá atinge o Piauí muito mais que Santa Catarina, onde o maior comprador leva 10%."], ["Como o índice de concentração funciona?", "Soma o quadrado da parte de cada comprador. Perto de zero, as vendas são pulverizadas; 10.000 é um comprador só. O Brasil está em 1.013."], ["Por que não usou o arquivo completo?", "O certificado de segurança do servidor de arquivos estava vencido em dezembro de 2026. Usei a API oficial do mesmo ministério, que tem os mesmos totais."], ["Quais são os limites?", "Valor em dólar mistura preço e quantidade. O estado é o de origem do produto. A parte sem estado declarado fica no total, mas fora do ranking. Produto só existe por ano, porque a API não entrega esse detalhe por mês."]], "passos": [["Buscar na API", "Exportação por estado, país e capítulo, de 2019 a novembro de 2026."], ["Montar a estrela", "Duas tabelas de fatos, uma mensal e outra por produto, que dividem estado, país e calendário."], ["Escrever as medidas", "Treze medidas em DAX, como o maior comprador, o índice de concentração e quantos países somam 80%."], ["Simular", "Um parâmetro na tela escolhe o corte, e as medidas refazem a perda de cada estado."], ["Conferir fora do Power BI", "Python calcula os mesmos números, e a tabela para comparar vem na pasta saida."]], "conferencia": [["Soma dos estados e países contra o total da API", "igual nos 95 meses"], ["Tabela por produto contra a mensal", "mesmo total em cada ano, com diferença menor que 0,01%"], ["Data dos dados", "o Comex Stat informa atualização até novembro de 2026"], ["Referências do painel", "um teste confere se todo campo usado existe no modelo"]], "arquivos": [["painel/QuemCompraDoBrasil.pbip", "O painel, com três páginas", "Power BI Desktop"], ["dados/", "As tabelas que o painel lê", "Power BI"], ["baixar.py e preparar.py", "Buscam na API e montam as tabelas", "Python"], ["esperado.py", "Refaz os números das medidas", "Python"], ["saida/esperado.csv", "Números para comparar com o painel", "Excel"]], "rodar": "Extraia o projeto em <code>C:\\ProjetosNovos</code> (não abra de dentro do zip), abra <code>painel/QuemCompraDoBrasil.pbip</code> no Power BI Desktop e clique em Atualizar. Se preferir outra pasta, mude o parâmetro Pasta, com a barra no final.", "fonte": "Fonte: Ministério do Desenvolvimento, Indústria, Comércio e Serviços, <a href=\"https://comexstat.mdic.gov.br/\">Comex Stat</a>, consulta em dezembro de 2026."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>

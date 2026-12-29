@@ -1,0 +1,21 @@
+model QuemCompraDoBrasil
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Pasta", "dUF", "dPais", "dProduto", "dCalendario", "fMensal", "fProduto", "pCorte", "Medidas"]
+
+ref table dUF
+ref table dPais
+ref table dProduto
+ref table dCalendario
+ref table fMensal
+ref table fProduto
+ref table pCorte
+ref table Medidas
+

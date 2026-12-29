@@ -1,0 +1,6 @@
+/// Pasta onde estão os arquivos .csv do projeto, com a barra no final
+expression Pasta = "C:\ProjetosNovos\24QuemCompraDoBrasil\quemcompradobrasil\dados\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5b8cbcdd-9beb-5801-9758-d9efc0dcebcb
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,122 @@
+/// Medidas do painel
+table Medidas
+	lineageTag: 50836a9e-f878-585e-8723-b28d1c1e4cf7
+
+	/// Valor FOB: posto no navio, sem frete nem seguro
+	measure 'Exportação (US$ mi)' = DIVIDE ( SUM ( fMensal[FOB] ), 1000000 )
+		formatString: #,0;-#,0;0
+		displayFolder: Valor
+		lineageTag: 2dbab98c-a819-569b-9193-eb04ff980dd4
+
+	/// Mesmos meses do ano anterior
+	measure 'Exportação um ano antes (US$ mi)' = CALCULATE ( [Exportação (US$ mi)], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+		formatString: #,0;-#,0;0
+		displayFolder: Valor
+		lineageTag: b9dd9a61-e31a-5d49-a9c9-86cde3e7ba10
+
+	/// Contra os mesmos meses do ano anterior
+	measure 'Variação' =
+			VAR Antes = [Exportação um ano antes (US$ mi)]
+			RETURN
+			    DIVIDE ( [Exportação (US$ mi)] - Antes, Antes )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Valor
+		lineageTag: d5ab26fe-af33-5dea-a62b-9c3fd09b0dae
+
+	/// País que mais comprou
+	measure 'Maior comprador' =
+			VAR Primeiro =
+			    TOPN ( 1, FILTER ( VALUES ( dPais[Pais] ), [Exportação (US$ mi)] > 0 ), [Exportação (US$ mi)], DESC, dPais[Pais], ASC )
+			RETURN
+			    CONCATENATEX ( Primeiro, dPais[Pais] )
+		displayFolder: Dependência
+		lineageTag: 4976b8d3-5ced-5031-bfae-b1a02d8a3cae
+
+	/// Quanto da exportação vai para um só país
+	measure 'Parte do maior comprador' = DIVIDE ( MAXX ( VALUES ( dPais[Pais] ), [Exportação (US$ mi)] ), [Exportação (US$ mi)] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Dependência
+		lineageTag: 0d09aeb7-e427-53d2-8df6-cee04c7959c6
+
+	/// Herfindahl-Hirschman: perto de zero é pulverizado, 10.000 é um comprador só
+	measure 'Índice de concentração' =
+			VAR Total = [Exportação (US$ mi)]
+			RETURN
+			    SUMX (
+			        VALUES ( dPais[Pais] ),
+			        VAR Parte = DIVIDE ( [Exportação (US$ mi)], Total )
+			        RETURN
+			            Parte * Parte
+			    ) * 10000
+		formatString: #,0
+		displayFolder: Dependência
+		lineageTag: d46cbb80-236d-5150-bae4-f89cb5a4de05
+
+	/// Quantos países bastam para chegar a 80% da exportação
+	measure 'Compradores que somam 80%' =
+			VAR Lista = ADDCOLUMNS ( FILTER ( VALUES ( dPais[Pais] ), [Exportação (US$ mi)] > 0 ), "@Valor", [Exportação (US$ mi)] )
+			VAR Total = SUMX ( Lista, [@Valor] )
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            Lista,
+			            VAR Atual = [@Valor]
+			            RETURN
+			                SUMX ( FILTER ( Lista, [@Valor] > Atual ), [@Valor] ) < 0.8 * Total
+			        )
+			    )
+		formatString: #,0
+		displayFolder: Dependência
+		lineageTag: cdfb4c11-d5a9-5294-a785-8569c77b3115
+
+	/// Conta os estados em que um só país compra mais de 40%
+	measure 'Estados com um comprador acima de 40%' = COUNTROWS ( FILTER ( VALUES ( dUF[UF] ), dUF[UF] <> "ND" && [Parte do maior comprador] > 0.4 ) ) + 0
+		formatString: #,0
+		displayFolder: Dependência
+		lineageTag: 6cc22bd3-bdcc-5dc3-8e6e-89abeeaf0f17
+
+	/// Vem da tabela anual. Não responde a filtro de mês
+	measure 'Exportação por produto (US$ mi)' = DIVIDE ( SUM ( fProduto[FOB] ), 1000000 )
+		formatString: #,0;-#,0;0
+		displayFolder: Produto
+		lineageTag: cf4100ce-465c-5d67-8066-0c6fafd4713a
+
+	/// Quanto da exportação é de um só capítulo
+	measure 'Parte do maior produto' = DIVIDE ( MAXX ( VALUES ( dProduto[Produto] ), [Exportação por produto (US$ mi)] ), [Exportação por produto (US$ mi)] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Produto
+		lineageTag: 5ac5ed0b-6b29-58b4-9d14-c8708e46df99
+
+	/// Sem escolha, 20%
+	measure 'Corte escolhido' = SELECTEDVALUE ( pCorte[Corte], 0.2 )
+		formatString: 0%
+		displayFolder: Simulação
+		lineageTag: 2dda1ffe-6728-5c6c-9497-08728c2f457b
+
+	/// Hipotético: o maior comprador corta e ninguém compra no lugar
+	measure 'Perda com o corte (US$ mi)' = [Exportação (US$ mi)] * [Parte do maior comprador] * [Corte escolhido]
+		formatString: #,0;-#,0;0
+		displayFolder: Simulação
+		lineageTag: 2e3660a2-fcc4-55b6-9e63-7ffa1ac1ea0c
+
+	/// A perda como parte da exportação
+	measure 'Perda com o corte (%)' = DIVIDE ( [Perda com o corte (US$ mi)], [Exportação (US$ mi)] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Simulação
+		lineageTag: 4a823606-ac07-5547-ab19-600c3a0f7045
+
+	column Vazia
+		dataType: string
+		isHidden
+		lineageTag: 509ce9c5-d922-570c-9312-fc15730a74ee
+		summarizeBy: none
+		sourceColumn: Vazia
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Vazia = text], {})
+				in
+				    Fonte
+

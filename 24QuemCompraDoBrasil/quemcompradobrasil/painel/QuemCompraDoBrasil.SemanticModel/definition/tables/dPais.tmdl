@@ -1,0 +1,29 @@
+/// País de destino declarado
+table dPais
+	lineageTag: d8917d81-1f12-5fe5-8d62-8aa35b86b0e4
+
+	column IdPais
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 21abd8d8-8bf4-5c59-a977-44796dd328ba
+		summarizeBy: none
+		sourceColumn: IdPais
+
+	column Pais
+		dataType: string
+		lineageTag: 097d7de5-56b1-59f2-b66a-dd2eb496d703
+		summarizeBy: none
+		sourceColumn: Pais
+
+	partition dPais = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "dPais.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdPais", Int64.Type}, {"Pais", type text}}, "en-US")
+				in
+				    Tipos
+

@@ -1,0 +1,28 @@
+relationship fMensal_dUF
+	fromColumn: fMensal.UF
+	toColumn: dUF.UF
+
+relationship fMensal_dPais
+	fromColumn: fMensal.IdPais
+	toColumn: dPais.IdPais
+
+relationship fMensal_dCalendario
+	fromColumn: fMensal.Data
+	toColumn: dCalendario.Data
+
+relationship fProduto_dUF
+	fromColumn: fProduto.UF
+	toColumn: dUF.UF
+
+relationship fProduto_dPais
+	fromColumn: fProduto.IdPais
+	toColumn: dPais.IdPais
+
+relationship fProduto_dProduto
+	fromColumn: fProduto.IdCapitulo
+	toColumn: dProduto.IdCapitulo
+
+relationship fProduto_dCalendario
+	fromColumn: fProduto.Data
+	toColumn: dCalendario.Data
+

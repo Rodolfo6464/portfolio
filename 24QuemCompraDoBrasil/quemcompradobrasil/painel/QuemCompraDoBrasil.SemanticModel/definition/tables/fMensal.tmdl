@@ -1,0 +1,55 @@
+/// Exportação por mês, estado e país, em dólares
+table fMensal
+	lineageTag: 44a07099-72d8-5e2d-a240-7a26de0b4b10
+
+	column Data
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: e2245582-69ca-5de9-8346-00e610f5ac76
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UF
+		dataType: string
+		isHidden
+		lineageTag: 3f44c025-62e5-5dfd-9ed7-71dc3c3701e9
+		summarizeBy: none
+		sourceColumn: UF
+
+	column IdPais
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: db22203b-e6ac-51be-8fdf-32c96ca2b8f7
+		summarizeBy: none
+		sourceColumn: IdPais
+
+	column FOB
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e34b3561-f047-5e49-b636-857eea80c19c
+		summarizeBy: none
+		sourceColumn: FOB
+
+	column KG
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 52949760-7118-5ee9-9ae5-5622acf648db
+		summarizeBy: none
+		sourceColumn: KG
+
+	partition fMensal = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "fMensal.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"Data", type date}, {"UF", type text}, {"IdPais", Int64.Type}, {"FOB", Int64.Type}, {"KG", Int64.Type}}, "en-US")
+				in
+				    Tipos
+

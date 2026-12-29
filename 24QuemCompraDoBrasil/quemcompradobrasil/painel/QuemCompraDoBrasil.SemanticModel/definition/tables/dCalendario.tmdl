@@ -1,0 +1,67 @@
+/// Calendário até 30/11/2026, último mês publicado. Terminar aí faz a comparação com o ano anterior usar os mesmos meses
+table dCalendario
+	lineageTag: 6b3f3a6c-1e61-566c-88d3-f4289aa7337d
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 7ab0b116-c929-55c7-a230-90b8a7cbd76b
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 7e6c39f5-1053-56d9-9f0d-fd167dc887f3
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column MesNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c6ed550f-369a-5326-8d1f-5e59148cd49f
+		summarizeBy: none
+		sourceColumn: MesNumero
+
+	column Mes
+		dataType: string
+		lineageTag: e181c935-40d4-5f66-bd24-073f67021749
+		summarizeBy: none
+		sourceColumn: Mes
+		sortByColumn: MesNumero
+
+	column AnoMesNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e85e8b09-703b-55d7-8af7-bb1ad2a470e5
+		summarizeBy: none
+		sourceColumn: AnoMesNumero
+
+	column AnoMes
+		dataType: string
+		lineageTag: c5f1db11-457e-5aa3-8985-9878bbc7a34c
+		summarizeBy: none
+		sourceColumn: AnoMes
+		sortByColumn: AnoMesNumero
+
+	partition dCalendario = m
+		mode: import
+		source =
+				let
+				    Dias = List.Dates(#date(2019, 1, 1), Duration.Days(#date(2026, 11, 30) - #date(2019, 1, 1)) + 1, #duration(1, 0, 0, 0)),
+				    Tabela = Table.FromList(Dias, Splitter.SplitByNothing(), {"Data"}),
+				    Ano = Table.AddColumn(Tabela, "Ano", each Date.Year([Data])),
+				    MesNumero = Table.AddColumn(Ano, "MesNumero", each Date.Month([Data])),
+				    Mes = Table.AddColumn(MesNumero, "Mes", each Text.Start(Date.MonthName([Data], "pt-BR"), 3)),
+				    AnoMesNumero = Table.AddColumn(Mes, "AnoMesNumero", each [Ano] * 100 + [MesNumero]),
+				    AnoMes = Table.AddColumn(AnoMesNumero, "AnoMes", each [Mes] & "/" & Text.End(Text.From([Ano]), 2)),
+				    Tipos = Table.TransformColumnTypes(AnoMes, {{"Data", type date}, {"Ano", Int64.Type}, {"MesNumero", Int64.Type}, {"Mes", type text}, {"AnoMesNumero", Int64.Type}, {"AnoMes", type text}})
+				in
+				    Tipos
+

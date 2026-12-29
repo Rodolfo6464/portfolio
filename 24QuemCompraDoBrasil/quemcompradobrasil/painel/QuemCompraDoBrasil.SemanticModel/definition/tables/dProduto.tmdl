@@ -1,0 +1,36 @@
+/// Capítulos de produtos
+table dProduto
+	lineageTag: eaae3ae0-b0ca-5e83-bb12-a299984ddf7b
+
+	column IdCapitulo
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: aacde01b-c576-51c7-a281-e0012535f3ca
+		summarizeBy: none
+		sourceColumn: IdCapitulo
+
+	/// Nome curto do capítulo
+	column Produto
+		dataType: string
+		lineageTag: 76187289-5e00-56d5-9ce5-5babd0ce5f97
+		summarizeBy: none
+		sourceColumn: Produto
+
+	/// Nome oficial do capítulo do Sistema Harmonizado
+	column Descricao
+		dataType: string
+		lineageTag: af43c3a6-2c2e-5f5f-89f4-772892602847
+		summarizeBy: none
+		sourceColumn: Descricao
+
+	partition dProduto = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(Pasta & "dProduto.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"IdCapitulo", type text}, {"Produto", type text}, {"Descricao", type text}}, "en-US")
+				in
+				    Tipos
+

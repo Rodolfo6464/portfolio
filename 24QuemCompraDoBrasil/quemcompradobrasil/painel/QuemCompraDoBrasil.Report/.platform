@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "QuemCompraDoBrasil"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ce231c40-5109-5fae-a164-3328097c9e44"
+  }
+}
