@@ -1,0 +1,80 @@
+---
+title: "Onde a estrada mata"
+author: "Rodolfo Ribeiro"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: hide
+    theme: flatly
+    mathjax: null
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, fig.width = 8, fig.height = 4.6, dpi = 110)
+source("analise.R"); library(ggplot2)
+a <- carregar(); r <- executar(); t <- r$trechos
+vinho <- "#7A1F2B"; cinza <- "#B8C2CC"
+theme_set(theme_minimal(base_size = 12) + theme(plot.title = element_text(face = "bold"), panel.grid.minor = element_blank(), legend.position = "top"))
+```
+
+## A pergunta
+
+Quais trechos de rodovia federal merecem atenção primeiro? Contar mortes não basta: um único desastre põe um trecho comum no topo da lista.
+
+## As mortes desde 2007
+
+```{r}
+anos <- r$anos
+ggplot(anos, aes(ano, mortos, fill = meses == 12)) + geom_col() + scale_fill_manual(values = c("TRUE" = vinho, "FALSE" = "#C98A93"), guide = "none") +
+  labs(title = "As mortes caíram até 2018, mas voltaram a passar de 6 mil", subtitle = "Rodovias federais. 2026 vai até novembro.", x = NULL, y = "mortes")
+```
+
+## Risco com o azar corrigido
+
+O número de mortes de cada trecho segue uma binomial negativa. A média esperada depende de acidentes, feridos graves, colisões frontais, pista e área urbana. A estimativa final pondera essa média e o que aconteceu no trecho.
+
+```{r}
+b <- bayes(trechos(a)); summary(b$modelo)$coefficients |> knitr::kable(digits = 3)
+```
+
+```{r}
+ggplot(t[mortos > 0], aes(mortos, risco)) + geom_abline(linetype = 2, colour = "#7C8B99") + geom_point(alpha = .35, colour = vinho) +
+  labs(title = "Quem tem muitas mortes por azar é puxado para baixo", subtitle = "Cada ponto é um trecho de 10 km. Na linha tracejada, risco igual ao observado.", x = "mortes de 2023 a 2025", y = "risco estimado (mortes em 3 anos)")
+```
+
+## O teste em sete anos
+
+```{r}
+knitr::kable(r$varios, digits = 1, col.names = c("Ano", "Mais acidentes", "Mais mortes", "Bayes", "Total no país", "Variação dos 100 piores (%)", "Variação frente ao previsto por bayes (%)", "Variação do país (%)", "Erro da contagem", "Erro de bayes"))
+```
+
+```{r}
+v <- melt(r$varios[, .(ano, `mais mortes`, `risco corrigido` = bayes)], id.vars = "ano")
+ggplot(v, aes(factor(ano), value, fill = variable)) + geom_col(position = "dodge") + scale_fill_manual(values = c(cinza, vinho), name = NULL) +
+  labs(title = "O risco corrigido aponta melhor os trechos em todos os anos", subtitle = "Mortes do ano nos 100 trechos escolhidos com os três anos anteriores", x = NULL, y = "mortes")
+```
+
+## O que torna um acidente mortal
+
+Cada fator é medido com os outros iguais. Os tipos de acidente são comparados com a colisão traseira.
+
+```{r}
+g <- r$gravidade[fator != "tipo2Outros"][order(chance)]
+g[, nome := gsub("TRUE$|^tipo2", "", fator)]
+g[, nome := fcase(nome == "simples", "Pista simples", nome == "noite", "Noite", nome == "madrugada", "Entre 0h e 6h", nome == "rural", "Fora da área urbana",
+                  nome == "fim", "Fim de semana", nome == "chuva", "Chuva ou garoa", rep(TRUE, .N), nome)]
+ggplot(g, aes(chance, factor(nome, nome))) + geom_vline(xintercept = 1, linetype = 2, colour = "#7C8B99") + geom_errorbar(aes(xmin = baixo, xmax = alto), width = .2, colour = vinho) + geom_point(colour = vinho, size = 2.5) + scale_x_log10() +
+  labs(title = "Atropelamento e colisão frontal lideram com folga", subtitle = "Razão de chances de morte, intervalo de 95%, escala logarítmica.", x = NULL, y = NULL)
+knitr::kable(r$efeito[, .(fator = c("Pista simples", "Noite", "Fora da área urbana"), "sem (%)" = 100 * sem, "com (%)" = 100 * com)], digits = 1, caption = "Chance média de haver morte em um acidente, com e sem cada fator")
+```
+
+## Rio Grande do Norte
+
+```{r}
+knitr::kable(t[uf == "RN"][1:15, .(br, inicio, municipio, acidentes, mortos, risco = round(risco, 1), "mortes 2026" = mortosteste)], col.names = c("BR", "Km inicial", "Município", "Acidentes", "Mortes 2023 a 2025", "Risco", "Mortes 2026"))
+```
+
+## Limites
+
+Não há volume de tráfego por trecho, então o risco é do trecho e não por veículo. Os efeitos são associações. A PRF conta mortes no local, só em rodovias federais.
