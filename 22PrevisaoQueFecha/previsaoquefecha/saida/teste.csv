@@ -1,0 +1,26 @@
+modelo;ajuste;pais;pais/regiao;pais/regiao/estado;media
+Media;BottomUp;3.618;6.4557;12.5691;7.5476
+ETS;BottomUp;3.8885;6.5288;12.493;7.6368
+Media;MinTrace_method-mint_shrink;3.7484;6.7858;12.6196;7.718
+ETS;MinTrace_method-mint_shrink;3.9706;6.6997;12.6177;7.7627
+Media;sem ajuste;3.8232;6.9481;12.5691;7.7801
+ETS;sem ajuste;4.0117;6.9154;12.493;7.8067
+Media;MinTrace_method-ols;3.7776;6.9895;12.7502;7.8391
+Media;TopDown_method-forecast_proportions;3.8232;7.0959;12.7573;7.8921
+ETS;MinTrace_method-ols;3.9992;6.9592;12.7612;7.9065
+Theta;BottomUp;4.128;6.9302;12.7002;7.9195
+ARIMA;MinTrace_method-mint_shrink;3.6696;7.1042;13.0659;7.9466
+ETS;TopDown_method-forecast_proportions;4.0117;7.058;12.7905;7.9534
+Theta;MinTrace_method-mint_shrink;4.0717;7.0519;12.7608;7.9614
+Theta;sem ajuste;4.0422;7.29;12.7002;8.0108
+Theta;MinTrace_method-ols;4.0467;7.2287;12.909;8.0614
+Theta;TopDown_method-forecast_proportions;4.0422;7.27;12.9119;8.0747
+ARIMA;MinTrace_method-ols;3.6506;7.5965;13.3182;8.1884
+ARIMA;sem ajuste;3.6617;7.7221;13.3215;8.2351
+ARIMA;TopDown_method-forecast_proportions;3.6617;7.6723;13.4266;8.2535
+ARIMA;BottomUp;4.3737;7.3244;13.3215;8.3399
+MesmoMes;BottomUp;3.7874;8.1603;16.3701;9.4392
+MesmoMes;TopDown_method-forecast_proportions;3.7874;8.1603;16.3701;9.4392
+MesmoMes;sem ajuste;3.7874;8.1603;16.3701;9.4392
+MesmoMes;MinTrace_method-mint_shrink;3.7874;8.1603;16.3701;9.4392
+MesmoMes;MinTrace_method-ols;3.7874;8.1603;16.3701;9.4392

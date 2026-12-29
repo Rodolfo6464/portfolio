@@ -1,0 +1,5 @@
+pandas<3
+numpy
+statsforecast>=2.0
+hierarchicalforecast>=1.0
+pytest

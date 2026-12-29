@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Previsão que fecha a conta · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>Previsão que fecha a conta</h1>
+<p class="lede">Previsão de mortos e feridos graves nas rodovias federais para cada estado, cada região e o país, em que a soma das partes é sempre igual ao todo.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "Previsão que fecha a conta", "resumo": "Previsão de mortos e feridos graves nas rodovias federais para cada estado, cada região e o país, em que a soma das partes é sempre igual ao todo.", "kpis": [["12,6%", "de erro nos estados, contra 16,4% ao repetir o ano anterior"], ["3,7%", "de erro no país, empate com os 3,8% da regra simples"], ["10%", "foi a maior diferença entre a soma dos estados e o país antes do ajuste, no ARIMA"], ["33", "séries que somam certo em todos os meses"]], "graficos": [{"tipo": "linhas", "titulo": "De dezembro de 2026 a novembro de 2027, a previsão é de 26,3 mil vítimas graves; nos últimos 12 meses foram 26,5 mil", "sub": "Mortos e feridos graves por mês nas rodovias federais. Cada previsão usou só os dados anteriores ao seu período.", "legenda": [["real", "#B8C2CC"], ["previsto no teste e daqui para a frente", "#7A1F2B"]], "rotulos": ["jan 24", "fev 24", "mar 24", "abr 24", "mai 24", "jun 24", "jul 24", "ago 24", "set 24", "out 24", "nov 24", "dez 24", "jan 25", "fev 25", "mar 25", "abr 25", "mai 25", "jun 25", "jul 25", "ago 25", "set 25", "out 25", "nov 25", "dez 25", "jan 26", "fev 26", "mar 26", "abr 26", "mai 26", "jun 26", "jul 26", "ago 26", "set 26", "out 26", "nov 26", "dez 26", "jan 27", "fev 27", "mar 27", "abr 27", "mai 27", "jun 27", "jul 27", "ago 27", "set 27", "out 27", "nov 27"], "ymin": 1500, "ymax": 3000, "passo": 500, "fmt": {}, "series": [{"cor": "#B8C2CC", "v": [2220, 1862, 2122, 2113, 2208, 2256, 2326, 2215, 2203, 2304, 2222, 2484, 1965, 1786, 2060, 2097, 2279, 2224, 2355, 2221, 2146, 2278, 2225, 2425, 2149, 2068, 2068, 2084, 2230, 2205, 2210, 2523, 2077, 2335, 2102, null, null, null, null, null, null, null, null, null, null, null, null]}, {"cor": "#7A1F2B", "v": [null, null, null, null, null, null, null, null, null, null, null, 2586, 2238, 1974, 2146, 2103, 2232, 2204, 2314, 2242, 2244, 2329, 2211, 2568, 2181, 1942, 2118, 2084, 2215, 2186, 2297, 2221, 2209, 2304, 2187, 2526, 2164, 1945, 2096, 2068, 2195, 2169, 2271, 2235, 2190, 2290, 2171]}], "dicas": ["<b>jan 24</b>real: 2.220", "<b>fev 24</b>real: 1.862", "<b>mar 24</b>real: 2.122", "<b>abr 24</b>real: 2.113", "<b>mai 24</b>real: 2.208", "<b>jun 24</b>real: 2.256", "<b>jul 24</b>real: 2.326", "<b>ago 24</b>real: 2.215", "<b>set 24</b>real: 2.203", "<b>out 24</b>real: 2.304", "<b>nov 24</b>real: 2.222", "<b>dez 24</b>real: 2.484<br>previsto: 2.586", "<b>jan 25</b>real: 1.965<br>previsto: 2.238", "<b>fev 25</b>real: 1.786<br>previsto: 1.974", "<b>mar 25</b>real: 2.060<br>previsto: 2.146", "<b>abr 25</b>real: 2.097<br>previsto: 2.103", "<b>mai 25</b>real: 2.279<br>previsto: 2.232", "<b>jun 25</b>real: 2.224<br>previsto: 2.204", "<b>jul 25</b>real: 2.355<br>previsto: 2.314", "<b>ago 25</b>real: 2.221<br>previsto: 2.242", "<b>set 25</b>real: 2.146<br>previsto: 2.244", "<b>out 25</b>real: 2.278<br>previsto: 2.329", "<b>nov 25</b>real: 2.225<br>previsto: 2.211", "<b>dez 25</b>real: 2.425<br>previsto: 2.568", "<b>jan 26</b>real: 2.149<br>previsto: 2.181", "<b>fev 26</b>real: 2.068<br>previsto: 1.942", "<b>mar 26</b>real: 2.068<br>previsto: 2.118", "<b>abr 26</b>real: 2.084<br>previsto: 2.084", "<b>mai 26</b>real: 2.230<br>previsto: 2.215", "<b>jun 26</b>real: 2.205<br>previsto: 2.186", "<b>jul 26</b>real: 2.210<br>previsto: 2.297", "<b>ago 26</b>real: 2.523<br>previsto: 2.221", "<b>set 26</b>real: 2.077<br>previsto: 2.209", "<b>out 26</b>real: 2.335<br>previsto: 2.304", "<b>nov 26</b>real: 2.102<br>previsto: 2.187", "<b>dez 26</b>previsto: 2.526", "<b>jan 27</b>previsto: 2.164", "<b>fev 27</b>previsto: 1.945", "<b>mar 27</b>previsto: 2.096", "<b>abr 27</b>previsto: 2.068", "<b>mai 27</b>previsto: 2.195", "<b>jun 27</b>previsto: 2.169", "<b>jul 27</b>previsto: 2.271", "<b>ago 27</b>previsto: 2.235", "<b>set 27</b>previsto: 2.190", "<b>out 27</b>previsto: 2.290", "<b>nov 27</b>previsto: 2.171"]}, {"tipo": "barras", "titulo": "O modelo erra 23% menos nos estados, mas empata no total do país", "sub": "Erro em 24 meses de teste, em parte do total real. A comparação é repetir o mesmo mês do ano anterior.", "legenda": [["repetir o ano anterior", "#B8C2CC"], ["modelo", "#7A1F2B"]], "linhas": [{"rotulo": "País", "valor": "3,8% e 3,7%", "barras": [{"v": 3.7874, "cor": "#B8C2CC"}, {"v": 3.7484, "cor": "#7A1F2B"}], "dica": "<b>País</b>repetir o ano anterior: 3,79%<br>modelo: 3,75%"}, {"rotulo": "Regiões", "valor": "8,2% e 6,8%", "barras": [{"v": 8.1603, "cor": "#B8C2CC"}, {"v": 6.7858, "cor": "#7A1F2B"}], "dica": "<b>Regiões</b>repetir o ano anterior: 8,16%<br>modelo: 6,79%"}, {"rotulo": "Estados", "valor": "16,4% e 12,6%", "barras": [{"v": 16.3701, "cor": "#B8C2CC"}, {"v": 12.6196, "cor": "#7A1F2B"}], "dica": "<b>Estados</b>repetir o ano anterior: 16,37%<br>modelo: 12,62%"}]}, {"tipo": "barras", "titulo": "Fazer a soma fechar quase não muda o acerto; o ganho é ter um número só", "sub": "Erro médio dos três níveis no teste, para o mesmo modelo (média dos três), com cada forma de ajuste.", "linhas": [{"rotulo": "Somar os estados", "valor": "7,55%", "v": 7.5476, "cor": "#B8C2CC", "dica": "<b>Somar os estados</b>país: 3,62%<br>regiões: 6,46%<br>estados: 12,57%"}, {"rotulo": "Combinação ótima", "valor": "7,72%", "v": 7.718, "cor": "#7A1F2B", "dica": "<b>Combinação ótima</b>país: 3,75%<br>regiões: 6,79%<br>estados: 12,62%<br>escolhido na validação"}, {"rotulo": "Sem ajuste", "valor": "7,78%", "v": 7.7801, "cor": "#B8C2CC", "dica": "<b>Sem ajuste</b>país: 3,82%<br>regiões: 6,95%<br>estados: 12,57%"}, {"rotulo": "Combinação simples", "valor": "7,84%", "v": 7.8391, "cor": "#B8C2CC", "dica": "<b>Combinação simples</b>país: 3,78%<br>regiões: 6,99%<br>estados: 12,75%"}, {"rotulo": "Dividir o país", "valor": "7,89%", "v": 7.8921, "cor": "#B8C2CC", "dica": "<b>Dividir o país</b>país: 3,82%<br>regiões: 7,10%<br>estados: 12,76%"}]}, {"tipo": "tabela", "titulo": "MG deve seguir como o estado com mais vítimas graves", "sub": "Doze estados com maior previsão para os próximos 12 meses, contra os 12 últimos.", "cab": ["Estado", "Últimos 12 meses", "Previsão", "Variação"], "linhas": [["MG", "3.632", "3.607", "-0,7%"], ["SC", "2.645", "2.613", "-1,2%"], ["PR", "2.482", "2.391", "-3,7%"], ["BA", "2.026", "2.013", "-0,7%"], ["RJ", "1.645", "1.644", "-0,1%"], ["PE", "1.566", "1.598", "+2,0%"], ["RS", "1.365", "1.325", "-2,9%"], ["GO", "1.345", "1.301", "-3,3%"], ["MT", "936", "964", "+3,0%"], ["SP", "991", "937", "-5,5%"], ["ES", "944", "925", "-2,0%"], ["MA", "830", "874", "+5,3%"]]}], "perguntas": [["Por que a soma não fecha sozinha?", "Porque cada série é prevista em separado. O total do país pode dizer uma coisa e a soma dos estados, outra. Quem recebe os dois números não sabe em qual confiar."], ["Como o ajuste funciona?", "Ele combina as previsões de todos os níveis e dá mais peso às que costumam errar menos. O resultado é o conjunto coerente mais próximo do que cada nível previu."], ["Então a regra simples bastaria?", "Para o país, sim: repetir o ano anterior erra 3,8%, e o modelo, 3,7%. O modelo compensa nos estados, onde o ano anterior tem muito ruído."], ["O método escolhido foi o melhor no teste?", "Não. Na validação venceu a combinação ótima; no teste, somar os estados foi um pouco melhor (7,55% contra 7,72%). Mantive a escolha feita antes de ver o teste."], ["Qual a margem?", "No teste, em oito de cada dez meses o erro ficou dentro de 6% no país, 12% nas regiões e 31% nos estados."], ["E o Rio Grande do Norte?", "A previsão é de 562 vítimas graves em 12 meses, contra 553 nos últimos 12."], ["Quais são os limites?", "O modelo só conhece o passado: não sabe de obras, fiscalização, feriados que mudam de mês nem mudança de velocidade. São quatro períodos de avaliação, dois para escolher e dois para testar."]], "passos": [["Montar a hierarquia", "Um país, cinco regiões e 27 estados, mês a mês desde janeiro de 2007."], ["Prever cada série", "Suavização exponencial, ARIMA e Theta, a média dos três e a regra simples, com a biblioteca StatsForecast."], ["Fazer a soma fechar", "Quatro formas de ajuste, do somar os estados à combinação ótima (MinTrace)."], ["Escolher sem olhar o teste", "O método sai de dois períodos de 12 meses; os dois seguintes ficam só para medir."], ["Prever 12 meses", "Com o método escolhido e todos os dados até novembro de 2026."]], "conferencia": [["Vítimas de 2025 contra o projeto 16", "26.061 nas duas contas"], ["Soma dos estados, regiões e país", "igual em todos os meses, métodos e ajustes"], ["Ajuste refeito com álgebra de matrizes", "igual ao da biblioteca"], ["Previsão sem ver o futuro", "um teste multiplica por cinco os dados posteriores ao corte e nada muda"]], "arquivos": [["previsao.py", "Hierarquia, modelos, ajuste e placar", "Python"], ["dados/vitimas.csv", "Mortos e feridos graves por estado e mês", "Excel"], ["saida/", "Previsões e placares", "Excel"], ["tests/", "Seis testes", "pytest"]], "rodar": "Na pasta previsaoquefecha: <code>pip install -r requirements.txt</code>, <code>python previsao.py</code> (cerca de cinco minutos) e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. A base por estado foi tirada dos arquivos do projeto Onde a estrada mata.", "fonte": "Fonte: Polícia Rodoviária Federal, <a href=\"https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf\">dados abertos de acidentes</a>, janeiro de 2007 a novembro de 2026."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>
