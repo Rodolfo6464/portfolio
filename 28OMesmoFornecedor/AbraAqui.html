@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O mesmo fornecedor com vários nomes · Abra aqui</title>
+<style>
+:root{--bg:#FBF6F1;--card:#FFFFFF;--ink:#2A1F1B;--ink2:#6B5650;--line:#E8DCD3;--wine:#7A1F2B;--wine2:#5E1620;--soft:#F5E6DC;--cool:#7C8B99}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+.top{font-size:13px;color:var(--ink2);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{font-size:18px;color:var(--ink2);margin:0;max-width:62ch}
+h2{font-size:22px;letter-spacing:-.01em;margin:44px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
+.kpi span{font-size:14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.f{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.f .b{height:8px;border-radius:4px}
+.f .b.up{background:var(--wine)}.f .b.dn{background:var(--cool)}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.qa p{margin:10px 0 0;color:var(--ink2)}
+.passos{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px 16px 70px}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center}
+.passos li>b{display:block;font-size:17px;margin-bottom:4px}
+.passos p{margin:0;color:var(--ink2)}
+figure{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+tr:last-child td{border-bottom:0}
+td code,.tec code{font:600 14px Consolas,Menlo,monospace;color:var(--wine2)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px}td code{overflow-wrap:anywhere;font-size:12px}}
+.tec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink2)}
+.rod{margin-top:40px;font-size:13px;color:var(--ink2)}
+.zap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.zap a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}
+.zap a:hover,.zap a:focus-visible{background:var(--wine2)}
+.zap span{color:var(--ink2);font-size:14px}
+
+a{color:var(--wine)}.zap a{color:#fff}.nav{font-size:13px;color:var(--ink2)}.tab{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><div class="w">
+<div class="top">Rodolfo Ribeiro · Analista de Dados</div>
+<h1>O mesmo fornecedor com vários nomes</h1>
+<p class="lede">Duas bases do governo escrevem o nome da mesma empresa de jeitos diferentes. Este projeto liga uma à outra só por nome e cidade e usa o CNPJ, escondido do modelo, para medir o acerto.</p>
+<div class="kpis" id="kpis"></div>
+<h2>O resultado</h2>
+<p class="nota" style="margin-top:-4px">Passe o mouse (ou toque) nos gráficos para ver os números.</p>
+<div id="graficos"></div>
+<h2>Perguntas</h2>
+<div class="qa" id="perguntas"></div>
+<h2>Como foi feito</h2>
+<ol class="passos" id="passos"></ol>
+<h2>Como conferi os números</h2>
+<div class="tab"><table id="conferencia"></table></div>
+<h2>O que tem na pasta</h2>
+<div class="tab"><table id="arquivos"></table></div>
+<h2>Para quem quer rodar</h2>
+<div class="tec" id="rodar"></div>
+<div class="zap"><a id="zap" target="_blank" rel="noopener">Falar com Rodolfo no WhatsApp</a><span>WhatsApp (84) 99674-0093</span></div>
+<p class="rod" id="fonte"></p>
+</div>
+<script>
+// Gráficos da página em HTML e SVG, com os números num quadro ao passar o mouse (ou tocar, ou focar pelo teclado).
+const GR = (() => {
+  const css = `
+.gr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.gr h3{font-size:17px;margin:0 0 4px}
+.gr .sub{font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.traco{width:0;height:12px;border-left:2px dashed var(--cool);border-radius:0}
+.glin{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 64px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.glin .gtr,.gcol .gg{position:relative;cursor:default}
+.glin .gtr{display:grid;gap:3px}
+.glin .gb{height:14px;border-radius:4px;min-width:2px}
+.glin .gv{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.glin .gtr:focus,.gcol .gg:focus{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+.glin .gtr:hover .gb,.glin .gtr:focus .gb,.gcol .gg:hover .gc,.gcol .gg:focus .gc{filter:brightness(1.12)}
+.gref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--cool)}
+.gdiv{display:grid;grid-template-columns:1fr 1fr}
+.gdiv .gn{display:flex;justify-content:flex-end;border-right:1px solid var(--line)}
+.gcol{position:relative;display:flex;align-items:flex-end;gap:6px;height:240px;border-bottom:1px solid var(--line);margin:8px 0 0 34px}
+.gcol .gg{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.gcol .gg.pilha{flex-direction:column-reverse;justify-content:flex-start;align-items:stretch}
+.gcol .gc{flex:1;max-width:44px;border-radius:3px 3px 0 0;min-height:1px}
+.gcol .gg.pilha .gc{max-width:none;border-radius:0;flex:none}
+.gcol .ry{position:absolute;left:-34px;width:30px;text-align:right;font-size:11px;color:var(--ink2);transform:translateY(50%)}
+.gcol .rl{position:absolute;left:0;right:0;border-top:1px solid #F0E6DF;pointer-events:none}
+.gcol .rf{position:absolute;left:0;right:0;border-top:2px dashed var(--cool);pointer-events:none}
+.xs{display:flex;gap:6px;margin:4px 0 0 34px;font-size:11px;color:var(--ink2)}
+.xs span{flex:1;text-align:center;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:clip}.xs.rot span{overflow:visible}
+.xs.rot span{writing-mode:vertical-rl;transform:rotate(180deg);height:46px;text-align:left}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#2A1F1B;color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .1s}
+.tip b{display:block;margin-bottom:2px}
+svg.lc{display:block;width:100%;height:280px;overflow:visible}
+@media(max-width:600px){.glin{grid-template-columns:minmax(0,118px) minmax(0,1fr) 52px;font-size:13px}.gcol{height:200px;gap:3px}.xs{gap:3px}}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const br = (x, c = 1) => x.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+  const pct = (x, c = 1) => br(x * 100, c) + "%";
+  function mover(x, y) {
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+    tip.style.top = (y + h + 20 > innerHeight ? y - h - 12 : y + 14) + "px";
+  }
+  function dica(el, html) {
+    el.tabIndex = 0;
+    el.addEventListener("pointerenter", e => { tip.innerHTML = html(); tip.style.opacity = 1; mover(e.clientX, e.clientY); });
+    el.addEventListener("pointermove", e => mover(e.clientX, e.clientY));
+    el.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+    el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); tip.innerHTML = html(); tip.style.opacity = 1; mover(r.left, r.bottom); });
+    el.addEventListener("blur", () => { tip.style.opacity = 0; });
+  }
+  addEventListener("scroll", () => { tip.style.opacity = 0; }, {passive: true});
+
+  // barras deitadas: linhas = [{rotulo, valor, barras: [{v, cor}], ref, dica}]
+  function barras(box, linhas, max) {
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr" data-i="${i}">` +
+      l.barras.map(b => `<div class="gb" style="width:${Math.max(0.4, b.v / max * 100)}%;background:${b.cor}"></div>`).join("") +
+      (l.ref != null ? `<div class="gref" style="left:${l.ref / max * 100}%"></div>` : "") + `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // barras com sinal, a partir do zero no meio: linhas = [{rotulo, valor, v, cor, dica}]
+  function divergentes(box, linhas) {
+    const max = Math.max(...linhas.map(l => Math.abs(l.v)));
+    box.innerHTML = linhas.map((l, i) => `<div class="glin"><span>${esc(l.rotulo)}</span><div class="gtr gdiv" data-i="${i}">` +
+      `<div class="gn">${l.v < 0 ? `<div class="gb" style="width:${Math.abs(l.v) / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `<div>${l.v >= 0 ? `<div class="gb" style="width:${l.v / max * 100}%;background:${l.cor}"></div>` : ""}</div>` +
+      `</div><span class="gv">${l.valor}</span></div>`).join("");
+    box.querySelectorAll(".gtr").forEach(el => dica(el, () => linhas[+el.dataset.i].dica));
+  }
+
+  // colunas: {rotulos, series: [{cor, v: [] , cores?: []}], max, pilha, ref, grade: [valores], fy, girar, dica(i)}
+  function colunas(box, o) {
+    const n = o.rotulos.length, y = v => v / o.max * 100;
+    let s = `<div class="gcol">`;
+    for (const g of o.grade || []) s += `<div class="rl" style="bottom:${y(g)}%"></div><span class="ry" style="bottom:${y(g)}%">${o.fy(g)}</span>`;
+    if (o.ref != null) s += `<div class="rf" style="bottom:${y(o.ref)}%"></div>`;
+    for (let i = 0; i < n; i++) {
+      s += `<div class="gg${o.pilha ? " pilha" : ""}" data-i="${i}">` + o.series.map(se =>
+        `<div class="gc" style="height:${Math.max(0, y(se.v[i]))}%;background:${se.cores ? se.cores[i] : se.cor}"></div>`).join("") + `</div>`;
+    }
+    s += `</div><div class="xs${o.girar ? " rot" : ""}">` + o.rotulos.map(r => `<span>${esc(r)}</span>`).join("") + `</div>`;
+    box.innerHTML = s;
+    box.querySelectorAll(".gg").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+  }
+
+  // linhas em SVG, redesenhadas na largura do quadro: {rotulos, series: [{cor, v: [], tracejada}], ymin, ymax, passo, fy, dica(i)}
+  function linhas(svg, o) {
+    function desenhar() {
+      if (svg.clientWidth < 80) return;
+      const W = svg.clientWidth, H = 280, ml = 44, mr = 12, mt = 10, mb = 28, n = o.rotulos.length;
+      const x = i => ml + i * (W - ml - mr) / (n - 1), y = v => mt + (1 - (v - o.ymin) / (o.ymax - o.ymin)) * (H - mt - mb);
+      let s = "";
+      for (let v = o.ymin; v <= o.ymax + 1e-9; v += o.passo)
+        s += `<line x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}" stroke="#E8DCD3"/><text x="${ml - 6}" y="${y(v) + 4}" font-size="11" fill="#6B5650" text-anchor="end">${o.fy(v)}</text>`;
+      const salto = Math.ceil(n * 46 / (W - ml - mr));
+      o.rotulos.forEach((r, i) => { if (i % salto) return; s += `<text x="${x(i)}" y="${H - 8}" font-size="11" fill="#6B5650" text-anchor="middle">${esc(r)}</text>`; });
+      for (const se of o.series) {
+        let p = ""; se.v.forEach((v, i) => { if (v != null) p += (i && se.v[i - 1] != null ? "L" : "M") + x(i) + " " + y(v); });
+        s += `<path fill="none" stroke="${se.cor}" stroke-width="2.5"${se.tracejada ? ' stroke-dasharray="6 5"' : ""} d="${p}"/>`;
+        if (!se.tracejada && n <= 26) s += se.v.map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${se.cor}"/>`).join("");
+      }
+      const lw = (W - ml - mr) / (n - 1);
+      s += o.rotulos.map((_, i) => `<rect class="hit" data-i="${i}" x="${x(i) - lw / 2}" y="${mt}" width="${lw}" height="${H - mt - mb}" fill="transparent"/>`).join("");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = s;
+      svg.querySelectorAll(".hit").forEach(el => dica(el, () => o.dica(+el.dataset.i)));
+    }
+    const ro = new ResizeObserver(desenhar); ro.observe(svg);
+  }
+  // pontos com longitude e latitude: {fundo: [[lon, lat]], destaque: [{lon, lat, r, cor, dica}], limites: [lon0, lon1, lat0, lat1]}
+  function mapa(box, o) {
+    const [a, b, c, d] = o.limites, k = Math.cos((c + d) / 2 * Math.PI / 180), L = 700, A = L * (d - c) / ((b - a) * k);
+    const x = v => (v - a) / (b - a) * L, y = v => (d - v) / (d - c) * A;
+    box.innerHTML = `<svg viewBox="0 0 ${L} ${A}" style="display:block;width:100%;max-width:${o.largura || 700}px;margin:0 auto" role="img"><path d="${o.fundo.map(p => `M${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}h0`).join("")}" stroke="#B8C2CC" stroke-width="${o.ponto || 2.6}" stroke-linecap="round"/>` +
+      o.destaque.map((p, i) => `<circle class="gm" data-i="${i}" cx="${x(p.lon)}" cy="${y(p.lat)}" r="${p.r}" fill="${p.cor}" fill-opacity=".8" stroke="#fff"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => o.destaque[+el.dataset.i].dica));
+  }
+  // rede: {pontos: [{x, y, r, cor, dica}], fios: [[i, j]]} com x e y de 0 a 100
+  function rede(box, o) {
+    const e = v => v * 7, p = o.pontos;
+    box.innerHTML = `<svg viewBox="0 0 700 700" style="display:block;width:100%;max-width:620px;margin:0 auto" role="img"><path d="${o.fios.map(f => `M${e(p[f[0]].x).toFixed(1)} ${e(p[f[0]].y).toFixed(1)}L${e(p[f[1]].x).toFixed(1)} ${e(p[f[1]].y).toFixed(1)}`).join("")}" stroke="#D9CFC7" stroke-width=".7" fill="none"/>` +
+      p.map((q, i) => `<circle class="gm" data-i="${i}" cx="${e(q.x)}" cy="${e(q.y)}" r="${q.r}" fill="${q.cor}" stroke="#fff" stroke-width=".6"/>`).join("") + `</svg>`;
+    box.querySelectorAll(".gm").forEach(el => dica(el, () => p[+el.dataset.i].dica));
+  }
+  return {barras, divergentes, colunas, linhas, mapa, rede, esc, br, pct};
+})();
+
+const S = {"titulo": "O mesmo fornecedor com vários nomes", "resumo": "Duas bases do governo escrevem o nome da mesma empresa de jeitos diferentes. Este projeto liga uma à outra só por nome e cidade e usa o CNPJ, escondido do modelo, para medir o acerto.", "kpis": [["60%", "é o que se acha procurando o nome exatamente igual"], ["90%", "com nome limpo e semelhança de texto, com 95% de precisão"], ["1.835x", "menos comparações, sem perder quase nada: 0,8 milhão em vez de 1,5 bilhão"], ["9.754", "fornecedores estão mesmo nas duas bases"]], "graficos": [{"tipo": "barras", "titulo": "Limpar o nome levou o alcance de 60% para 83%; o método mais sofisticado não passou da regra simples", "sub": "Metade das empresas, separada para o teste. Alcance é quantos dos que existem foram achados; precisão, quantos dos achados estão certos.", "legenda": [["alcance", "#7A1F2B"], ["precisão", "#B8C2CC"]], "linhas": [{"rotulo": "Nome igual", "valor": "60% e 99%", "barras": [{"v": 60.0203, "cor": "#7A1F2B"}, {"v": 98.798, "cor": "#B8C2CC"}], "dica": "<b>Nome igual</b>certos: 2.959 de 4.930<br>errados: 36<br>nota combinada (F1): 74,7"}, {"rotulo": "Nome limpo", "valor": "83% e 98%", "barras": [{"v": 83.4686, "cor": "#7A1F2B"}, {"v": 98.1632, "cor": "#B8C2CC"}], "dica": "<b>Nome limpo</b>certos: 4.115 de 4.930<br>errados: 77<br>nota combinada (F1): 90,2"}, {"rotulo": "Semelhança de texto", "valor": "90% e 95%", "barras": [{"v": 89.716, "cor": "#7A1F2B"}, {"v": 95.3027, "cor": "#B8C2CC"}], "dica": "<b>Semelhança de texto</b>certos: 4.423 de 4.930<br>errados: 218<br>nota combinada (F1): 92,4"}, {"rotulo": "Palavras com peso", "valor": "86% e 96%", "barras": [{"v": 86.4909, "cor": "#7A1F2B"}, {"v": 96.036, "cor": "#B8C2CC"}], "dica": "<b>Palavras com peso</b>certos: 4.264 de 4.930<br>errados: 176<br>nota combinada (F1): 91,0"}, {"rotulo": "Modelo probabilístico", "valor": "84% e 94%", "barras": [{"v": 83.7728, "cor": "#7A1F2B"}, {"v": 94.4648, "cor": "#B8C2CC"}], "dica": "<b>Modelo probabilístico</b>certos: 4.130 de 4.930<br>errados: 242<br>nota combinada (F1): 88,8"}]}, {"tipo": "linhas", "titulo": "Baixar o corte acha mais, mas erra muito mais: a precisão cai de 95% para 73%", "sub": "Semelhança de texto, por corte exigido. O escolhido foi 0,970.", "legenda": [["alcance", "#7A1F2B"], ["precisão", "#B8C2CC"]], "rotulos": ["0,850", "0,855", "0,860", "0,865", "0,870", "0,875", "0,880", "0,885", "0,890", "0,895", "0,900", "0,905", "0,910", "0,915", "0,920", "0,925", "0,930", "0,935", "0,940", "0,945", "0,950", "0,955", "0,960", "0,965", "0,970", "0,975", "0,980", "0,985", "0,990", "0,995", "1,000"], "ymin": 50, "ymax": 100, "passo": 10, "fmt": {"suf": "%"}, "series": [{"cor": "#7A1F2B", "v": [96.8154, 96.7748, 96.7748, 96.7546, 96.6126, 96.4909, 96.3895, 96.2272, 96.0041, 95.7404, 95.6592, 95.2738, 95.071, 94.6856, 94.4422, 94.0974, 93.8337, 93.4686, 93.002, 92.7383, 92.211, 91.6227, 91.0548, 90.2637, 89.716, 88.9655, 88.1947, 87.4442, 86.6937, 86.2069, 85.6389]}, {"cor": "#B8C2CC", "v": [58.464, 59.6972, 61.0336, 62.4918, 63.8986, 65.209, 66.7791, 68.259, 69.9217, 71.5802, 73.2412, 75.0919, 76.7103, 78.0863, 79.726, 81.8454, 83.9869, 85.5869, 87.5668, 89.1054, 90.8473, 92.2778, 93.7161, 94.4598, 95.3027, 96.3956, 97.2925, 97.6444, 98.2077, 98.3796, 98.4838]}], "dicas": ["<b>corte 0,850</b>alcance: 96,8%<br>precisão: 58,5%<br>errados: 3.391", "<b>corte 0,855</b>alcance: 96,8%<br>precisão: 59,7%<br>errados: 3.221", "<b>corte 0,860</b>alcance: 96,8%<br>precisão: 61,0%<br>errados: 3.046", "<b>corte 0,865</b>alcance: 96,8%<br>precisão: 62,5%<br>errados: 2.863", "<b>corte 0,870</b>alcance: 96,6%<br>precisão: 63,9%<br>errados: 2.691", "<b>corte 0,875</b>alcance: 96,5%<br>precisão: 65,2%<br>errados: 2.538", "<b>corte 0,880</b>alcance: 96,4%<br>precisão: 66,8%<br>errados: 2.364", "<b>corte 0,885</b>alcance: 96,2%<br>precisão: 68,3%<br>errados: 2.206", "<b>corte 0,890</b>alcance: 96,0%<br>precisão: 69,9%<br>errados: 2.036", "<b>corte 0,895</b>alcance: 95,7%<br>precisão: 71,6%<br>errados: 1.874", "<b>corte 0,900</b>alcance: 95,7%<br>precisão: 73,2%<br>errados: 1.723", "<b>corte 0,905</b>alcance: 95,3%<br>precisão: 75,1%<br>errados: 1.558", "<b>corte 0,910</b>alcance: 95,1%<br>precisão: 76,7%<br>errados: 1.423", "<b>corte 0,915</b>alcance: 94,7%<br>precisão: 78,1%<br>errados: 1.310", "<b>corte 0,920</b>alcance: 94,4%<br>precisão: 79,7%<br>errados: 1.184", "<b>corte 0,925</b>alcance: 94,1%<br>precisão: 81,8%<br>errados: 1.029", "<b>corte 0,930</b>alcance: 93,8%<br>precisão: 84,0%<br>errados: 882", "<b>corte 0,935</b>alcance: 93,5%<br>precisão: 85,6%<br>errados: 776", "<b>corte 0,940</b>alcance: 93,0%<br>precisão: 87,6%<br>errados: 651", "<b>corte 0,945</b>alcance: 92,7%<br>precisão: 89,1%<br>errados: 559", "<b>corte 0,950</b>alcance: 92,2%<br>precisão: 90,8%<br>errados: 458", "<b>corte 0,955</b>alcance: 91,6%<br>precisão: 92,3%<br>errados: 378", "<b>corte 0,960</b>alcance: 91,1%<br>precisão: 93,7%<br>errados: 301", "<b>corte 0,965</b>alcance: 90,3%<br>precisão: 94,5%<br>errados: 261", "<b>corte 0,970</b>alcance: 89,7%<br>precisão: 95,3%<br>errados: 218", "<b>corte 0,975</b>alcance: 89,0%<br>precisão: 96,4%<br>errados: 164", "<b>corte 0,980</b>alcance: 88,2%<br>precisão: 97,3%<br>errados: 121", "<b>corte 0,985</b>alcance: 87,4%<br>precisão: 97,6%<br>errados: 104", "<b>corte 0,990</b>alcance: 86,7%<br>precisão: 98,2%<br>errados: 78", "<b>corte 0,995</b>alcance: 86,2%<br>precisão: 98,4%<br>errados: 70", "<b>corte 1,000</b>alcance: 85,6%<br>precisão: 98,5%<br>errados: 65"]}, {"tipo": "tabela", "titulo": "A mesma empresa, escrita de dois jeitos", "sub": "Pares que o modelo probabilístico ligou e o CNPJ confirmou.", "cab": ["Na nota fiscal", "No cadastro de pagamentos"], "linhas": [["SANE IND E COM DE MOV E EQUIP LTDA", "SANE INDUSTRIA E COMERCIO DE MOVEIS E EQUIPAMENTOS…"], ["FF STAEVIE COMBUSTIVEIS LTDA - JC", "F.F.STAEVIE COMBUSTIVEIS LTDA EM RECUPERACAO…"], ["FF STAEVIE COMBUSTIVEIS LTDA - ST", "F.F.STAEVIE COMBUSTIVEIS LTDA EM RECUPERACAO…"], ["GONCALVES E DIAS LTDA - POSTO PARA VIP", "GONCALVES & DIAS LTDA"], ["MOLNLYCKE HC VENDA DE PROD MED LTDA", "MOLNLYCKE HEALTH CARE VENDA DE PRODUTOS MEDICOS LTDA"], ["CIA GESTAO RECURSOS HIDRICOS EST CEARA", "CIA DE GESTAO DOS RECURSOS HIDRICOS EST DO CEARA…"], ["FUFAMED COM E IMP MEDICO HOSP EIRELI", "FUFAMED COMERCIO E IMPORTACAO MEDICO HOSPITALAR LTDA"]]}, {"tipo": "tabela", "titulo": "E empresas diferentes que parecem a mesma", "sub": "Erros do modelo probabilístico: nomes quase iguais, CNPJ diferente.", "cab": ["Na nota fiscal", "No cadastro de pagamentos"], "linhas": [["WEG TINTAS LTDA (Guaramirim)", "WEG TINTAS LTDA (Guaramirim)"], ["POSTO MAIOCHI BARRA VELHA NORTE LTDA (Barra Velha)", "POSTO MAIOCHI BARRA VELHA SUL LTDA (Barra Velha)"], ["AROTEC S/A INDUSTRIA E COMERCIO (Cotia)", "AROTEC INDUSTRIA E COMERCIO LTDA (Cotia)"], ["A C COMERCIO LTDA (Sao Luis)", "C. J. COMERCIO LTDA (São Luís)"], ["E S DA SILVA COMERCIO E SERVICOS LTDA (Itaituba)", "A. R. DA SILVA COMERCIO E SERVICOS LTDA (Itaituba)"], ["ELETRICA VIME LTDA (Divinopolis)", "ELETRICA VILEMAR LTDA (Divinópolis)"]]}], "perguntas": [["Para que serve ligar sem CNPJ?", "Planilhas de fornecedor, contratos antigos e cadastros de sistemas diferentes muitas vezes não têm CNPJ. Aqui ele existe, e por isso dá para medir se o método funciona antes de usá-lo onde não existe."], ["Por que o modelo mais sofisticado perdeu?", "O Splink combina várias pistas, como nome, nascimento e endereço. Aqui só há nome e cidade, e a cidade muda quando a empresa tem filial. Com pouca pista, uma boa limpeza resolve quase tudo. Minha primeira configuração estava errada e dava peso quase infinito ao estado; corrigi, e mesmo assim ele não passou da regra simples."], ["O que a limpeza faz?", "Tira acento, pontuação e o tipo da empresa, abre abreviações como IND, COM e HOSP e junta letras soltas."], ["Quanto erra?", "Com o corte escolhido, 218 de 4.641 ligações estão erradas. Para pagar ou punir alguém, eu exigiria nome e cidade iguais: a precisão passa de 99%, e o alcance cai para 64%."], ["Escolhi o corte olhando o resultado?", "Não. O corte sai de metade das empresas, e o placar, da outra metade."], ["Tem dado de pessoa?", "Não. Saíram CPFs, empresários individuais e nomes sem palavra de empresa. O CNPJ foi trocado por um número."], ["Quais são os limites?", "A lista de abreviações foi feita olhando nomes reais, então ajuda mais em compras públicas. Três meses de notas. Mudança completa de nome não tem como ser achada por texto."]], "passos": [["Juntar as bases", "501 mil notas fiscais de agosto a outubro de 2026 e 849 mil pagamentos do Portal da Transparência."], ["Limpar os nomes", "Sobram 37.646 fornecedores nas notas e 38.885 no cadastro."], ["Comparar só o que faz sentido", "Três filtros mantêm 98,4% dos pares certos ao alcance."], ["Ligar de cinco jeitos", "Do nome igual ao modelo probabilístico treinado sem gabarito."], ["Medir com o CNPJ", "Ajuste em metade das empresas e teste na outra."]], "conferencia": [["Placar refeito em Python puro", "igual, a partir das ligações gravadas"], ["O modelo não enxerga o gabarito", "um teste embaralha o CNPJ e as ligações não mudam"], ["Nome igual e cidade igual", "99,9% de acerto, como se espera"], ["Dados sem CPF nem CNPJ", "um teste varre os arquivos"]], "arquivos": [["ligar.py", "Limpeza, cinco métodos e placar", "Python"], ["preparar.py", "Monta as listas sem CNPJ e sem pessoas", "Python"], ["dados/", "Notas, cadastro e gabarito", "Excel"], ["saida/", "Placar, curva e ligações", "Excel"], ["tests/", "Testes", "pytest"]], "rodar": "Na pasta mesmofornecedor: <code>pip install -r requirements.txt</code>, <code>python ligar.py</code> (menos de um minuto) e <code>python gerarpagina.py</code>. <code>python -m pytest -q</code> roda os testes. Para refazer os dados, <code>python baixar.py</code> e <code>python preparar.py</code>.", "fonte": "Fonte: Controladoria-Geral da União, Portal da Transparência, <a href=\"https://portaldatransparencia.gov.br/download-de-dados/notas-fiscais\">notas fiscais</a> e <a href=\"https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares\">emendas por favorecido</a>."};
+const $ = id => document.getElementById(id), W = "#7A1F2B";
+$("kpis").innerHTML = S.kpis.map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("perguntas").innerHTML = S.perguntas.map((q, i) => `<details${i ? "" : " open"}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("passos").innerHTML = S.passos.map(p => `<li><b>${p[0]}</b><p>${p[1]}</p></li>`).join("");
+const tabela = (cab, linhas, num) => `<thead><tr>${cab.map((c, i) => `<th${num && i ? ' class="n"' : ""}>${c}</th>`).join("")}</tr></thead><tbody>` +
+  linhas.map(l => `<tr>${l.map((c, i) => `<td${num && i ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+$("conferencia").innerHTML = tabela(["Conferência", "Resultado"], S.conferencia);
+$("arquivos").innerHTML = tabela(["Arquivo", "O que é", "Abre com"], S.arquivos.map(a => [`<code>${a[0]}</code>`, a[1], a[2]]));
+$("rodar").innerHTML = S.rodar; $("fonte").innerHTML = S.fonte;
+$("zap").href = "https://wa.me/5584996740093?text=" + encodeURIComponent(`Olá, Rodolfo! Vi seu projeto ${document.querySelector("h1").textContent} e gostaria de conversar.`);
+for (const g of S.graficos) {
+  const d = document.createElement("div"); d.className = "gr";
+  d.innerHTML = `<h3>${g.titulo}</h3><p class="sub">${g.sub}</p>` + (g.legenda ? `<div class="leg">${g.legenda.map(l => `<span><i style="background:${l[1]}"></i>${l[0]}</span>`).join("")}</div>` : "") +
+    (g.tipo === "linhas" ? `<svg class="lc" role="img"></svg>` : `<div class="cx"></div>`);
+  $("graficos").appendChild(d);
+  const f = g.fmt || {}, fy = v => (f.pre || "") + GR.br(v, f.c || 0) + (f.suf || ""), cx = d.querySelector(".cx,.lc");
+  if (g.tipo === "linhas") { cx.setAttribute("aria-label", g.titulo); GR.linhas(cx, {...g, fy, dica: i => g.dicas[i]}); }
+  else if (g.tipo === "colunas") GR.colunas(cx, {...g, fy, dica: i => g.dicas[i]});
+  else if (g.tipo === "mapa") GR.mapa(cx, g);
+  else if (g.tipo === "rede") GR.rede(cx, g);
+  else if (g.tipo === "tabela") cx.innerHTML = `<div class="tab"><table>${tabela(g.cab, g.linhas, true)}</table></div>`;
+  else GR.barras(cx, g.linhas.map(l => ({...l, barras: l.barras || [{v: l.v, cor: l.cor || "#B8C2CC"}]})), g.max || 1.05 * Math.max(...g.linhas.flatMap(l => (l.barras || [l]).map(b => b.v))));
+}
+</script></body></html>

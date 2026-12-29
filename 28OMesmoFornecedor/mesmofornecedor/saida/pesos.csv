@@ -1,0 +1,10 @@
+comparacao;nivel;m;u
+limpo;Exact match on limpo;0.8874;0.0000
+limpo;Jaro-Winkler distance of limpo >= 0.97;0.0463;0.0000
+limpo;Jaro-Winkler distance of limpo >= 0.94;0.0427;0.0000
+limpo;Jaro-Winkler distance of limpo >= 0.9;0.0065;0.0001
+limpo;Jaro-Winkler distance of limpo >= 0.85;0.0000;0.0004
+limpo;All other comparisons;0.0170;0.9995
+lugar;Exact match on cidade;0.8425;0.0122
+lugar;Exact match on uf;0.1486;0.0596
+lugar;All other comparisons;0.0089;0.9282

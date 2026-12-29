@@ -1,0 +1,4 @@
+splink>=5
+duckdb>=1.4
+pandas>=2.2
+pytest
