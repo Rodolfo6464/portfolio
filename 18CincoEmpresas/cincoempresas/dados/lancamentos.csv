@@ -1,0 +1,1883 @@
+empresa;mes;conta;contraparte;valor;historico
+ALI;0;1.01;;6200000.00;Saldo de abertura
+ALI;0;1.02;;19500000.00;Saldo de abertura
+ALI;0;1.04;;14800000.00;Saldo de abertura
+ALI;0;1.08;;42000000.00;Saldo de abertura
+ALI;0;1.09;;-11500000.00;Saldo de abertura
+ALI;0;2.01;;-9800000.00;Saldo de abertura
+ALI;0;2.03;;-15000000.00;Saldo de abertura
+ALI;0;2.05;;-1100000.00;Saldo de abertura
+ALI;0;2.06;;-2300000.00;Saldo de abertura
+ALI;0;3.01;;-25000000.00;Saldo de abertura
+ALI;0;3.02;;-17800000.00;Saldo de abertura
+LOG;0;1.01;;1900000.00;Saldo de abertura
+LOG;0;1.02;;4100000.00;Saldo de abertura
+LOG;0;1.08;;27000000.00;Saldo de abertura
+LOG;0;1.09;;-8200000.00;Saldo de abertura
+LOG;0;2.01;;-1600000.00;Saldo de abertura
+LOG;0;2.03;;-4000000.00;Saldo de abertura
+LOG;0;2.05;;-900000.00;Saldo de abertura
+LOG;0;2.06;;-500000.00;Saldo de abertura
+LOG;0;3.01;;-8000000.00;Saldo de abertura
+LOG;0;3.02;;-9800000.00;Saldo de abertura
+VAR;0;1.01;;2400000.00;Saldo de abertura
+VAR;0;1.02;;5600000.00;Saldo de abertura
+VAR;0;1.04;;7900000.00;Saldo de abertura
+VAR;0;1.08;;9500000.00;Saldo de abertura
+VAR;0;1.09;;-2600000.00;Saldo de abertura
+VAR;0;2.01;;-4200000.00;Saldo de abertura
+VAR;0;2.05;;-800000.00;Saldo de abertura
+VAR;0;2.06;;-900000.00;Saldo de abertura
+VAR;0;3.01;;-6000000.00;Saldo de abertura
+VAR;0;3.02;;-10900000.00;Saldo de abertura
+USA;0;1.01;;420000.00;Saldo de abertura
+USA;0;1.02;;610000.00;Saldo de abertura
+USA;0;1.04;;550000.00;Saldo de abertura
+USA;0;1.08;;380000.00;Saldo de abertura
+USA;0;1.09;;-90000.00;Saldo de abertura
+USA;0;2.01;;-210000.00;Saldo de abertura
+USA;0;2.05;;-40000.00;Saldo de abertura
+USA;0;3.01;;-1000000.00;Saldo de abertura
+USA;0;3.02;;-620000.00;Saldo de abertura
+LOG;0;1.01;;1000000.00;Empréstimo recebido da holding em 2024
+LOG;0;1.08;;9000000.00;Empréstimo recebido da holding em 2024
+LOG;0;2.04;HOL;-10000000.00;Empréstimo recebido da holding em 2024
+VAR;0;1.01;;600000.00;Empréstimo recebido da holding em 2024
+VAR;0;1.08;;5400000.00;Empréstimo recebido da holding em 2024
+VAR;0;2.04;HOL;-6000000.00;Empréstimo recebido da holding em 2024
+HOL;0;1.01;;3100000.00;Saldo de abertura
+HOL;0;1.06;LOG;10000000.00;Saldo de abertura
+HOL;0;1.06;VAR;6000000.00;Saldo de abertura
+HOL;0;1.10;ALI;42800000.00;Saldo de abertura
+HOL;0;1.10;LOG;14240000.00;Saldo de abertura
+HOL;0;1.10;VAR;10140000.00;Saldo de abertura
+HOL;0;1.10;USA;10031526.00;Saldo de abertura
+HOL;0;1.11;;4200000.00;Saldo de abertura
+HOL;0;2.05;;-100000.00;Saldo de abertura
+HOL;0;3.01;;-60000000.00;Saldo de abertura
+HOL;0;3.03;;-1845526.00;Saldo de abertura
+HOL;0;3.02;;-38566000.00;Saldo de abertura
+ALI;1;1.03;VAR;3616632.63;Venda de mercadorias ao Varejo
+ALI;1;4.02;VAR;-3616632.63;Venda de mercadorias ao Varejo
+ALI;1;1.03;USA;1644856.18;Exportação para a empresa americana
+ALI;1;4.02;USA;-1644856.18;Exportação para a empresa americana
+ALI;1;5.01;;3946116.61;Custo das mercadorias vendidas ao grupo
+ALI;1;1.04;;-3946116.61;Custo das mercadorias vendidas ao grupo
+VAR;1;1.04;ALI;3616632.63;Compra de mercadorias de Alimentos
+VAR;1;2.02;ALI;-3616632.63;Compra de mercadorias de Alimentos
+USA;1;1.04;ALI;273150.25;Compra de mercadorias de Alimentos
+USA;1;2.02;ALI;-273150.25;Compra de mercadorias de Alimentos
+LOG;1;1.03;ALI;557000.34;Frete prestado ao grupo
+LOG;1;4.03;ALI;-557000.34;Frete prestado ao grupo
+ALI;1;5.02;LOG;557000.34;Frete contratado da Logística
+ALI;1;2.02;LOG;-557000.34;Frete contratado da Logística
+LOG;1;1.03;VAR;184060.06;Frete prestado ao grupo
+LOG;1;4.03;VAR;-184060.06;Frete prestado ao grupo
+VAR;1;5.02;LOG;184060.06;Frete contratado da Logística
+VAR;1;2.02;LOG;-184060.06;Frete contratado da Logística
+ALI;1;1.03;USA;-52362.91;Atualização da exportação pelo câmbio de fechamento
+ALI;1;6.04;;52362.91;Atualização da exportação pelo câmbio de fechamento
+ALI;1;1.02;;15984595.94;Vendas a clientes
+ALI;1;4.01;;-15984595.94;Vendas a clientes
+ALI;1;4.04;;1918151.51;Impostos sobre vendas
+ALI;1;2.06;;-1918151.51;Impostos sobre vendas
+ALI;1;1.01;;16303080.81;Recebimento de clientes
+ALI;1;1.02;;-16303080.81;Recebimento de clientes
+ALI;1;1.04;;17214236.53;Compra de matéria-prima
+ALI;1;2.01;;-17214236.53;Compra de matéria-prima
+ALI;1;5.01;;10549833.32;Custo das vendas a clientes
+ALI;1;1.04;;-10549833.32;Custo das vendas a clientes
+ALI;1;2.01;;18169643.26;Pagamento a fornecedores
+ALI;1;1.01;;-18169643.26;Pagamento a fornecedores
+ALI;1;5.03;;1228289.28;Folha de pagamento
+ALI;1;1.01;;-1228289.28;Folha de pagamento
+ALI;1;5.04;;712862.84;Despesas administrativas
+ALI;1;1.01;;-712862.84;Despesas administrativas
+ALI;1;5.05;;360000.00;Depreciação
+ALI;1;1.09;;-360000.00;Depreciação
+ALI;1;6.03;;172500.00;Juros bancários
+ALI;1;1.01;;-172500.00;Juros bancários
+LOG;1;1.02;;3121636.68;Vendas a clientes
+LOG;1;4.01;;-3121636.68;Vendas a clientes
+LOG;1;4.04;;249730.93;Impostos sobre vendas
+LOG;1;2.06;;-249730.93;Impostos sobre vendas
+LOG;1;1.01;;3787836.33;Recebimento de clientes
+LOG;1;1.02;;-3787836.33;Recebimento de clientes
+LOG;1;5.01;;1560818.34;Combustível e manutenção
+LOG;1;2.01;;-1560818.34;Combustível e manutenção
+LOG;1;2.01;;1614461.46;Pagamento a fornecedores
+LOG;1;1.01;;-1614461.46;Pagamento a fornecedores
+LOG;1;5.03;;795038.52;Folha de pagamento
+LOG;1;1.01;;-795038.52;Folha de pagamento
+LOG;1;5.04;;230384.36;Despesas administrativas
+LOG;1;1.01;;-230384.36;Despesas administrativas
+LOG;1;5.05;;300000.00;Depreciação
+LOG;1;1.09;;-300000.00;Depreciação
+LOG;1;6.03;;46000.00;Juros bancários
+LOG;1;1.01;;-46000.00;Juros bancários
+VAR;1;1.02;;8154918.90;Vendas a clientes
+VAR;1;4.01;;-8154918.90;Vendas a clientes
+VAR;1;4.04;;897041.08;Impostos sobre vendas
+VAR;1;2.06;;-897041.08;Impostos sobre vendas
+VAR;1;1.01;;9269713.50;Recebimento de clientes
+VAR;1;1.02;;-9269713.50;Recebimento de clientes
+VAR;1;1.04;;3917860.17;Compra de outros fornecedores
+VAR;1;2.01;;-3917860.17;Compra de outros fornecedores
+VAR;1;5.01;;5545344.85;Custo das vendas a clientes
+VAR;1;1.04;;-5545344.85;Custo das vendas a clientes
+VAR;1;2.01;;5822051.58;Pagamento a fornecedores
+VAR;1;1.01;;-5822051.58;Pagamento a fornecedores
+VAR;1;5.03;;950388.34;Folha de pagamento
+VAR;1;1.01;;-950388.34;Folha de pagamento
+VAR;1;5.04;;565338.30;Despesas administrativas
+VAR;1;1.01;;-565338.30;Despesas administrativas
+VAR;1;5.05;;120000.00;Depreciação
+VAR;1;1.09;;-120000.00;Depreciação
+USA;1;1.02;;544351.92;Vendas a clientes
+USA;1;4.01;;-544351.92;Vendas a clientes
+USA;1;1.01;;610000.00;Recebimento de clientes
+USA;1;1.02;;-610000.00;Recebimento de clientes
+USA;1;1.04;;353731.32;Compra de outros fornecedores
+USA;1;2.01;;-353731.32;Compra de outros fornecedores
+USA;1;5.01;;381046.34;Custo das vendas a clientes
+USA;1;1.04;;-381046.34;Custo das vendas a clientes
+USA;1;2.01;;385968.03;Pagamento a fornecedores
+USA;1;1.01;;-385968.03;Pagamento a fornecedores
+USA;1;5.03;;70583.04;Folha de pagamento
+USA;1;1.01;;-70583.04;Folha de pagamento
+USA;1;5.04;;52406.13;Despesas administrativas
+USA;1;1.01;;-52406.13;Despesas administrativas
+USA;1;5.05;;6000.00;Depreciação
+USA;1;1.09;;-6000.00;Depreciação
+HOL;1;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;1;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;1;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;1;2.04;HOL;-110000.00;Juros do empréstimo da holding
+HOL;1;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;1;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;1;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;1;2.04;HOL;-66000.00;Juros do empréstimo da holding
+HOL;1;5.04;;217397.12;Despesas da holding
+HOL;1;1.01;;-217397.12;Despesas da holding
+ALI;1;2.06;;3585428.78;Pagamento de tributos
+ALI;1;1.01;;-3585428.78;Pagamento de tributos
+ALI;1;7.01;;594649.10;Provisão de imposto de renda
+ALI;1;2.06;;-594649.10;Provisão de imposto de renda
+LOG;1;2.06;;637271.29;Pagamento de tributos
+LOG;1;1.01;;-637271.29;Pagamento de tributos
+LOG;1;7.01;;194046.48;Provisão de imposto de renda
+LOG;1;2.06;;-194046.48;Provisão de imposto de renda
+VAR;1;2.06;;1527484.92;Pagamento de tributos
+VAR;1;1.01;;-1527484.92;Pagamento de tributos
+USA;1;7.01;;7206.45;Provisão de imposto de renda
+USA;1;2.06;;-7206.45;Provisão de imposto de renda
+HOL;1;1.10;ALI;1154318.84;Equivalência patrimonial
+HOL;1;6.05;ALI;-1154318.84;Equivalência patrimonial
+HOL;1;1.10;LOG;301342.76;Equivalência patrimonial
+HOL;1;6.05;LOG;-301342.76;Equivalência patrimonial
+HOL;1;1.10;VAR;-103952.24;Equivalência patrimonial
+HOL;1;6.05;VAR;103952.24;Equivalência patrimonial
+HOL;1;1.10;USA;163250.76;Equivalência patrimonial
+HOL;1;6.05;USA;-163250.76;Equivalência patrimonial
+HOL;1;1.10;USA;-591960.98;Ajuste de conversão da empresa americana
+HOL;1;3.03;USA;591960.98;Ajuste de conversão da empresa americana
+ALI;2;1.03;VAR;3559057.89;Venda de mercadorias ao Varejo
+ALI;2;4.02;VAR;-3559057.89;Venda de mercadorias ao Varejo
+ALI;2;1.03;USA;1573417.54;Exportação para a empresa americana
+ALI;2;4.02;USA;-1573417.54;Exportação para a empresa americana
+ALI;2;5.01;;3849356.57;Custo das mercadorias vendidas ao grupo
+ALI;2;1.04;;-3849356.57;Custo das mercadorias vendidas ao grupo
+VAR;2;1.04;ALI;3559057.89;Compra de mercadorias de Alimentos
+VAR;2;2.02;ALI;-3559057.89;Compra de mercadorias de Alimentos
+USA;2;1.04;ALI;272897.45;Compra de mercadorias de Alimentos
+USA;2;2.02;ALI;-272897.45;Compra de mercadorias de Alimentos
+LOG;2;1.03;ALI;539247.94;Frete prestado ao grupo
+LOG;2;4.03;ALI;-539247.94;Frete prestado ao grupo
+ALI;2;5.02;LOG;539247.94;Frete contratado da Logística
+ALI;2;2.02;LOG;-539247.94;Frete contratado da Logística
+LOG;2;1.03;VAR;190893.63;Frete prestado ao grupo
+LOG;2;4.03;VAR;-190893.63;Frete prestado ao grupo
+VAR;2;5.02;LOG;190893.63;Frete contratado da Logística
+VAR;2;2.02;LOG;-190893.63;Frete contratado da Logística
+VAR;2;2.02;ALI;3616632.63;Pagamento a Alimentos
+VAR;2;1.01;;-3616632.63;Pagamento a Alimentos
+ALI;2;1.01;;3616632.63;Recebimento do Varejo
+ALI;2;1.03;VAR;-3616632.63;Recebimento do Varejo
+USA;2;2.02;ALI;273150.25;Pagamento a Alimentos
+USA;2;1.01;;-273150.25;Pagamento a Alimentos
+ALI;2;1.01;;1574875.08;Recebimento da exportação
+ALI;2;1.03;USA;-1592493.27;Recebimento da exportação
+ALI;2;6.04;;17618.19;Recebimento da exportação
+ALI;2;2.02;LOG;557000.34;Pagamento de frete
+ALI;2;1.01;;-557000.34;Pagamento de frete
+LOG;2;1.01;;557000.34;Recebimento de frete
+LOG;2;1.03;ALI;-557000.34;Recebimento de frete
+VAR;2;2.02;LOG;184060.06;Pagamento de frete
+VAR;2;1.01;;-184060.06;Pagamento de frete
+LOG;2;1.01;;184060.06;Recebimento de frete
+LOG;2;1.03;VAR;-184060.06;Recebimento de frete
+ALI;2;1.03;USA;22705.07;Atualização da exportação pelo câmbio de fechamento
+ALI;2;6.04;;-22705.07;Atualização da exportação pelo câmbio de fechamento
+ALI;2;1.02;;16404602.49;Vendas a clientes
+ALI;2;4.01;;-16404602.49;Vendas a clientes
+ALI;2;4.04;;1968552.30;Impostos sobre vendas
+ALI;2;2.06;;-1968552.30;Impostos sobre vendas
+ALI;2;1.01;;15900594.63;Recebimento de clientes
+ALI;2;1.02;;-15900594.63;Recebimento de clientes
+ALI;2;1.04;;14055497.61;Compra de matéria-prima
+ALI;2;2.01;;-14055497.61;Compra de matéria-prima
+ALI;2;5.01;;10827037.64;Custo das vendas a clientes
+ALI;2;1.04;;-10827037.64;Custo das vendas a clientes
+ALI;2;2.01;;14376757.99;Pagamento a fornecedores
+ALI;2;1.01;;-14376757.99;Pagamento a fornecedores
+ALI;2;5.03;;1237172.60;Folha de pagamento
+ALI;2;1.01;;-1237172.60;Folha de pagamento
+ALI;2;5.04;;686331.81;Despesas administrativas
+ALI;2;1.01;;-686331.81;Despesas administrativas
+ALI;2;5.05;;360000.00;Depreciação
+ALI;2;1.09;;-360000.00;Depreciação
+ALI;2;6.03;;172500.00;Juros bancários
+ALI;2;1.01;;-172500.00;Juros bancários
+LOG;2;1.02;;3240092.64;Vendas a clientes
+LOG;2;4.01;;-3240092.64;Vendas a clientes
+LOG;2;4.04;;259207.41;Impostos sobre vendas
+LOG;2;2.06;;-259207.41;Impostos sobre vendas
+LOG;2;1.01;;3109791.09;Recebimento de clientes
+LOG;2;1.02;;-3109791.09;Recebimento de clientes
+LOG;2;5.01;;1620046.32;Combustível e manutenção
+LOG;2;2.01;;-1620046.32;Combustível e manutenção
+LOG;2;2.01;;1667248.20;Pagamento a fornecedores
+LOG;2;1.01;;-1667248.20;Pagamento a fornecedores
+LOG;2;5.03;;775880.36;Folha de pagamento
+LOG;2;1.01;;-775880.36;Folha de pagamento
+LOG;2;5.04;;251713.47;Despesas administrativas
+LOG;2;1.01;;-251713.47;Despesas administrativas
+LOG;2;5.05;;300000.00;Depreciação
+LOG;2;1.09;;-300000.00;Depreciação
+LOG;2;6.03;;46000.00;Juros bancários
+LOG;2;1.01;;-46000.00;Juros bancários
+VAR;2;1.02;;8245938.30;Vendas a clientes
+VAR;2;4.01;;-8245938.30;Vendas a clientes
+VAR;2;4.04;;907053.21;Impostos sobre vendas
+VAR;2;2.06;;-907053.21;Impostos sobre vendas
+VAR;2;1.01;;8195877.63;Recebimento de clientes
+VAR;2;1.02;;-8195877.63;Recebimento de clientes
+VAR;2;1.04;;2016514.04;Compra de outros fornecedores
+VAR;2;2.01;;-2016514.04;Compra de outros fornecedores
+VAR;2;5.01;;5607238.04;Custo das vendas a clientes
+VAR;2;1.04;;-5607238.04;Custo das vendas a clientes
+VAR;2;2.01;;2044661.54;Pagamento a fornecedores
+VAR;2;1.01;;-2044661.54;Pagamento a fornecedores
+VAR;2;5.03;;961880.83;Folha de pagamento
+VAR;2;1.01;;-961880.83;Folha de pagamento
+VAR;2;5.04;;554254.20;Despesas administrativas
+VAR;2;1.01;;-554254.20;Despesas administrativas
+VAR;2;5.05;;120000.00;Depreciação
+VAR;2;1.09;;-120000.00;Depreciação
+USA;2;1.02;;559671.51;Vendas a clientes
+USA;2;4.01;;-559671.51;Vendas a clientes
+USA;2;1.01;;544351.92;Recebimento de clientes
+USA;2;1.02;;-544351.92;Recebimento de clientes
+USA;2;1.04;;118645.09;Compra de outros fornecedores
+USA;2;2.01;;-118645.09;Compra de outros fornecedores
+USA;2;5.01;;391770.06;Custo das vendas a clientes
+USA;2;1.04;;-391770.06;Custo das vendas a clientes
+USA;2;2.01;;121646.63;Pagamento a fornecedores
+USA;2;1.01;;-121646.63;Pagamento a fornecedores
+USA;2;5.03;;69850.64;Folha de pagamento
+USA;2;1.01;;-69850.64;Folha de pagamento
+USA;2;5.04;;51495.52;Despesas administrativas
+USA;2;1.01;;-51495.52;Despesas administrativas
+USA;2;5.05;;6000.00;Depreciação
+USA;2;1.09;;-6000.00;Depreciação
+HOL;2;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;2;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;2;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;2;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;2;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;2;1.01;;-110000.00;Pagamento de juros à holding
+HOL;2;1.01;;110000.00;Recebimento de juros
+HOL;2;1.06;LOG;-110000.00;Recebimento de juros
+HOL;2;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;2;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;2;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;2;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;2;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;2;1.01;;-66000.00;Pagamento de juros à holding
+HOL;2;1.01;;66000.00;Recebimento de juros
+HOL;2;1.06;VAR;-66000.00;Recebimento de juros
+HOL;2;5.04;;209268.84;Despesas da holding
+HOL;2;1.01;;-209268.84;Despesas da holding
+ALI;2;2.06;;2716535.51;Pagamento de tributos
+ALI;2;1.01;;-2716535.51;Pagamento de tributos
+ALI;2;7.01;;646668.42;Provisão de imposto de renda
+ALI;2;2.06;;-646668.42;Provisão de imposto de renda
+LOG;2;2.06;;480856.50;Pagamento de tributos
+LOG;2;1.01;;-480856.50;Pagamento de tributos
+LOG;2;7.01;;206511.46;Provisão de imposto de renda
+LOG;2;2.06;;-206511.46;Provisão de imposto de renda
+VAR;2;2.06;;1000117.96;Pagamento de tributos
+VAR;2;1.01;;-1000117.96;Pagamento de tributos
+USA;2;2.06;;6125.48;Pagamento de tributos
+USA;2;1.01;;-6125.48;Pagamento de tributos
+USA;2;7.01;;8516.61;Provisão de imposto de renda
+USA;2;2.06;;-8516.61;Provisão de imposto de renda
+HOL;2;1.10;ALI;1255297.52;Equivalência patrimonial
+HOL;2;6.05;ALI;-1255297.52;Equivalência patrimonial
+HOL;2;1.10;LOG;320700.15;Equivalência patrimonial
+HOL;2;6.05;LOG;-320700.15;Equivalência patrimonial
+HOL;2;1.10;VAR;-96828.97;Equivalência patrimonial
+HOL;2;6.05;VAR;96828.97;Equivalência patrimonial
+HOL;2;1.10;USA;184722.21;Equivalência patrimonial
+HOL;2;6.05;USA;-184722.21;Equivalência patrimonial
+HOL;2;1.10;USA;33466.58;Ajuste de conversão da empresa americana
+HOL;2;3.03;USA;-33466.58;Ajuste de conversão da empresa americana
+ALI;3;1.03;VAR;3898479.62;Venda de mercadorias ao Varejo
+ALI;3;4.02;VAR;-3898479.62;Venda de mercadorias ao Varejo
+ALI;3;1.03;USA;1689109.34;Exportação para a empresa americana
+ALI;3;4.02;USA;-1689109.34;Exportação para a empresa americana
+ALI;3;5.01;;4190691.72;Custo das mercadorias vendidas ao grupo
+ALI;3;1.04;;-4190691.72;Custo das mercadorias vendidas ao grupo
+VAR;3;1.04;ALI;3898479.62;Compra de mercadorias de Alimentos
+VAR;3;2.02;ALI;-3898479.62;Compra de mercadorias de Alimentos
+USA;3;1.04;ALI;293921.72;Compra de mercadorias de Alimentos
+USA;3;2.02;ALI;-293921.72;Compra de mercadorias de Alimentos
+LOG;3;1.03;ALI;598185.18;Frete prestado ao grupo
+LOG;3;4.03;ALI;-598185.18;Frete prestado ao grupo
+ALI;3;5.02;LOG;598185.18;Frete contratado da Logística
+ALI;3;2.02;LOG;-598185.18;Frete contratado da Logística
+LOG;3;1.03;VAR;204096.51;Frete prestado ao grupo
+LOG;3;4.03;VAR;-204096.51;Frete prestado ao grupo
+VAR;3;5.02;LOG;204096.51;Frete contratado da Logística
+VAR;3;2.02;LOG;-204096.51;Frete contratado da Logística
+VAR;3;2.02;ALI;3559057.89;Pagamento a Alimentos
+VAR;3;1.01;;-3559057.89;Pagamento a Alimentos
+ALI;3;1.01;;3559057.89;Recebimento do Varejo
+ALI;3;1.03;VAR;-3559057.89;Recebimento do Varejo
+USA;3;2.02;ALI;272897.45;Pagamento a Alimentos
+USA;3;1.01;;-272897.45;Pagamento a Alimentos
+ALI;3;1.01;;1568287.07;Recebimento da exportação
+ALI;3;1.03;USA;-1596122.61;Recebimento da exportação
+ALI;3;6.04;;27835.54;Recebimento da exportação
+ALI;3;2.02;LOG;539247.94;Pagamento de frete
+ALI;3;1.01;;-539247.94;Pagamento de frete
+LOG;3;1.01;;539247.94;Recebimento de frete
+LOG;3;1.03;ALI;-539247.94;Recebimento de frete
+VAR;3;2.02;LOG;190893.63;Pagamento de frete
+VAR;3;1.01;;-190893.63;Pagamento de frete
+LOG;3;1.01;;190893.63;Recebimento de frete
+LOG;3;1.03;VAR;-190893.63;Recebimento de frete
+ALI;3;1.03;USA;-1352.04;Atualização da exportação pelo câmbio de fechamento
+ALI;3;6.04;;1352.04;Atualização da exportação pelo câmbio de fechamento
+ALI;3;1.02;;17884150.70;Vendas a clientes
+ALI;3;4.01;;-17884150.70;Vendas a clientes
+ALI;3;4.04;;2146098.08;Impostos sobre vendas
+ALI;3;2.06;;-2146098.08;Impostos sobre vendas
+ALI;3;1.01;;16108692.85;Recebimento de clientes
+ALI;3;1.02;;-16108692.85;Recebimento de clientes
+ALI;3;1.04;;17642109.11;Compra de matéria-prima
+ALI;3;2.01;;-17642109.11;Compra de matéria-prima
+ALI;3;5.01;;11803539.46;Custo das vendas a clientes
+ALI;3;1.04;;-11803539.46;Custo das vendas a clientes
+ALI;3;2.01;;16623707.95;Pagamento a fornecedores
+ALI;3;1.01;;-16623707.95;Pagamento a fornecedores
+ALI;3;5.03;;1266991.49;Folha de pagamento
+ALI;3;1.01;;-1266991.49;Folha de pagamento
+ALI;3;5.04;;708787.03;Despesas administrativas
+ALI;3;1.01;;-708787.03;Despesas administrativas
+ALI;3;5.05;;360000.00;Depreciação
+ALI;3;1.09;;-360000.00;Depreciação
+ALI;3;6.03;;172500.00;Juros bancários
+ALI;3;1.01;;-172500.00;Juros bancários
+LOG;3;1.02;;3468154.86;Vendas a clientes
+LOG;3;4.01;;-3468154.86;Vendas a clientes
+LOG;3;4.04;;277452.39;Impostos sobre vendas
+LOG;3;2.06;;-277452.39;Impostos sobre vendas
+LOG;3;1.01;;3217286.41;Recebimento de clientes
+LOG;3;1.02;;-3217286.41;Recebimento de clientes
+LOG;3;5.01;;1734077.43;Combustível e manutenção
+LOG;3;2.01;;-1734077.43;Combustível e manutenção
+LOG;3;2.01;;1594726.44;Pagamento a fornecedores
+LOG;3;1.01;;-1594726.44;Pagamento a fornecedores
+LOG;3;5.03;;769420.79;Folha de pagamento
+LOG;3;1.01;;-769420.79;Folha de pagamento
+LOG;3;5.04;;234718.62;Despesas administrativas
+LOG;3;1.01;;-234718.62;Despesas administrativas
+LOG;3;5.05;;300000.00;Depreciação
+LOG;3;1.09;;-300000.00;Depreciação
+LOG;3;6.03;;46000.00;Juros bancários
+LOG;3;1.01;;-46000.00;Juros bancários
+VAR;3;1.02;;8902127.21;Vendas a clientes
+VAR;3;4.01;;-8902127.21;Vendas a clientes
+VAR;3;4.04;;979233.99;Impostos sobre vendas
+VAR;3;2.06;;-979233.99;Impostos sobre vendas
+VAR;3;1.01;;8541223.31;Recebimento de clientes
+VAR;3;1.02;;-8541223.31;Recebimento de clientes
+VAR;3;1.04;;2341648.83;Compra de outros fornecedores
+VAR;3;2.01;;-2341648.83;Compra de outros fornecedores
+VAR;3;5.01;;6053446.50;Custo das vendas a clientes
+VAR;3;1.04;;-6053446.50;Custo das vendas a clientes
+VAR;3;2.01;;2127183.59;Pagamento a fornecedores
+VAR;3;1.01;;-2127183.59;Pagamento a fornecedores
+VAR;3;5.03;;952194.74;Folha de pagamento
+VAR;3;1.01;;-952194.74;Folha de pagamento
+VAR;3;5.04;;559162.54;Despesas administrativas
+VAR;3;1.01;;-559162.54;Despesas administrativas
+VAR;3;5.05;;120000.00;Depreciação
+VAR;3;1.09;;-120000.00;Depreciação
+USA;3;1.02;;584518.91;Vendas a clientes
+USA;3;4.01;;-584518.91;Vendas a clientes
+USA;3;1.01;;559671.51;Recebimento de clientes
+USA;3;1.02;;-559671.51;Recebimento de clientes
+USA;3;1.04;;134163.36;Compra de outros fornecedores
+USA;3;2.01;;-134163.36;Compra de outros fornecedores
+USA;3;5.01;;409163.24;Custo das vendas a clientes
+USA;3;1.04;;-409163.24;Custo das vendas a clientes
+USA;3;2.01;;118656.68;Pagamento a fornecedores
+USA;3;1.01;;-118656.68;Pagamento a fornecedores
+USA;3;5.03;;70387.90;Folha de pagamento
+USA;3;1.01;;-70387.90;Folha de pagamento
+USA;3;5.04;;48241.99;Despesas administrativas
+USA;3;1.01;;-48241.99;Despesas administrativas
+USA;3;5.05;;6000.00;Depreciação
+USA;3;1.09;;-6000.00;Depreciação
+HOL;3;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;3;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;3;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;3;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;3;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;3;1.01;;-110000.00;Pagamento de juros à holding
+HOL;3;1.01;;110000.00;Recebimento de juros
+HOL;3;1.06;LOG;-110000.00;Recebimento de juros
+HOL;3;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;3;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;3;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;3;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;3;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;3;1.01;;-66000.00;Pagamento de juros à holding
+HOL;3;1.01;;66000.00;Recebimento de juros
+HOL;3;1.06;VAR;-66000.00;Recebimento de juros
+HOL;3;5.04;;207497.51;Despesas da holding
+HOL;3;1.01;;-207497.51;Despesas da holding
+ALI;3;2.06;;2781331.85;Pagamento de tributos
+ALI;3;1.01;;-2781331.85;Pagamento de tributos
+ALI;3;7.01;;746558.10;Provisão de imposto de renda
+ALI;3;2.06;;-746558.10;Provisão de imposto de renda
+LOG;3;2.06;;483497.75;Pagamento de tributos
+LOG;3;1.01;;-483497.75;Pagamento de tributos
+LOG;3;7.01;;271580.89;Provisão de imposto de renda
+LOG;3;2.06;;-271580.89;Provisão de imposto de renda
+VAR;3;2.06;;982366.59;Pagamento de tributos
+VAR;3;1.01;;-982366.59;Pagamento de tributos
+USA;3;2.06;;8157.94;Pagamento de tributos
+USA;3;1.01;;-8157.94;Pagamento de tributos
+USA;3;7.01;;10652.41;Provisão de imposto de renda
+USA;3;2.06;;-10652.41;Provisão de imposto de renda
+HOL;3;1.10;ALI;1449201.02;Equivalência patrimonial
+HOL;3;6.05;ALI;-1449201.02;Equivalência patrimonial
+HOL;3;1.10;LOG;421749.14;Equivalência patrimonial
+HOL;3;6.05;LOG;-421749.14;Equivalência patrimonial
+HOL;3;1.10;VAR;-19204.24;Equivalência patrimonial
+HOL;3;6.05;VAR;19204.24;Equivalência patrimonial
+HOL;3;1.10;USA;230293.64;Equivalência patrimonial
+HOL;3;6.05;USA;-230293.64;Equivalência patrimonial
+HOL;3;1.10;USA;-179181.58;Ajuste de conversão da empresa americana
+HOL;3;3.03;USA;179181.58;Ajuste de conversão da empresa americana
+ALI;4;1.03;VAR;4073594.93;Venda de mercadorias ao Varejo
+ALI;4;4.02;VAR;-4073594.93;Venda de mercadorias ao Varejo
+ALI;4;1.03;USA;1752309.91;Exportação para a empresa americana
+ALI;4;4.02;USA;-1752309.91;Exportação para a empresa americana
+ALI;4;5.01;;4369428.63;Custo das mercadorias vendidas ao grupo
+ALI;4;1.04;;-4369428.63;Custo das mercadorias vendidas ao grupo
+VAR;4;1.04;ALI;4073594.93;Compra de mercadorias de Alimentos
+VAR;4;2.02;ALI;-4073594.93;Compra de mercadorias de Alimentos
+USA;4;1.04;ALI;302973.86;Compra de mercadorias de Alimentos
+USA;4;2.02;ALI;-302973.86;Compra de mercadorias de Alimentos
+LOG;4;1.03;ALI;635448.01;Frete prestado ao grupo
+LOG;4;4.03;ALI;-635448.01;Frete prestado ao grupo
+ALI;4;5.02;LOG;635448.01;Frete contratado da Logística
+ALI;4;2.02;LOG;-635448.01;Frete contratado da Logística
+LOG;4;1.03;VAR;210656.93;Frete prestado ao grupo
+LOG;4;4.03;VAR;-210656.93;Frete prestado ao grupo
+VAR;4;5.02;LOG;210656.93;Frete contratado da Logística
+VAR;4;2.02;LOG;-210656.93;Frete contratado da Logística
+VAR;4;2.02;ALI;3898479.62;Pagamento a Alimentos
+VAR;4;1.01;;-3898479.62;Pagamento a Alimentos
+ALI;4;1.01;;3898479.62;Recebimento do Varejo
+ALI;4;1.03;VAR;-3898479.62;Recebimento do Varejo
+USA;4;2.02;ALI;293921.72;Pagamento a Alimentos
+USA;4;1.01;;-293921.72;Pagamento a Alimentos
+ALI;4;1.01;;1699955.05;Recebimento da exportação
+ALI;4;1.03;USA;-1687757.30;Recebimento da exportação
+ALI;4;6.04;;-12197.75;Recebimento da exportação
+ALI;4;2.02;LOG;598185.18;Pagamento de frete
+ALI;4;1.01;;-598185.18;Pagamento de frete
+LOG;4;1.01;;598185.18;Recebimento de frete
+LOG;4;1.03;ALI;-598185.18;Recebimento de frete
+VAR;4;2.02;LOG;204096.51;Pagamento de frete
+VAR;4;1.01;;-204096.51;Pagamento de frete
+LOG;4;1.01;;204096.51;Recebimento de frete
+LOG;4;1.03;VAR;-204096.51;Recebimento de frete
+ALI;4;1.03;USA;-37235.48;Atualização da exportação pelo câmbio de fechamento
+ALI;4;6.04;;37235.48;Atualização da exportação pelo câmbio de fechamento
+ALI;4;1.02;;18605405.13;Vendas a clientes
+ALI;4;4.01;;-18605405.13;Vendas a clientes
+ALI;4;4.04;;2232648.62;Impostos sobre vendas
+ALI;4;2.06;;-2232648.62;Impostos sobre vendas
+ALI;4;1.01;;17739899.81;Recebimento de clientes
+ALI;4;1.02;;-17739899.81;Recebimento de clientes
+ALI;4;1.04;;17274525.01;Compra de matéria-prima
+ALI;4;2.01;;-17274525.01;Compra de matéria-prima
+ALI;4;5.01;;12279567.39;Custo das vendas a clientes
+ALI;4;1.04;;-12279567.39;Custo das vendas a clientes
+ALI;4;2.01;;17061858.87;Pagamento a fornecedores
+ALI;4;1.01;;-17061858.87;Pagamento a fornecedores
+ALI;4;5.03;;1242167.40;Folha de pagamento
+ALI;4;1.01;;-1242167.40;Folha de pagamento
+ALI;4;5.04;;701737.16;Despesas administrativas
+ALI;4;1.01;;-701737.16;Despesas administrativas
+ALI;4;5.05;;360000.00;Depreciação
+ALI;4;1.09;;-360000.00;Depreciação
+ALI;4;6.03;;172500.00;Juros bancários
+ALI;4;1.01;;-172500.00;Juros bancários
+LOG;4;1.02;;3625349.00;Vendas a clientes
+LOG;4;4.01;;-3625349.00;Vendas a clientes
+LOG;4;4.04;;290027.92;Impostos sobre vendas
+LOG;4;2.06;;-290027.92;Impostos sobre vendas
+LOG;4;1.01;;3452435.45;Recebimento de clientes
+LOG;4;1.02;;-3452435.45;Recebimento de clientes
+LOG;4;5.01;;1812674.50;Combustível e manutenção
+LOG;4;2.01;;-1812674.50;Combustível e manutenção
+LOG;4;2.01;;1750824.28;Pagamento a fornecedores
+LOG;4;1.01;;-1750824.28;Pagamento a fornecedores
+LOG;4;5.03;;782298.00;Folha de pagamento
+LOG;4;1.01;;-782298.00;Folha de pagamento
+LOG;4;5.04;;244497.11;Despesas administrativas
+LOG;4;1.01;;-244497.11;Despesas administrativas
+LOG;4;5.05;;300000.00;Depreciação
+LOG;4;1.09;;-300000.00;Depreciação
+LOG;4;6.03;;46000.00;Juros bancários
+LOG;4;1.01;;-46000.00;Juros bancários
+VAR;4;1.02;;9178680.91;Vendas a clientes
+VAR;4;4.01;;-9178680.91;Vendas a clientes
+VAR;4;4.04;;1009654.90;Impostos sobre vendas
+VAR;4;2.06;;-1009654.90;Impostos sobre vendas
+VAR;4;1.01;;9026576.38;Recebimento de clientes
+VAR;4;1.02;;-9026576.38;Recebimento de clientes
+VAR;4;1.04;;2264221.51;Compra de outros fornecedores
+VAR;4;2.01;;-2264221.51;Compra de outros fornecedores
+VAR;4;5.01;;6241503.02;Custo das vendas a clientes
+VAR;4;1.04;;-6241503.02;Custo das vendas a clientes
+VAR;4;2.01;;2177052.37;Pagamento a fornecedores
+VAR;4;1.01;;-2177052.37;Pagamento a fornecedores
+VAR;4;5.03;;936449.92;Folha de pagamento
+VAR;4;1.01;;-936449.92;Folha de pagamento
+VAR;4;5.04;;546890.53;Despesas administrativas
+VAR;4;1.01;;-546890.53;Despesas administrativas
+VAR;4;5.05;;120000.00;Depreciação
+VAR;4;1.09;;-120000.00;Depreciação
+USA;4;1.02;;623611.17;Vendas a clientes
+USA;4;4.01;;-623611.17;Vendas a clientes
+USA;4;1.01;;584518.91;Recebimento de clientes
+USA;4;1.02;;-584518.91;Recebimento de clientes
+USA;4;1.04;;141700.88;Compra de outros fornecedores
+USA;4;2.01;;-141700.88;Compra de outros fornecedores
+USA;4;5.01;;436527.82;Custo das vendas a clientes
+USA;4;1.04;;-436527.82;Custo das vendas a clientes
+USA;4;2.01;;129852.14;Pagamento a fornecedores
+USA;4;1.01;;-129852.14;Pagamento a fornecedores
+USA;4;5.03;;69323.67;Folha de pagamento
+USA;4;1.01;;-69323.67;Folha de pagamento
+USA;4;5.04;;47556.90;Despesas administrativas
+USA;4;1.01;;-47556.90;Despesas administrativas
+USA;4;5.05;;6000.00;Depreciação
+USA;4;1.09;;-6000.00;Depreciação
+HOL;4;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;4;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;4;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;4;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;4;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;4;1.01;;-110000.00;Pagamento de juros à holding
+HOL;4;1.01;;110000.00;Recebimento de juros
+HOL;4;1.06;LOG;-110000.00;Recebimento de juros
+HOL;4;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;4;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;4;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;4;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;4;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;4;1.01;;-66000.00;Pagamento de juros à holding
+HOL;4;1.01;;66000.00;Recebimento de juros
+HOL;4;1.06;VAR;-66000.00;Recebimento de juros
+HOL;4;5.04;;211381.19;Despesas da holding
+HOL;4;1.01;;-211381.19;Despesas da holding
+ALI;4;2.06;;2949525.49;Pagamento de tributos
+ALI;4;1.01;;-2949525.49;Pagamento de tributos
+ALI;4;7.01;;820343.51;Provisão de imposto de renda
+ALI;4;2.06;;-820343.51;Provisão de imposto de renda
+LOG;4;2.06;;549892.15;Pagamento de tributos
+LOG;4;1.01;;-549892.15;Pagamento de tributos
+LOG;4;7.01;;301225.18;Provisão de imposto de renda
+LOG;4;2.06;;-301225.18;Provisão de imposto de renda
+VAR;4;2.06;;1005561.65;Pagamento de tributos
+VAR;4;1.01;;-1005561.65;Pagamento de tributos
+VAR;4;7.01;;16158.71;Provisão de imposto de renda
+VAR;4;2.06;;-16158.71;Provisão de imposto de renda
+USA;4;2.06;;10278.24;Pagamento de tributos
+USA;4;1.01;;-10278.24;Pagamento de tributos
+USA;4;7.01;;13482.58;Provisão de imposto de renda
+USA;4;2.06;;-13482.58;Provisão de imposto de renda
+HOL;4;1.10;ALI;1592431.52;Equivalência patrimonial
+HOL;4;6.05;ALI;-1592431.52;Equivalência patrimonial
+HOL;4;1.10;LOG;467784.98;Equivalência patrimonial
+HOL;4;6.05;LOG;-467784.98;Equivalência patrimonial
+HOL;4;1.10;VAR;18820.14;Equivalência patrimonial
+HOL;4;6.05;VAR;-18820.14;Equivalência patrimonial
+HOL;4;1.10;USA;293350.42;Equivalência patrimonial
+HOL;4;6.05;USA;-293350.42;Equivalência patrimonial
+HOL;4;1.10;USA;-146178.19;Ajuste de conversão da empresa americana
+HOL;4;3.03;USA;146178.19;Ajuste de conversão da empresa americana
+ALI;5;1.03;VAR;4058629.18;Venda de mercadorias ao Varejo
+ALI;5;4.02;VAR;-4058629.18;Venda de mercadorias ao Varejo
+ALI;5;1.03;USA;1717628.21;Exportação para a empresa americana
+ALI;5;4.02;USA;-1717628.21;Exportação para a empresa americana
+ALI;5;5.01;;4332193.04;Custo das mercadorias vendidas ao grupo
+ALI;5;1.04;;-4332193.04;Custo das mercadorias vendidas ao grupo
+VAR;5;1.04;ALI;4058629.18;Compra de mercadorias de Alimentos
+VAR;5;2.02;ALI;-4058629.18;Compra de mercadorias de Alimentos
+USA;5;1.04;ALI;303071.64;Compra de mercadorias de Alimentos
+USA;5;2.02;ALI;-303071.64;Compra de mercadorias de Alimentos
+LOG;5;1.03;ALI;627897.58;Frete prestado ao grupo
+LOG;5;4.03;ALI;-627897.58;Frete prestado ao grupo
+ALI;5;5.02;LOG;627897.58;Frete contratado da Logística
+ALI;5;2.02;LOG;-627897.58;Frete contratado da Logística
+LOG;5;1.03;VAR;221556.55;Frete prestado ao grupo
+LOG;5;4.03;VAR;-221556.55;Frete prestado ao grupo
+VAR;5;5.02;LOG;221556.55;Frete contratado da Logística
+VAR;5;2.02;LOG;-221556.55;Frete contratado da Logística
+VAR;5;2.02;ALI;4073594.93;Pagamento a Alimentos
+VAR;5;1.01;;-4073594.93;Pagamento a Alimentos
+ALI;5;1.01;;4073594.93;Recebimento do Varejo
+ALI;5;1.03;VAR;-4073594.93;Recebimento do Varejo
+USA;5;2.02;ALI;302973.86;Pagamento a Alimentos
+USA;5;1.01;;-302973.86;Pagamento a Alimentos
+ALI;5;1.01;;1717074.05;Recebimento da exportação
+ALI;5;1.03;USA;-1715074.43;Recebimento da exportação
+ALI;5;6.04;;-1999.62;Recebimento da exportação
+ALI;5;2.02;LOG;635448.01;Pagamento de frete
+ALI;5;1.01;;-635448.01;Pagamento de frete
+LOG;5;1.01;;635448.01;Recebimento de frete
+LOG;5;1.03;ALI;-635448.01;Recebimento de frete
+VAR;5;2.02;LOG;210656.93;Pagamento de frete
+VAR;5;1.01;;-210656.93;Pagamento de frete
+LOG;5;1.01;;210656.93;Recebimento de frete
+LOG;5;1.03;VAR;-210656.93;Recebimento de frete
+ALI;5;1.03;USA;12516.86;Atualização da exportação pelo câmbio de fechamento
+ALI;5;6.04;;-12516.86;Atualização da exportação pelo câmbio de fechamento
+ALI;5;1.02;;19595947.92;Vendas a clientes
+ALI;5;4.01;;-19595947.92;Vendas a clientes
+ALI;5;4.04;;2351513.75;Impostos sobre vendas
+ALI;5;2.06;;-2351513.75;Impostos sobre vendas
+ALI;5;1.01;;18407296.58;Recebimento de clientes
+ALI;5;1.02;;-18407296.58;Recebimento de clientes
+ALI;5;1.04;;17670761.86;Compra de matéria-prima
+ALI;5;2.01;;-17670761.86;Compra de matéria-prima
+ALI;5;5.01;;12933325.63;Custo das vendas a clientes
+ALI;5;1.04;;-12933325.63;Custo das vendas a clientes
+ALI;5;2.01;;17066953.18;Pagamento a fornecedores
+ALI;5;1.01;;-17066953.18;Pagamento a fornecedores
+ALI;5;5.03;;1231824.22;Folha de pagamento
+ALI;5;1.01;;-1231824.22;Folha de pagamento
+ALI;5;5.04;;729253.49;Despesas administrativas
+ALI;5;1.01;;-729253.49;Despesas administrativas
+ALI;5;5.05;;360000.00;Depreciação
+ALI;5;1.09;;-360000.00;Depreciação
+ALI;5;6.03;;172500.00;Juros bancários
+ALI;5;1.01;;-172500.00;Juros bancários
+LOG;5;1.02;;3816298.42;Vendas a clientes
+LOG;5;4.01;;-3816298.42;Vendas a clientes
+LOG;5;4.04;;305303.87;Impostos sobre vendas
+LOG;5;2.06;;-305303.87;Impostos sobre vendas
+LOG;5;1.01;;3606254.06;Recebimento de clientes
+LOG;5;1.02;;-3606254.06;Recebimento de clientes
+LOG;5;5.01;;1908149.21;Combustível e manutenção
+LOG;5;2.01;;-1908149.21;Combustível e manutenção
+LOG;5;2.01;;1865217.08;Pagamento a fornecedores
+LOG;5;1.01;;-1865217.08;Pagamento a fornecedores
+LOG;5;5.03;;793938.57;Folha de pagamento
+LOG;5;1.01;;-793938.57;Folha de pagamento
+LOG;5;5.04;;233501.08;Despesas administrativas
+LOG;5;1.01;;-233501.08;Despesas administrativas
+LOG;5;5.05;;300000.00;Depreciação
+LOG;5;1.09;;-300000.00;Depreciação
+LOG;5;6.03;;46000.00;Juros bancários
+LOG;5;1.01;;-46000.00;Juros bancários
+VAR;5;1.02;;9972651.61;Vendas a clientes
+VAR;5;4.01;;-9972651.61;Vendas a clientes
+VAR;5;4.04;;1096991.68;Impostos sobre vendas
+VAR;5;2.06;;-1096991.68;Impostos sobre vendas
+VAR;5;1.01;;9535967.72;Recebimento de clientes
+VAR;5;1.02;;-9535967.72;Recebimento de clientes
+VAR;5;1.04;;2714542.75;Compra de outros fornecedores
+VAR;5;2.01;;-2714542.75;Compra de outros fornecedores
+VAR;5;5.01;;6781403.09;Custo das vendas a clientes
+VAR;5;1.04;;-6781403.09;Custo das vendas a clientes
+VAR;5;2.01;;2548242.38;Pagamento a fornecedores
+VAR;5;1.01;;-2548242.38;Pagamento a fornecedores
+VAR;5;5.03;;933945.09;Folha de pagamento
+VAR;5;1.01;;-933945.09;Folha de pagamento
+VAR;5;5.04;;550548.37;Despesas administrativas
+VAR;5;1.01;;-550548.37;Despesas administrativas
+VAR;5;5.05;;120000.00;Depreciação
+VAR;5;1.09;;-120000.00;Depreciação
+USA;5;1.02;;631416.76;Vendas a clientes
+USA;5;4.01;;-631416.76;Vendas a clientes
+USA;5;1.01;;623611.17;Recebimento de clientes
+USA;5;1.02;;-623611.17;Recebimento de clientes
+USA;5;1.04;;139008.10;Compra de outros fornecedores
+USA;5;2.01;;-139008.10;Compra de outros fornecedores
+USA;5;5.01;;441991.73;Custo das vendas a clientes
+USA;5;1.04;;-441991.73;Custo das vendas a clientes
+USA;5;2.01;;133800.77;Pagamento a fornecedores
+USA;5;1.01;;-133800.77;Pagamento a fornecedores
+USA;5;5.03;;70838.77;Folha de pagamento
+USA;5;1.01;;-70838.77;Folha de pagamento
+USA;5;5.04;;51505.11;Despesas administrativas
+USA;5;1.01;;-51505.11;Despesas administrativas
+USA;5;5.05;;6000.00;Depreciação
+USA;5;1.09;;-6000.00;Depreciação
+HOL;5;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;5;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;5;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;5;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;5;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;5;1.01;;-110000.00;Pagamento de juros à holding
+HOL;5;1.01;;110000.00;Recebimento de juros
+HOL;5;1.06;LOG;-110000.00;Recebimento de juros
+HOL;5;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;5;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;5;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;5;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;5;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;5;1.01;;-66000.00;Pagamento de juros à holding
+HOL;5;1.01;;66000.00;Recebimento de juros
+HOL;5;1.06;VAR;-66000.00;Recebimento de juros
+HOL;5;5.04;;212946.09;Despesas da holding
+HOL;5;1.01;;-212946.09;Despesas da holding
+ALI;5;2.06;;3138507.50;Pagamento de tributos
+ALI;5;1.01;;-3138507.50;Pagamento de tributos
+ALI;5;7.01;;900392.79;Provisão de imposto de renda
+ALI;5;2.06;;-900392.79;Provisão de imposto de renda
+LOG;5;2.06;;598033.51;Pagamento de tributos
+LOG;5;1.01;;-598033.51;Pagamento de tributos
+LOG;5;7.01;;329412.34;Provisão de imposto de renda
+LOG;5;2.06;;-329412.34;Provisão de imposto de renda
+VAR;5;2.06;;1097012.08;Pagamento de tributos
+VAR;5;1.01;;-1097012.08;Pagamento de tributos
+VAR;5;7.01;;68750.32;Provisão de imposto de renda
+VAR;5;2.06;;-68750.32;Provisão de imposto de renda
+USA;5;2.06;;13001.93;Pagamento de tributos
+USA;5;1.01;;-13001.93;Pagamento de tributos
+USA;5;7.01;;12827.04;Provisão de imposto de renda
+USA;5;2.06;;-12827.04;Provisão de imposto de renda
+HOL;5;1.10;ALI;1747821.29;Equivalência patrimonial
+HOL;5;6.05;ALI;-1747821.29;Equivalência patrimonial
+HOL;5;1.10;LOG;511557.98;Equivalência patrimonial
+HOL;5;6.05;LOG;-511557.98;Equivalência patrimonial
+HOL;5;1.10;VAR;80073.91;Equivalência patrimonial
+HOL;5;6.05;VAR;-80073.91;Equivalência patrimonial
+HOL;5;1.10;USA;273475.34;Equivalência patrimonial
+HOL;5;6.05;USA;-273475.34;Equivalência patrimonial
+HOL;5;1.10;USA;86773.13;Ajuste de conversão da empresa americana
+HOL;5;3.03;USA;-86773.13;Ajuste de conversão da empresa americana
+ALI;6;1.03;VAR;3947717.10;Venda de mercadorias ao Varejo
+ALI;6;4.02;VAR;-3947717.10;Venda de mercadorias ao Varejo
+ALI;6;1.03;USA;1595387.62;Exportação para a empresa americana
+ALI;6;4.02;USA;-1595387.62;Exportação para a empresa americana
+ALI;6;5.01;;4157328.54;Custo das mercadorias vendidas ao grupo
+ALI;6;1.04;;-4157328.54;Custo das mercadorias vendidas ao grupo
+VAR;6;1.04;ALI;3947717.10;Compra de mercadorias de Alimentos
+VAR;6;2.02;ALI;-3947717.10;Compra de mercadorias de Alimentos
+USA;6;1.04;ALI;287607.51;Compra de mercadorias de Alimentos
+USA;6;2.02;ALI;-287607.51;Compra de mercadorias de Alimentos
+LOG;6;1.03;ALI;626373.92;Frete prestado ao grupo
+LOG;6;4.03;ALI;-626373.92;Frete prestado ao grupo
+ALI;6;5.02;LOG;626373.92;Frete contratado da Logística
+ALI;6;2.02;LOG;-626373.92;Frete contratado da Logística
+LOG;6;1.03;VAR;203379.90;Frete prestado ao grupo
+LOG;6;4.03;VAR;-203379.90;Frete prestado ao grupo
+VAR;6;5.02;LOG;203379.90;Frete contratado da Logística
+VAR;6;2.02;LOG;-203379.90;Frete contratado da Logística
+VAR;6;2.02;ALI;4058629.18;Pagamento a Alimentos
+VAR;6;1.01;;-4058629.18;Pagamento a Alimentos
+ALI;6;1.01;;4058629.18;Recebimento do Varejo
+ALI;6;1.03;VAR;-4058629.18;Recebimento do Varejo
+USA;6;2.02;ALI;303071.64;Pagamento a Alimentos
+USA;6;1.01;;-303071.64;Pagamento a Alimentos
+ALI;6;1.01;;1681168.69;Recebimento da exportação
+ALI;6;1.03;USA;-1730145.07;Recebimento da exportação
+ALI;6;6.04;;48976.38;Recebimento da exportação
+ALI;6;2.02;LOG;627897.58;Pagamento de frete
+ALI;6;1.01;;-627897.58;Pagamento de frete
+LOG;6;1.01;;627897.58;Recebimento de frete
+LOG;6;1.03;ALI;-627897.58;Recebimento de frete
+VAR;6;2.02;LOG;221556.55;Pagamento de frete
+VAR;6;1.01;;-221556.55;Pagamento de frete
+LOG;6;1.01;;221556.55;Recebimento de frete
+LOG;6;1.03;VAR;-221556.55;Recebimento de frete
+ALI;6;1.03;USA;-25884.68;Atualização da exportação pelo câmbio de fechamento
+ALI;6;6.04;;25884.68;Atualização da exportação pelo câmbio de fechamento
+ALI;6;1.02;;18440663.94;Vendas a clientes
+ALI;6;4.01;;-18440663.94;Vendas a clientes
+ALI;6;4.04;;2212879.67;Impostos sobre vendas
+ALI;6;2.06;;-2212879.67;Impostos sobre vendas
+ALI;6;1.01;;19827004.71;Recebimento de clientes
+ALI;6;1.02;;-19827004.71;Recebimento de clientes
+ALI;6;1.04;;15423003.63;Compra de matéria-prima
+ALI;6;2.01;;-15423003.63;Compra de matéria-prima
+ALI;6;5.01;;12170838.20;Custo das vendas a clientes
+ALI;6;1.04;;-12170838.20;Custo das vendas a clientes
+ALI;6;2.01;;16227393.02;Pagamento a fornecedores
+ALI;6;1.01;;-16227393.02;Pagamento a fornecedores
+ALI;6;5.03;;1248776.20;Folha de pagamento
+ALI;6;1.01;;-1248776.20;Folha de pagamento
+ALI;6;5.04;;702710.51;Despesas administrativas
+ALI;6;1.01;;-702710.51;Despesas administrativas
+ALI;6;5.05;;360000.00;Depreciação
+ALI;6;1.09;;-360000.00;Depreciação
+ALI;6;6.03;;172500.00;Juros bancários
+ALI;6;1.01;;-172500.00;Juros bancários
+LOG;6;1.02;;3405692.55;Vendas a clientes
+LOG;6;4.01;;-3405692.55;Vendas a clientes
+LOG;6;4.04;;272455.40;Impostos sobre vendas
+LOG;6;2.06;;-272455.40;Impostos sobre vendas
+LOG;6;1.01;;3857359.00;Recebimento de clientes
+LOG;6;1.02;;-3857359.00;Recebimento de clientes
+LOG;6;5.01;;1702846.27;Combustível e manutenção
+LOG;6;2.01;;-1702846.27;Combustível e manutenção
+LOG;6;2.01;;1751385.69;Pagamento a fornecedores
+LOG;6;1.01;;-1751385.69;Pagamento a fornecedores
+LOG;6;5.03;;773996.03;Folha de pagamento
+LOG;6;1.01;;-773996.03;Folha de pagamento
+LOG;6;5.04;;240172.98;Despesas administrativas
+LOG;6;1.01;;-240172.98;Despesas administrativas
+LOG;6;5.05;;300000.00;Depreciação
+LOG;6;1.09;;-300000.00;Depreciação
+LOG;6;6.03;;46000.00;Juros bancários
+LOG;6;1.01;;-46000.00;Juros bancários
+VAR;6;1.02;;9298217.94;Vendas a clientes
+VAR;6;4.01;;-9298217.94;Vendas a clientes
+VAR;6;4.04;;1022803.97;Impostos sobre vendas
+VAR;6;2.06;;-1022803.97;Impostos sobre vendas
+VAR;6;1.01;;9669156.46;Recebimento de clientes
+VAR;6;1.02;;-9669156.46;Recebimento de clientes
+VAR;6;1.04;;2314069.46;Compra de outros fornecedores
+VAR;6;2.01;;-2314069.46;Compra de outros fornecedores
+VAR;6;5.01;;6322788.20;Custo das vendas a clientes
+VAR;6;1.04;;-6322788.20;Custo das vendas a clientes
+VAR;6;2.01;;2489412.51;Pagamento a fornecedores
+VAR;6;1.01;;-2489412.51;Pagamento a fornecedores
+VAR;6;5.03;;946857.38;Folha de pagamento
+VAR;6;1.01;;-946857.38;Folha de pagamento
+VAR;6;5.04;;540704.95;Despesas administrativas
+VAR;6;1.01;;-540704.95;Despesas administrativas
+VAR;6;5.05;;120000.00;Depreciação
+VAR;6;1.09;;-120000.00;Depreciação
+USA;6;1.02;;621159.51;Vendas a clientes
+USA;6;4.01;;-621159.51;Vendas a clientes
+USA;6;1.01;;631416.76;Recebimento de clientes
+USA;6;1.02;;-631416.76;Recebimento de clientes
+USA;6;1.04;;133286.43;Compra de outros fornecedores
+USA;6;2.01;;-133286.43;Compra de outros fornecedores
+USA;6;5.01;;434811.66;Custo das vendas a clientes
+USA;6;1.04;;-434811.66;Custo das vendas a clientes
+USA;6;2.01;;140999.14;Pagamento a fornecedores
+USA;6;1.01;;-140999.14;Pagamento a fornecedores
+USA;6;5.03;;71297.57;Folha de pagamento
+USA;6;1.01;;-71297.57;Folha de pagamento
+USA;6;5.04;;52029.10;Despesas administrativas
+USA;6;1.01;;-52029.10;Despesas administrativas
+USA;6;5.05;;6000.00;Depreciação
+USA;6;1.09;;-6000.00;Depreciação
+HOL;6;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;6;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;6;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;6;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;6;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;6;1.01;;-110000.00;Pagamento de juros à holding
+HOL;6;1.01;;110000.00;Recebimento de juros
+HOL;6;1.06;LOG;-110000.00;Recebimento de juros
+HOL;6;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;6;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;6;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;6;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;6;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;6;1.01;;-66000.00;Pagamento de juros à holding
+HOL;6;1.01;;66000.00;Recebimento de juros
+HOL;6;1.06;VAR;-66000.00;Recebimento de juros
+HOL;6;5.04;;204215.20;Despesas da holding
+HOL;6;1.01;;-204215.20;Despesas da holding
+ALI;6;2.06;;3117057.71;Pagamento de tributos
+ALI;6;1.01;;-3117057.71;Pagamento de tributos
+ALI;6;7.01;;767550.19;Provisão de imposto de renda
+ALI;6;2.06;;-767550.19;Provisão de imposto de renda
+LOG;6;2.06;;601292.61;Pagamento de tributos
+LOG;6;1.01;;-601292.61;Pagamento de tributos
+LOG;6;7.01;;268591.73;Provisão de imposto de renda
+LOG;6;2.06;;-268591.73;Provisão de imposto de renda
+VAR;6;2.06;;1092372.96;Pagamento de tributos
+VAR;6;1.01;;-1092372.96;Pagamento de tributos
+VAR;6;7.01;;25732.40;Provisão de imposto de renda
+VAR;6;2.06;;-25732.40;Provisão de imposto de renda
+USA;6;2.06;;12853.28;Pagamento de tributos
+USA;6;1.01;;-12853.28;Pagamento de tributos
+USA;6;7.01;;11974.45;Provisão de imposto de renda
+USA;6;2.06;;-11974.45;Provisão de imposto de renda
+ALI;6;3.02;;5000000.00;Dividendos declarados
+ALI;6;2.07;HOL;-5000000.00;Dividendos declarados
+HOL;6;1.07;ALI;5000000.00;Dividendos a receber de Alimentos
+HOL;6;1.10;ALI;-5000000.00;Dividendos a receber de Alimentos
+VAR;6;3.02;;1000000.00;Dividendos declarados
+VAR;6;2.07;HOL;-600000.00;Dividendos declarados
+VAR;6;2.08;;-400000.00;Dividendos declarados
+HOL;6;1.07;VAR;600000.00;Dividendos a receber do Varejo
+HOL;6;1.10;VAR;-600000.00;Dividendos a receber do Varejo
+HOL;6;1.10;ALI;1489950.37;Equivalência patrimonial
+HOL;6;6.05;ALI;-1489950.37;Equivalência patrimonial
+HOL;6;1.10;LOG;417107.17;Equivalência patrimonial
+HOL;6;6.05;LOG;-417107.17;Equivalência patrimonial
+HOL;6;1.10;VAR;29970.68;Equivalência patrimonial
+HOL;6;6.05;VAR;-29970.68;Equivalência patrimonial
+HOL;6;1.10;USA;249878.72;Equivalência patrimonial
+HOL;6;6.05;USA;-249878.72;Equivalência patrimonial
+HOL;6;1.10;USA;-461512.40;Ajuste de conversão da empresa americana
+HOL;6;3.03;USA;461512.40;Ajuste de conversão da empresa americana
+ALI;7;1.03;VAR;4115768.13;Venda de mercadorias ao Varejo
+ALI;7;4.02;VAR;-4115768.13;Venda de mercadorias ao Varejo
+ALI;7;1.03;USA;1636542.92;Exportação para a empresa americana
+ALI;7;4.02;USA;-1636542.92;Exportação para a empresa americana
+ALI;7;5.01;;4314233.29;Custo das mercadorias vendidas ao grupo
+ALI;7;1.04;;-4314233.29;Custo das mercadorias vendidas ao grupo
+VAR;7;1.04;ALI;4115768.13;Compra de mercadorias de Alimentos
+VAR;7;2.02;ALI;-4115768.13;Compra de mercadorias de Alimentos
+USA;7;1.04;ALI;296019.34;Compra de mercadorias de Alimentos
+USA;7;2.02;ALI;-296019.34;Compra de mercadorias de Alimentos
+LOG;7;1.03;ALI;631846.56;Frete prestado ao grupo
+LOG;7;4.03;ALI;-631846.56;Frete prestado ao grupo
+ALI;7;5.02;LOG;631846.56;Frete contratado da Logística
+ALI;7;2.02;LOG;-631846.56;Frete contratado da Logística
+LOG;7;1.03;VAR;209922.62;Frete prestado ao grupo
+LOG;7;4.03;VAR;-209922.62;Frete prestado ao grupo
+VAR;7;5.02;LOG;209922.62;Frete contratado da Logística
+VAR;7;2.02;LOG;-209922.62;Frete contratado da Logística
+VAR;7;2.02;ALI;3947717.10;Pagamento a Alimentos
+VAR;7;1.01;;-3947717.10;Pagamento a Alimentos
+ALI;7;1.01;;3947717.10;Recebimento do Varejo
+ALI;7;1.03;VAR;-3947717.10;Recebimento do Varejo
+USA;7;2.02;ALI;287607.51;Pagamento a Alimentos
+USA;7;1.01;;-287607.51;Pagamento a Alimentos
+ALI;7;1.01;;1590038.12;Recebimento da exportação
+ALI;7;1.03;USA;-1569502.94;Recebimento da exportação
+ALI;7;6.04;;-20535.18;Recebimento da exportação
+ALI;7;2.02;LOG;626373.92;Pagamento de frete
+ALI;7;1.01;;-626373.92;Pagamento de frete
+LOG;7;1.01;;626373.92;Recebimento de frete
+LOG;7;1.03;ALI;-626373.92;Recebimento de frete
+VAR;7;2.02;LOG;203379.90;Pagamento de frete
+VAR;7;1.01;;-203379.90;Pagamento de frete
+LOG;7;1.01;;203379.90;Recebimento de frete
+LOG;7;1.03;VAR;-203379.90;Recebimento de frete
+ALI;7;1.03;USA;21787.02;Atualização da exportação pelo câmbio de fechamento
+ALI;7;6.04;;-21787.02;Atualização da exportação pelo câmbio de fechamento
+ALI;7;1.02;;18030586.50;Vendas a clientes
+ALI;7;4.01;;-18030586.50;Vendas a clientes
+ALI;7;4.04;;2163670.38;Impostos sobre vendas
+ALI;7;2.06;;-2163670.38;Impostos sobre vendas
+ALI;7;1.01;;18522679.43;Recebimento de clientes
+ALI;7;1.02;;-18522679.43;Recebimento de clientes
+ALI;7;1.04;;16666015.55;Compra de matéria-prima
+ALI;7;2.01;;-16666015.55;Compra de matéria-prima
+ALI;7;5.01;;11900187.09;Custo das vendas a clientes
+ALI;7;1.04;;-11900187.09;Custo das vendas a clientes
+ALI;7;2.01;;16587274.53;Pagamento a fornecedores
+ALI;7;1.01;;-16587274.53;Pagamento a fornecedores
+ALI;7;5.03;;1234169.49;Folha de pagamento
+ALI;7;1.01;;-1234169.49;Folha de pagamento
+ALI;7;5.04;;709239.24;Despesas administrativas
+ALI;7;1.01;;-709239.24;Despesas administrativas
+ALI;7;5.05;;360000.00;Depreciação
+ALI;7;1.09;;-360000.00;Depreciação
+ALI;7;6.03;;172500.00;Juros bancários
+ALI;7;1.01;;-172500.00;Juros bancários
+LOG;7;1.02;;3684411.18;Vendas a clientes
+LOG;7;4.01;;-3684411.18;Vendas a clientes
+LOG;7;4.04;;294752.89;Impostos sobre vendas
+LOG;7;2.06;;-294752.89;Impostos sobre vendas
+LOG;7;1.01;;3377820.69;Recebimento de clientes
+LOG;7;1.02;;-3377820.69;Recebimento de clientes
+LOG;7;5.01;;1842205.59;Combustível e manutenção
+LOG;7;2.01;;-1842205.59;Combustível e manutenção
+LOG;7;2.01;;1866876.62;Pagamento a fornecedores
+LOG;7;1.01;;-1866876.62;Pagamento a fornecedores
+LOG;7;5.03;;790170.61;Folha de pagamento
+LOG;7;1.01;;-790170.61;Folha de pagamento
+LOG;7;5.04;;250309.98;Despesas administrativas
+LOG;7;1.01;;-250309.98;Despesas administrativas
+LOG;7;5.05;;300000.00;Depreciação
+LOG;7;1.09;;-300000.00;Depreciação
+LOG;7;6.03;;46000.00;Juros bancários
+LOG;7;1.01;;-46000.00;Juros bancários
+VAR;7;1.02;;9115366.10;Vendas a clientes
+VAR;7;4.01;;-9115366.10;Vendas a clientes
+VAR;7;4.04;;1002690.27;Impostos sobre vendas
+VAR;7;2.06;;-1002690.27;Impostos sobre vendas
+VAR;7;1.01;;9215934.61;Recebimento de clientes
+VAR;7;1.02;;-9215934.61;Recebimento de clientes
+VAR;7;1.04;;2175108.88;Compra de outros fornecedores
+VAR;7;2.01;;-2175108.88;Compra de outros fornecedores
+VAR;7;5.01;;6198448.95;Custo das vendas a clientes
+VAR;7;1.04;;-6198448.95;Custo das vendas a clientes
+VAR;7;2.01;;2115937.16;Pagamento a fornecedores
+VAR;7;1.01;;-2115937.16;Pagamento a fornecedores
+VAR;7;5.03;;953636.56;Folha de pagamento
+VAR;7;1.01;;-953636.56;Folha de pagamento
+VAR;7;5.04;;541001.27;Despesas administrativas
+VAR;7;1.01;;-541001.27;Despesas administrativas
+VAR;7;5.05;;120000.00;Depreciação
+VAR;7;1.09;;-120000.00;Depreciação
+USA;7;1.02;;609944.57;Vendas a clientes
+USA;7;4.01;;-609944.57;Vendas a clientes
+USA;7;1.01;;621159.51;Recebimento de clientes
+USA;7;1.02;;-621159.51;Recebimento de clientes
+USA;7;1.04;;138512.51;Compra de outros fornecedores
+USA;7;2.01;;-138512.51;Compra de outros fornecedores
+USA;7;5.01;;426961.20;Custo das vendas a clientes
+USA;7;1.04;;-426961.20;Custo das vendas a clientes
+USA;7;2.01;;136697.06;Pagamento a fornecedores
+USA;7;1.01;;-136697.06;Pagamento a fornecedores
+USA;7;5.03;;70300.60;Folha de pagamento
+USA;7;1.01;;-70300.60;Folha de pagamento
+USA;7;5.04;;48463.51;Despesas administrativas
+USA;7;1.01;;-48463.51;Despesas administrativas
+USA;7;5.05;;6000.00;Depreciação
+USA;7;1.09;;-6000.00;Depreciação
+HOL;7;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;7;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;7;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;7;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;7;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;7;1.01;;-110000.00;Pagamento de juros à holding
+HOL;7;1.01;;110000.00;Recebimento de juros
+HOL;7;1.06;LOG;-110000.00;Recebimento de juros
+HOL;7;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;7;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;7;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;7;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;7;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;7;1.01;;-66000.00;Pagamento de juros à holding
+HOL;7;1.01;;66000.00;Recebimento de juros
+HOL;7;1.06;VAR;-66000.00;Recebimento de juros
+HOL;7;5.04;;202513.16;Despesas da holding
+HOL;7;1.01;;-202513.16;Despesas da holding
+ALI;7;2.06;;2959096.14;Pagamento de tributos
+ALI;7;1.01;;-2959096.14;Pagamento de tributos
+ALI;7;7.01;;795387.06;Provisão de imposto de renda
+ALI;7;2.06;;-795387.06;Provisão de imposto de renda
+LOG;7;2.06;;569036.82;Pagamento de tributos
+LOG;7;1.01;;-569036.82;Pagamento de tributos
+LOG;7;7.01;;303532.04;Provisão de imposto de renda
+LOG;7;2.06;;-303532.04;Provisão de imposto de renda
+VAR;7;2.06;;1038015.21;Pagamento de tributos
+VAR;7;1.01;;-1038015.21;Pagamento de tributos
+VAR;7;7.01;;8046.59;Provisão de imposto de renda
+VAR;7;2.06;;-8046.59;Provisão de imposto de renda
+USA;7;2.06;;12106.27;Pagamento de tributos
+USA;7;1.01;;-12106.27;Pagamento de tributos
+USA;7;7.01;;12226.04;Provisão de imposto de renda
+USA;7;2.06;;-12226.04;Provisão de imposto de renda
+ALI;7;2.07;HOL;5000000.00;Pagamento de dividendos
+ALI;7;1.01;;-5000000.00;Pagamento de dividendos
+HOL;7;1.01;;5000000.00;Recebimento de dividendos
+HOL;7;1.07;ALI;-5000000.00;Recebimento de dividendos
+VAR;7;2.07;HOL;600000.00;Pagamento de dividendos
+VAR;7;1.01;;-600000.00;Pagamento de dividendos
+HOL;7;1.01;;600000.00;Recebimento de dividendos
+HOL;7;1.07;VAR;-600000.00;Recebimento de dividendos
+VAR;7;2.08;;400000.00;Pagamento de dividendos a minoritários
+VAR;7;1.01;;-400000.00;Pagamento de dividendos a minoritários
+HOL;7;1.10;ALI;1543986.64;Equivalência patrimonial
+HOL;7;6.05;ALI;-1543986.64;Equivalência patrimonial
+HOL;7;1.10;LOG;471367.40;Equivalência patrimonial
+HOL;7;6.05;LOG;-471367.40;Equivalência patrimonial
+HOL;7;1.10;VAR;9371.90;Equivalência patrimonial
+HOL;7;6.05;VAR;-9371.90;Equivalência patrimonial
+HOL;7;1.10;USA;254273.52;Equivalência patrimonial
+HOL;7;6.05;USA;-254273.52;Equivalência patrimonial
+HOL;7;1.10;USA;273555.34;Ajuste de conversão da empresa americana
+HOL;7;3.03;USA;-273555.34;Ajuste de conversão da empresa americana
+ALI;8;1.03;VAR;4047043.49;Venda de mercadorias ao Varejo
+ALI;8;4.02;VAR;-4047043.49;Venda de mercadorias ao Varejo
+ALI;8;1.03;USA;1678042.55;Exportação para a empresa americana
+ALI;8;4.02;USA;-1678042.55;Exportação para a empresa americana
+ALI;8;5.01;;4293814.53;Custo das mercadorias vendidas ao grupo
+ALI;8;1.04;;-4293814.53;Custo das mercadorias vendidas ao grupo
+VAR;8;1.04;ALI;4047043.49;Compra de mercadorias de Alimentos
+VAR;8;2.02;ALI;-4047043.49;Compra de mercadorias de Alimentos
+USA;8;1.04;ALI;308072.95;Compra de mercadorias de Alimentos
+USA;8;2.02;ALI;-308072.95;Compra de mercadorias de Alimentos
+LOG;8;1.03;ALI;643277.29;Frete prestado ao grupo
+LOG;8;4.03;ALI;-643277.29;Frete prestado ao grupo
+ALI;8;5.02;LOG;643277.29;Frete contratado da Logística
+ALI;8;2.02;LOG;-643277.29;Frete contratado da Logística
+LOG;8;1.03;VAR;210497.11;Frete prestado ao grupo
+LOG;8;4.03;VAR;-210497.11;Frete prestado ao grupo
+VAR;8;5.02;LOG;210497.11;Frete contratado da Logística
+VAR;8;2.02;LOG;-210497.11;Frete contratado da Logística
+VAR;8;2.02;ALI;4115768.13;Pagamento a Alimentos
+VAR;8;1.01;;-4115768.13;Pagamento a Alimentos
+ALI;8;1.01;;4115768.13;Recebimento do Varejo
+ALI;8;1.03;VAR;-4115768.13;Recebimento do Varejo
+USA;8;2.02;ALI;296019.34;Pagamento a Alimentos
+USA;8;1.01;;-296019.34;Pagamento a Alimentos
+ALI;8;1.01;;1612387.74;Recebimento da exportação
+ALI;8;1.03;USA;-1658329.94;Recebimento da exportação
+ALI;8;6.04;;45942.20;Recebimento da exportação
+ALI;8;2.02;LOG;631846.56;Pagamento de frete
+ALI;8;1.01;;-631846.56;Pagamento de frete
+LOG;8;1.01;;631846.56;Recebimento de frete
+LOG;8;1.03;ALI;-631846.56;Recebimento de frete
+VAR;8;2.02;LOG;209922.62;Pagamento de frete
+VAR;8;1.01;;-209922.62;Pagamento de frete
+LOG;8;1.01;;209922.62;Recebimento de frete
+LOG;8;1.03;VAR;-209922.62;Recebimento de frete
+ALI;8;1.03;USA;-6315.49;Atualização da exportação pelo câmbio de fechamento
+ALI;8;6.04;;6315.49;Atualização da exportação pelo câmbio de fechamento
+ALI;8;1.02;;18516632.12;Vendas a clientes
+ALI;8;4.01;;-18516632.12;Vendas a clientes
+ALI;8;4.04;;2221995.85;Impostos sobre vendas
+ALI;8;2.06;;-2221995.85;Impostos sobre vendas
+ALI;8;1.01;;17933377.38;Recebimento de clientes
+ALI;8;1.02;;-17933377.38;Recebimento de clientes
+ALI;8;1.04;;16672183.29;Compra de matéria-prima
+ALI;8;2.01;;-16672183.29;Compra de matéria-prima
+ALI;8;5.01;;12220977.20;Custo das vendas a clientes
+ALI;8;1.04;;-12220977.20;Custo das vendas a clientes
+ALI;8;2.01;;16148097.09;Pagamento a fornecedores
+ALI;8;1.01;;-16148097.09;Pagamento a fornecedores
+ALI;8;5.03;;1247947.22;Folha de pagamento
+ALI;8;1.01;;-1247947.22;Folha de pagamento
+ALI;8;5.04;;748959.22;Despesas administrativas
+ALI;8;1.01;;-748959.22;Despesas administrativas
+ALI;8;5.05;;360000.00;Depreciação
+ALI;8;1.09;;-360000.00;Depreciação
+ALI;8;6.03;;172500.00;Juros bancários
+ALI;8;1.01;;-172500.00;Juros bancários
+LOG;8;1.02;;3817587.01;Vendas a clientes
+LOG;8;4.01;;-3817587.01;Vendas a clientes
+LOG;8;4.04;;305406.96;Impostos sobre vendas
+LOG;8;2.06;;-305406.96;Impostos sobre vendas
+LOG;8;1.01;;3671093.60;Recebimento de clientes
+LOG;8;1.02;;-3671093.60;Recebimento de clientes
+LOG;8;5.01;;1908793.50;Combustível e manutenção
+LOG;8;2.01;;-1908793.50;Combustível e manutenção
+LOG;8;2.01;;1875770.88;Pagamento a fornecedores
+LOG;8;1.01;;-1875770.88;Pagamento a fornecedores
+LOG;8;5.03;;765131.09;Folha de pagamento
+LOG;8;1.01;;-765131.09;Folha de pagamento
+LOG;8;5.04;;240754.88;Despesas administrativas
+LOG;8;1.01;;-240754.88;Despesas administrativas
+LOG;8;5.05;;300000.00;Depreciação
+LOG;8;1.09;;-300000.00;Depreciação
+LOG;8;6.03;;46000.00;Juros bancários
+LOG;8;1.01;;-46000.00;Juros bancários
+VAR;8;1.02;;9834114.58;Vendas a clientes
+VAR;8;4.01;;-9834114.58;Vendas a clientes
+VAR;8;4.04;;1081752.60;Impostos sobre vendas
+VAR;8;2.06;;-1081752.60;Impostos sobre vendas
+VAR;8;1.01;;9438802.92;Recebimento de clientes
+VAR;8;1.02;;-9438802.92;Recebimento de clientes
+VAR;8;1.04;;2602355.87;Compra de outros fornecedores
+VAR;8;2.01;;-2602355.87;Compra de outros fornecedores
+VAR;8;5.01;;6687197.91;Custo das vendas a clientes
+VAR;8;1.04;;-6687197.91;Custo das vendas a clientes
+VAR;8;2.01;;2547453.85;Pagamento a fornecedores
+VAR;8;1.01;;-2547453.85;Pagamento a fornecedores
+VAR;8;5.03;;948707.15;Folha de pagamento
+VAR;8;1.01;;-948707.15;Folha de pagamento
+VAR;8;5.04;;530709.44;Despesas administrativas
+VAR;8;1.01;;-530709.44;Despesas administrativas
+VAR;8;5.05;;120000.00;Depreciação
+VAR;8;1.09;;-120000.00;Depreciação
+USA;8;1.02;;651839.90;Vendas a clientes
+USA;8;4.01;;-651839.90;Vendas a clientes
+USA;8;1.01;;609944.57;Recebimento de clientes
+USA;8;1.02;;-609944.57;Recebimento de clientes
+USA;8;1.04;;159063.23;Compra de outros fornecedores
+USA;8;2.01;;-159063.23;Compra de outros fornecedores
+USA;8;5.01;;456287.93;Custo das vendas a clientes
+USA;8;1.04;;-456287.93;Custo das vendas a clientes
+USA;8;2.01;;155431.47;Pagamento a fornecedores
+USA;8;1.01;;-155431.47;Pagamento a fornecedores
+USA;8;5.03;;70920.72;Folha de pagamento
+USA;8;1.01;;-70920.72;Folha de pagamento
+USA;8;5.04;;51627.42;Despesas administrativas
+USA;8;1.01;;-51627.42;Despesas administrativas
+USA;8;5.05;;6000.00;Depreciação
+USA;8;1.09;;-6000.00;Depreciação
+HOL;8;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;8;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;8;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;8;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;8;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;8;1.01;;-110000.00;Pagamento de juros à holding
+HOL;8;1.01;;110000.00;Recebimento de juros
+HOL;8;1.06;LOG;-110000.00;Recebimento de juros
+HOL;8;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;8;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;8;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;8;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;8;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;8;1.01;;-66000.00;Pagamento de juros à holding
+HOL;8;1.01;;66000.00;Recebimento de juros
+HOL;8;1.06;VAR;-66000.00;Recebimento de juros
+HOL;8;5.04;;208316.59;Despesas da holding
+HOL;8;1.01;;-208316.59;Despesas da holding
+ALI;8;2.06;;3008639.90;Pagamento de tributos
+ALI;8;1.01;;-3008639.90;Pagamento de tributos
+ALI;8;7.01;;775196.31;Provisão de imposto de renda
+ALI;8;2.06;;-775196.31;Provisão de imposto de renda
+LOG;8;2.06;;602953.67;Pagamento de tributos
+LOG;8;1.01;;-602953.67;Pagamento de tributos
+LOG;8;7.01;;338393.49;Provisão de imposto de renda
+LOG;8;2.06;;-338393.49;Provisão de imposto de renda
+VAR;8;2.06;;1082031.60;Pagamento de tributos
+VAR;8;1.01;;-1082031.60;Pagamento de tributos
+VAR;8;7.01;;64345.13;Provisão de imposto de renda
+VAR;8;2.06;;-64345.13;Provisão de imposto de renda
+USA;8;2.06;;12208.07;Pagamento de tributos
+USA;8;1.01;;-12208.07;Pagamento de tributos
+USA;8;7.01;;14070.80;Provisão de imposto de renda
+USA;8;2.06;;-14070.80;Provisão de imposto de renda
+HOL;8;1.10;ALI;1504792.85;Equivalência patrimonial
+HOL;8;6.05;ALI;-1504792.85;Equivalência patrimonial
+HOL;8;1.10;LOG;525505.19;Equivalência patrimonial
+HOL;8;6.05;LOG;-525505.19;Equivalência patrimonial
+HOL;8;1.10;VAR;74943.14;Equivalência patrimonial
+HOL;8;6.05;VAR;-74943.14;Equivalência patrimonial
+HOL;8;1.10;USA;288320.92;Equivalência patrimonial
+HOL;8;6.05;USA;-288320.92;Equivalência patrimonial
+HOL;8;1.10;USA;-336537.94;Ajuste de conversão da empresa americana
+HOL;8;3.03;USA;336537.94;Ajuste de conversão da empresa americana
+ALI;9;1.03;VAR;3951935.04;Venda de mercadorias ao Varejo
+ALI;9;4.02;VAR;-3951935.04;Venda de mercadorias ao Varejo
+ALI;9;1.03;USA;1552118.54;Exportação para a empresa americana
+ALI;9;4.02;USA;-1552118.54;Exportação para a empresa americana
+ALI;9;5.01;;4128040.19;Custo das mercadorias vendidas ao grupo
+ALI;9;1.04;;-4128040.19;Custo das mercadorias vendidas ao grupo
+VAR;9;1.04;ALI;3951935.04;Compra de mercadorias de Alimentos
+VAR;9;2.02;ALI;-3951935.04;Compra de mercadorias de Alimentos
+USA;9;1.04;ALI;289175.12;Compra de mercadorias de Alimentos
+USA;9;2.02;ALI;-289175.12;Compra de mercadorias de Alimentos
+LOG;9;1.03;ALI;599602.28;Frete prestado ao grupo
+LOG;9;4.03;ALI;-599602.28;Frete prestado ao grupo
+ALI;9;5.02;LOG;599602.28;Frete contratado da Logística
+ALI;9;2.02;LOG;-599602.28;Frete contratado da Logística
+LOG;9;1.03;VAR;215792.25;Frete prestado ao grupo
+LOG;9;4.03;VAR;-215792.25;Frete prestado ao grupo
+VAR;9;5.02;LOG;215792.25;Frete contratado da Logística
+VAR;9;2.02;LOG;-215792.25;Frete contratado da Logística
+VAR;9;2.02;ALI;4047043.49;Pagamento a Alimentos
+VAR;9;1.01;;-4047043.49;Pagamento a Alimentos
+ALI;9;1.01;;4047043.49;Recebimento do Varejo
+ALI;9;1.03;VAR;-4047043.49;Recebimento do Varejo
+USA;9;2.02;ALI;308072.95;Pagamento a Alimentos
+USA;9;1.01;;-308072.95;Pagamento a Alimentos
+ALI;9;1.01;;1653550.75;Recebimento da exportação
+ALI;9;1.03;USA;-1671727.06;Recebimento da exportação
+ALI;9;6.04;;18176.31;Recebimento da exportação
+ALI;9;2.02;LOG;643277.29;Pagamento de frete
+ALI;9;1.01;;-643277.29;Pagamento de frete
+LOG;9;1.01;;643277.29;Recebimento de frete
+LOG;9;1.03;ALI;-643277.29;Recebimento de frete
+VAR;9;2.02;LOG;210497.11;Pagamento de frete
+VAR;9;1.01;;-210497.11;Pagamento de frete
+LOG;9;1.01;;210497.11;Recebimento de frete
+LOG;9;1.03;VAR;-210497.11;Recebimento de frete
+ALI;9;1.03;USA;-14111.75;Atualização da exportação pelo câmbio de fechamento
+ALI;9;6.04;;14111.75;Atualização da exportação pelo câmbio de fechamento
+ALI;9;1.02;;18186064.18;Vendas a clientes
+ALI;9;4.01;;-18186064.18;Vendas a clientes
+ALI;9;4.04;;2182327.70;Impostos sobre vendas
+ALI;9;2.06;;-2182327.70;Impostos sobre vendas
+ALI;9;1.01;;18582745.70;Recebimento de clientes
+ALI;9;1.02;;-18582745.70;Recebimento de clientes
+ALI;9;1.04;;15963214.45;Compra de matéria-prima
+ALI;9;2.01;;-15963214.45;Compra de matéria-prima
+ALI;9;5.01;;12002802.36;Custo das vendas a clientes
+ALI;9;1.04;;-12002802.36;Custo das vendas a clientes
+ALI;9;2.01;;16158096.63;Pagamento a fornecedores
+ALI;9;1.01;;-16158096.63;Pagamento a fornecedores
+ALI;9;5.03;;1271622.31;Folha de pagamento
+ALI;9;1.01;;-1271622.31;Folha de pagamento
+ALI;9;5.04;;714769.01;Despesas administrativas
+ALI;9;1.01;;-714769.01;Despesas administrativas
+ALI;9;5.05;;360000.00;Depreciação
+ALI;9;1.09;;-360000.00;Depreciação
+ALI;9;6.03;;172500.00;Juros bancários
+ALI;9;1.01;;-172500.00;Juros bancários
+LOG;9;1.02;;3612566.59;Vendas a clientes
+LOG;9;4.01;;-3612566.59;Vendas a clientes
+LOG;9;4.04;;289005.33;Impostos sobre vendas
+LOG;9;2.06;;-289005.33;Impostos sobre vendas
+LOG;9;1.01;;3838089.05;Recebimento de clientes
+LOG;9;1.02;;-3838089.05;Recebimento de clientes
+LOG;9;5.01;;1806283.29;Combustível e manutenção
+LOG;9;2.01;;-1806283.29;Combustível e manutenção
+LOG;9;2.01;;1782476.61;Pagamento a fornecedores
+LOG;9;1.01;;-1782476.61;Pagamento a fornecedores
+LOG;9;5.03;;772306.05;Folha de pagamento
+LOG;9;1.01;;-772306.05;Folha de pagamento
+LOG;9;5.04;;236079.13;Despesas administrativas
+LOG;9;1.01;;-236079.13;Despesas administrativas
+LOG;9;5.05;;300000.00;Depreciação
+LOG;9;1.09;;-300000.00;Depreciação
+LOG;9;6.03;;46000.00;Juros bancários
+LOG;9;1.01;;-46000.00;Juros bancários
+VAR;9;1.02;;9299672.37;Vendas a clientes
+VAR;9;4.01;;-9299672.37;Vendas a clientes
+VAR;9;4.04;;1022963.96;Impostos sobre vendas
+VAR;9;2.06;;-1022963.96;Impostos sobre vendas
+VAR;9;1.01;;9593615.59;Recebimento de clientes
+VAR;9;1.02;;-9593615.59;Recebimento de clientes
+VAR;9;1.04;;2319532.52;Compra de outros fornecedores
+VAR;9;2.01;;-2319532.52;Compra de outros fornecedores
+VAR;9;5.01;;6323777.21;Custo das vendas a clientes
+VAR;9;1.04;;-6323777.21;Custo das vendas a clientes
+VAR;9;2.01;;2366956.11;Pagamento a fornecedores
+VAR;9;1.01;;-2366956.11;Pagamento a fornecedores
+VAR;9;5.03;;932044.03;Folha de pagamento
+VAR;9;1.01;;-932044.03;Folha de pagamento
+VAR;9;5.04;;568844.08;Despesas administrativas
+VAR;9;1.01;;-568844.08;Despesas administrativas
+VAR;9;5.05;;120000.00;Depreciação
+VAR;9;1.09;;-120000.00;Depreciação
+USA;9;1.02;;622225.01;Vendas a clientes
+USA;9;4.01;;-622225.01;Vendas a clientes
+USA;9;1.01;;651839.90;Recebimento de clientes
+USA;9;1.02;;-651839.90;Recebimento de clientes
+USA;9;1.04;;129374.34;Compra de outros fornecedores
+USA;9;2.01;;-129374.34;Compra de outros fornecedores
+USA;9;5.01;;435557.51;Custo das vendas a clientes
+USA;9;1.04;;-435557.51;Custo das vendas a clientes
+USA;9;2.01;;134756.56;Pagamento a fornecedores
+USA;9;1.01;;-134756.56;Pagamento a fornecedores
+USA;9;5.03;;69460.43;Folha de pagamento
+USA;9;1.01;;-69460.43;Folha de pagamento
+USA;9;5.04;;49222.87;Despesas administrativas
+USA;9;1.01;;-49222.87;Despesas administrativas
+USA;9;5.05;;6000.00;Depreciação
+USA;9;1.09;;-6000.00;Depreciação
+HOL;9;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;9;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;9;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;9;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;9;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;9;1.01;;-110000.00;Pagamento de juros à holding
+HOL;9;1.01;;110000.00;Recebimento de juros
+HOL;9;1.06;LOG;-110000.00;Recebimento de juros
+HOL;9;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;9;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;9;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;9;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;9;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;9;1.01;;-66000.00;Pagamento de juros à holding
+HOL;9;1.01;;66000.00;Recebimento de juros
+HOL;9;1.06;VAR;-66000.00;Recebimento de juros
+HOL;9;5.04;;205959.40;Despesas da holding
+HOL;9;1.01;;-205959.40;Despesas da holding
+ALI;9;2.06;;2965191.39;Pagamento de tributos
+ALI;9;1.01;;-2965191.39;Pagamento de tributos
+ALI;9;7.01;;756896.39;Provisão de imposto de renda
+ALI;9;2.06;;-756896.39;Provisão de imposto de renda
+LOG;9;2.06;;623732.05;Pagamento de tributos
+LOG;9;1.01;;-623732.05;Pagamento de tributos
+LOG;9;7.01;;295217.69;Provisão de imposto de renda
+LOG;9;2.06;;-295217.69;Provisão de imposto de renda
+VAR;9;2.06;;1086517.46;Pagamento de tributos
+VAR;9;1.01;;-1086517.46;Pagamento de tributos
+VAR;9;7.01;;17085.29;Provisão de imposto de renda
+VAR;9;2.06;;-17085.29;Provisão de imposto de renda
+USA;9;2.06;;13791.39;Pagamento de tributos
+USA;9;1.01;;-13791.39;Pagamento de tributos
+USA;9;7.01;;13016.68;Provisão de imposto de renda
+USA;9;2.06;;-13016.68;Provisão de imposto de renda
+HOL;9;1.10;ALI;1469269.46;Equivalência patrimonial
+HOL;9;6.05;ALI;-1469269.46;Equivalência patrimonial
+HOL;9;1.10;LOG;458455.70;Equivalência patrimonial
+HOL;9;6.05;LOG;-458455.70;Equivalência patrimonial
+HOL;9;1.10;VAR;19899.33;Equivalência patrimonial
+HOL;9;6.05;VAR;-19899.33;Equivalência patrimonial
+HOL;9;1.10;USA;262828.27;Equivalência patrimonial
+HOL;9;6.05;USA;-262828.27;Equivalência patrimonial
+HOL;9;1.10;USA;-213911.47;Ajuste de conversão da empresa americana
+HOL;9;3.03;USA;213911.47;Ajuste de conversão da empresa americana
+ALI;10;1.03;VAR;4258550.07;Venda de mercadorias ao Varejo
+ALI;10;4.02;VAR;-4258550.07;Venda de mercadorias ao Varejo
+ALI;10;1.03;USA;1628732.40;Exportação para a empresa americana
+ALI;10;4.02;USA;-1628732.40;Exportação para a empresa americana
+ALI;10;5.01;;4415461.85;Custo das mercadorias vendidas ao grupo
+ALI;10;1.04;;-4415461.85;Custo das mercadorias vendidas ao grupo
+VAR;10;1.04;ALI;4258550.07;Compra de mercadorias de Alimentos
+VAR;10;2.02;ALI;-4258550.07;Compra de mercadorias de Alimentos
+USA;10;1.04;ALI;302429.19;Compra de mercadorias de Alimentos
+USA;10;2.02;ALI;-302429.19;Compra de mercadorias de Alimentos
+LOG;10;1.03;ALI;657473.49;Frete prestado ao grupo
+LOG;10;4.03;ALI;-657473.49;Frete prestado ao grupo
+ALI;10;5.02;LOG;657473.49;Frete contratado da Logística
+ALI;10;2.02;LOG;-657473.49;Frete contratado da Logística
+LOG;10;1.03;VAR;217264.68;Frete prestado ao grupo
+LOG;10;4.03;VAR;-217264.68;Frete prestado ao grupo
+VAR;10;5.02;LOG;217264.68;Frete contratado da Logística
+VAR;10;2.02;LOG;-217264.68;Frete contratado da Logística
+VAR;10;2.02;ALI;3951935.04;Pagamento a Alimentos
+VAR;10;1.01;;-3951935.04;Pagamento a Alimentos
+ALI;10;1.01;;3951935.04;Recebimento do Varejo
+ALI;10;1.03;VAR;-3951935.04;Recebimento do Varejo
+USA;10;2.02;ALI;289175.12;Pagamento a Alimentos
+USA;10;1.01;;-289175.12;Pagamento a Alimentos
+ALI;10;1.01;;1557352.61;Recebimento da exportação
+ALI;10;1.03;USA;-1538006.79;Recebimento da exportação
+ALI;10;6.04;;-19345.82;Recebimento da exportação
+ALI;10;2.02;LOG;599602.28;Pagamento de frete
+ALI;10;1.01;;-599602.28;Pagamento de frete
+LOG;10;1.01;;599602.28;Recebimento de frete
+LOG;10;1.03;ALI;-599602.28;Recebimento de frete
+VAR;10;2.02;LOG;215792.25;Pagamento de frete
+VAR;10;1.01;;-215792.25;Pagamento de frete
+LOG;10;1.01;;215792.25;Recebimento de frete
+LOG;10;1.03;VAR;-215792.25;Recebimento de frete
+ALI;10;1.03;USA;-362.91;Atualização da exportação pelo câmbio de fechamento
+ALI;10;6.04;;362.91;Atualização da exportação pelo câmbio de fechamento
+ALI;10;1.02;;19657270.85;Vendas a clientes
+ALI;10;4.01;;-19657270.85;Vendas a clientes
+ALI;10;4.04;;2358872.50;Impostos sobre vendas
+ALI;10;2.06;;-2358872.50;Impostos sobre vendas
+ALI;10;1.01;;17891822.85;Recebimento de clientes
+ALI;10;1.02;;-17891822.85;Recebimento de clientes
+ALI;10;1.04;;17950047.15;Compra de matéria-prima
+ALI;10;2.01;;-17950047.15;Compra de matéria-prima
+ALI;10;5.01;;12973798.76;Custo das vendas a clientes
+ALI;10;1.04;;-12973798.76;Custo das vendas a clientes
+ALI;10;2.01;;17552607.36;Pagamento a fornecedores
+ALI;10;1.01;;-17552607.36;Pagamento a fornecedores
+ALI;10;5.03;;1273397.97;Folha de pagamento
+ALI;10;1.01;;-1273397.97;Folha de pagamento
+ALI;10;5.04;;705913.47;Despesas administrativas
+ALI;10;1.01;;-705913.47;Despesas administrativas
+ALI;10;5.05;;360000.00;Depreciação
+ALI;10;1.09;;-360000.00;Depreciação
+ALI;10;6.03;;172500.00;Juros bancários
+ALI;10;1.01;;-172500.00;Juros bancários
+LOG;10;1.02;;3827317.71;Vendas a clientes
+LOG;10;4.01;;-3827317.71;Vendas a clientes
+LOG;10;4.04;;306185.42;Impostos sobre vendas
+LOG;10;2.06;;-306185.42;Impostos sobre vendas
+LOG;10;1.01;;3591091.48;Recebimento de clientes
+LOG;10;1.02;;-3591091.48;Recebimento de clientes
+LOG;10;5.01;;1913658.85;Combustível e manutenção
+LOG;10;2.01;;-1913658.85;Combustível e manutenção
+LOG;10;2.01;;1888600.37;Pagamento a fornecedores
+LOG;10;1.01;;-1888600.37;Pagamento a fornecedores
+LOG;10;5.03;;791042.80;Folha de pagamento
+LOG;10;1.01;;-791042.80;Folha de pagamento
+LOG;10;5.04;;236946.95;Despesas administrativas
+LOG;10;1.01;;-236946.95;Despesas administrativas
+LOG;10;5.05;;300000.00;Depreciação
+LOG;10;1.09;;-300000.00;Depreciação
+LOG;10;6.03;;46000.00;Juros bancários
+LOG;10;1.01;;-46000.00;Juros bancários
+VAR;10;1.02;;10258270.69;Vendas a clientes
+VAR;10;4.01;;-10258270.69;Vendas a clientes
+VAR;10;4.04;;1128409.78;Impostos sobre vendas
+VAR;10;2.06;;-1128409.78;Impostos sobre vendas
+VAR;10;1.01;;9731041.61;Recebimento de clientes
+VAR;10;1.02;;-9731041.61;Recebimento de clientes
+VAR;10;1.04;;2885712.27;Compra de outros fornecedores
+VAR;10;2.01;;-2885712.27;Compra de outros fornecedores
+VAR;10;5.01;;6975624.07;Custo das vendas a clientes
+VAR;10;1.04;;-6975624.07;Custo das vendas a clientes
+VAR;10;2.01;;2801079.47;Pagamento a fornecedores
+VAR;10;1.01;;-2801079.47;Pagamento a fornecedores
+VAR;10;5.03;;944473.49;Folha de pagamento
+VAR;10;1.01;;-944473.49;Folha de pagamento
+VAR;10;5.04;;529884.29;Despesas administrativas
+VAR;10;1.01;;-529884.29;Despesas administrativas
+VAR;10;5.05;;120000.00;Depreciação
+VAR;10;1.09;;-120000.00;Depreciação
+USA;10;1.02;;632074.50;Vendas a clientes
+USA;10;4.01;;-632074.50;Vendas a clientes
+USA;10;1.01;;622225.01;Recebimento de clientes
+USA;10;1.02;;-622225.01;Recebimento de clientes
+USA;10;1.04;;151951.62;Compra de outros fornecedores
+USA;10;2.01;;-151951.62;Compra de outros fornecedores
+USA;10;5.01;;442452.15;Custo das vendas a clientes
+USA;10;1.04;;-442452.15;Custo das vendas a clientes
+USA;10;2.01;;140683.35;Pagamento a fornecedores
+USA;10;1.01;;-140683.35;Pagamento a fornecedores
+USA;10;5.03;;69256.87;Folha de pagamento
+USA;10;1.01;;-69256.87;Folha de pagamento
+USA;10;5.04;;47639.79;Despesas administrativas
+USA;10;1.01;;-47639.79;Despesas administrativas
+USA;10;5.05;;6000.00;Depreciação
+USA;10;1.09;;-6000.00;Depreciação
+HOL;10;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;10;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;10;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;10;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;10;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;10;1.01;;-110000.00;Pagamento de juros à holding
+HOL;10;1.01;;110000.00;Recebimento de juros
+HOL;10;1.06;LOG;-110000.00;Recebimento de juros
+HOL;10;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;10;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;10;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;10;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;10;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;10;1.01;;-66000.00;Pagamento de juros à holding
+HOL;10;1.01;;66000.00;Recebimento de juros
+HOL;10;1.06;VAR;-66000.00;Recebimento de juros
+HOL;10;5.04;;209972.49;Despesas da holding
+HOL;10;1.01;;-209972.49;Despesas da holding
+ALI;10;2.06;;3093182.27;Pagamento de tributos
+ALI;10;1.01;;-3093182.27;Pagamento de tributos
+ALI;10;7.01;;899680.18;Provisão de imposto de renda
+ALI;10;2.06;;-899680.18;Provisão de imposto de renda
+LOG;10;2.06;;604752.45;Pagamento de tributos
+LOG;10;1.01;;-604752.45;Pagamento de tributos
+LOG;10;7.01;;339395.43;Provisão de imposto de renda
+LOG;10;2.06;;-339395.43;Provisão de imposto de renda
+VAR;10;2.06;;1136648.43;Pagamento de tributos
+VAR;10;1.01;;-1136648.43;Pagamento de tributos
+VAR;10;7.01;;94048.89;Provisão de imposto de renda
+VAR;10;2.06;;-94048.89;Provisão de imposto de renda
+USA;10;2.06;;13132.89;Pagamento de tributos
+USA;10;1.01;;-13132.89;Pagamento de tributos
+USA;10;7.01;;14012.39;Provisão de imposto de renda
+USA;10;2.06;;-14012.39;Provisão de imposto de renda
+HOL;10;1.10;ALI;1746438.01;Equivalência patrimonial
+HOL;10;6.05;ALI;-1746438.01;Equivalência patrimonial
+HOL;10;1.10;LOG;527061.14;Equivalência patrimonial
+HOL;10;6.05;LOG;-527061.14;Equivalência patrimonial
+HOL;10;1.10;VAR;109539.29;Equivalência patrimonial
+HOL;10;6.05;VAR;-109539.29;Equivalência patrimonial
+HOL;10;1.10;USA;283887.48;Equivalência patrimonial
+HOL;10;6.05;USA;-283887.48;Equivalência patrimonial
+HOL;10;1.10;USA;132068.43;Ajuste de conversão da empresa americana
+HOL;10;3.03;USA;-132068.43;Ajuste de conversão da empresa americana
+ALI;11;1.03;VAR;4311855.28;Venda de mercadorias ao Varejo
+ALI;11;4.02;VAR;-4311855.28;Venda de mercadorias ao Varejo
+ALI;11;1.03;USA;1795852.84;Exportação para a empresa americana
+ALI;11;4.02;USA;-1795852.84;Exportação para a empresa americana
+ALI;11;5.01;;4580781.09;Custo das mercadorias vendidas ao grupo
+ALI;11;1.04;;-4580781.09;Custo das mercadorias vendidas ao grupo
+VAR;11;1.04;ALI;4311855.28;Compra de mercadorias de Alimentos
+VAR;11;2.02;ALI;-4311855.28;Compra de mercadorias de Alimentos
+USA;11;1.04;ALI;336245.36;Compra de mercadorias de Alimentos
+USA;11;2.02;ALI;-336245.36;Compra de mercadorias de Alimentos
+LOG;11;1.03;ALI;653604.66;Frete prestado ao grupo
+LOG;11;4.03;ALI;-653604.66;Frete prestado ao grupo
+ALI;11;5.02;LOG;653604.66;Frete contratado da Logística
+ALI;11;2.02;LOG;-653604.66;Frete contratado da Logística
+LOG;11;1.03;VAR;228833.49;Frete prestado ao grupo
+LOG;11;4.03;VAR;-228833.49;Frete prestado ao grupo
+VAR;11;5.02;LOG;228833.49;Frete contratado da Logística
+VAR;11;2.02;LOG;-228833.49;Frete contratado da Logística
+VAR;11;2.02;ALI;4258550.07;Pagamento a Alimentos
+VAR;11;1.01;;-4258550.07;Pagamento a Alimentos
+ALI;11;1.01;;4258550.07;Recebimento do Varejo
+ALI;11;1.03;VAR;-4258550.07;Recebimento do Varejo
+USA;11;2.02;ALI;302429.19;Pagamento a Alimentos
+USA;11;1.01;;-302429.19;Pagamento a Alimentos
+ALI;11;1.01;;1615244.06;Recebimento da exportação
+ALI;11;1.03;USA;-1628369.49;Recebimento da exportação
+ALI;11;6.04;;13125.43;Recebimento da exportação
+ALI;11;2.02;LOG;657473.49;Pagamento de frete
+ALI;11;1.01;;-657473.49;Pagamento de frete
+LOG;11;1.01;;657473.49;Recebimento de frete
+LOG;11;1.03;ALI;-657473.49;Recebimento de frete
+VAR;11;2.02;LOG;217264.68;Pagamento de frete
+VAR;11;1.01;;-217264.68;Pagamento de frete
+LOG;11;1.01;;217264.68;Recebimento de frete
+LOG;11;1.03;VAR;-217264.68;Recebimento de frete
+ALI;11;1.03;USA;-2387.34;Atualização da exportação pelo câmbio de fechamento
+ALI;11;6.04;;2387.34;Atualização da exportação pelo câmbio de fechamento
+ALI;11;1.02;;20760741.67;Vendas a clientes
+ALI;11;4.01;;-20760741.67;Vendas a clientes
+ALI;11;4.04;;2491289.00;Impostos sobre vendas
+ALI;11;2.06;;-2491289.00;Impostos sobre vendas
+ALI;11;1.01;;19436576.69;Recebimento de clientes
+ALI;11;1.02;;-19436576.69;Recebimento de clientes
+ALI;11;1.04;;19120301.59;Compra de matéria-prima
+ALI;11;2.01;;-19120301.59;Compra de matéria-prima
+ALI;11;5.01;;13702089.50;Custo das vendas a clientes
+ALI;11;1.04;;-13702089.50;Custo das vendas a clientes
+ALI;11;2.01;;18720980.97;Pagamento a fornecedores
+ALI;11;1.01;;-18720980.97;Pagamento a fornecedores
+ALI;11;5.03;;1232368.74;Folha de pagamento
+ALI;11;1.01;;-1232368.74;Folha de pagamento
+ALI;11;5.04;;733352.50;Despesas administrativas
+ALI;11;1.01;;-733352.50;Despesas administrativas
+ALI;11;5.05;;360000.00;Depreciação
+ALI;11;1.09;;-360000.00;Depreciação
+ALI;11;6.03;;172500.00;Juros bancários
+ALI;11;1.01;;-172500.00;Juros bancários
+LOG;11;1.02;;3988435.57;Vendas a clientes
+LOG;11;4.01;;-3988435.57;Vendas a clientes
+LOG;11;4.04;;319074.85;Impostos sobre vendas
+LOG;11;2.06;;-319074.85;Impostos sobre vendas
+LOG;11;1.01;;3811205.92;Recebimento de clientes
+LOG;11;1.02;;-3811205.92;Recebimento de clientes
+LOG;11;5.01;;1994217.78;Combustível e manutenção
+LOG;11;2.01;;-1994217.78;Combustível e manutenção
+LOG;11;2.01;;1929378.27;Pagamento a fornecedores
+LOG;11;1.01;;-1929378.27;Pagamento a fornecedores
+LOG;11;5.03;;777469.46;Folha de pagamento
+LOG;11;1.01;;-777469.46;Folha de pagamento
+LOG;11;5.04;;240729.00;Despesas administrativas
+LOG;11;1.01;;-240729.00;Despesas administrativas
+LOG;11;5.05;;300000.00;Depreciação
+LOG;11;1.09;;-300000.00;Depreciação
+LOG;11;6.03;;46000.00;Juros bancários
+LOG;11;1.01;;-46000.00;Juros bancários
+VAR;11;1.02;;9854280.09;Vendas a clientes
+VAR;11;4.01;;-9854280.09;Vendas a clientes
+VAR;11;4.04;;1083970.81;Impostos sobre vendas
+VAR;11;2.06;;-1083970.81;Impostos sobre vendas
+VAR;11;1.01;;10076474.92;Recebimento de clientes
+VAR;11;1.02;;-10076474.92;Recebimento de clientes
+VAR;11;1.04;;2418373.04;Compra de outros fornecedores
+VAR;11;2.01;;-2418373.04;Compra de outros fornecedores
+VAR;11;5.01;;6700910.46;Custo das vendas a clientes
+VAR;11;1.04;;-6700910.46;Custo das vendas a clientes
+VAR;11;2.01;;2305085.00;Pagamento a fornecedores
+VAR;11;1.01;;-2305085.00;Pagamento a fornecedores
+VAR;11;5.03;;957762.84;Folha de pagamento
+VAR;11;1.01;;-957762.84;Folha de pagamento
+VAR;11;5.04;;533971.72;Despesas administrativas
+VAR;11;1.01;;-533971.72;Despesas administrativas
+VAR;11;5.05;;120000.00;Depreciação
+VAR;11;1.09;;-120000.00;Depreciação
+USA;11;1.02;;670409.64;Vendas a clientes
+USA;11;4.01;;-670409.64;Vendas a clientes
+USA;11;1.01;;632074.50;Recebimento de clientes
+USA;11;1.02;;-632074.50;Recebimento de clientes
+USA;11;1.04;;163475.94;Compra de outros fornecedores
+USA;11;2.01;;-163475.94;Compra de outros fornecedores
+USA;11;5.01;;469286.75;Custo das vendas a clientes
+USA;11;1.04;;-469286.75;Custo das vendas a clientes
+USA;11;2.01;;155677.90;Pagamento a fornecedores
+USA;11;1.01;;-155677.90;Pagamento a fornecedores
+USA;11;5.03;;69501.57;Folha de pagamento
+USA;11;1.01;;-69501.57;Folha de pagamento
+USA;11;5.04;;49950.45;Despesas administrativas
+USA;11;1.01;;-49950.45;Despesas administrativas
+USA;11;5.05;;6000.00;Depreciação
+USA;11;1.09;;-6000.00;Depreciação
+HOL;11;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;11;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;11;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;11;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;11;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;11;1.01;;-110000.00;Pagamento de juros à holding
+HOL;11;1.01;;110000.00;Recebimento de juros
+HOL;11;1.06;LOG;-110000.00;Recebimento de juros
+HOL;11;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;11;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;11;6.02;HOL;66000.00;Juros do empréstimo da holding
+VAR;11;2.04;HOL;-66000.00;Juros do empréstimo da holding
+VAR;11;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;11;1.01;;-66000.00;Pagamento de juros à holding
+HOL;11;1.01;;66000.00;Recebimento de juros
+HOL;11;1.06;VAR;-66000.00;Recebimento de juros
+HOL;11;5.04;;208170.24;Despesas da holding
+HOL;11;1.01;;-208170.24;Despesas da holding
+ALI;11;2.06;;3346301.14;Pagamento de tributos
+ALI;11;1.01;;-3346301.14;Pagamento de tributos
+ALI;11;7.01;;995163.52;Provisão de imposto de renda
+ALI;11;2.06;;-995163.52;Provisão de imposto de renda
+LOG;11;2.06;;650412.60;Pagamento de tributos
+LOG;11;1.01;;-650412.60;Pagamento de tributos
+LOG;11;7.01;;368350.09;Provisão de imposto de renda
+LOG;11;2.06;;-368350.09;Provisão de imposto de renda
+VAR;11;2.06;;1171814.01;Pagamento de tributos
+VAR;11;1.01;;-1171814.01;Pagamento de tributos
+VAR;11;7.01;;55362.46;Provisão de imposto de renda
+VAR;11;2.06;;-55362.46;Provisão de imposto de renda
+USA;11;2.06;;13880.47;Pagamento de tributos
+USA;11;1.01;;-13880.47;Pagamento de tributos
+USA;11;7.01;;15890.88;Provisão de imposto de renda
+USA;11;2.06;;-15890.88;Provisão de imposto de renda
+HOL;11;1.10;ALI;1931788.01;Equivalência patrimonial
+HOL;11;6.05;ALI;-1931788.01;Equivalência patrimonial
+HOL;11;1.10;LOG;572026.03;Equivalência patrimonial
+HOL;11;6.05;LOG;-572026.03;Equivalência patrimonial
+HOL;11;1.10;VAR;64480.99;Equivalência patrimonial
+HOL;11;6.05;VAR;-64480.99;Equivalência patrimonial
+HOL;11;1.10;USA;319278.95;Equivalência patrimonial
+HOL;11;6.05;USA;-319278.95;Equivalência patrimonial
+HOL;11;1.10;USA;-104648.87;Ajuste de conversão da empresa americana
+HOL;11;3.03;USA;104648.87;Ajuste de conversão da empresa americana
+ALI;12;1.03;VAR;4704810.71;Venda de mercadorias ao Varejo
+ALI;12;4.02;VAR;-4704810.71;Venda de mercadorias ao Varejo
+ALI;12;1.03;USA;1963790.22;Exportação para a empresa americana
+ALI;12;4.02;USA;-1963790.22;Exportação para a empresa americana
+ALI;12;5.01;;5001450.70;Custo das mercadorias vendidas ao grupo
+ALI;12;1.04;;-5001450.70;Custo das mercadorias vendidas ao grupo
+VAR;12;1.04;ALI;4704810.71;Compra de mercadorias de Alimentos
+VAR;12;2.02;ALI;-4704810.71;Compra de mercadorias de Alimentos
+USA;12;1.04;ALI;360123.64;Compra de mercadorias de Alimentos
+USA;12;2.02;ALI;-360123.64;Compra de mercadorias de Alimentos
+LOG;12;1.03;ALI;727550.65;Frete prestado ao grupo
+LOG;12;4.03;ALI;-727550.65;Frete prestado ao grupo
+ALI;12;5.02;LOG;727550.65;Frete contratado da Logística
+ALI;12;2.02;LOG;-727550.65;Frete contratado da Logística
+LOG;12;1.03;VAR;253158.76;Frete prestado ao grupo
+LOG;12;4.03;VAR;-253158.76;Frete prestado ao grupo
+VAR;12;5.02;LOG;253158.76;Frete contratado da Logística
+VAR;12;2.02;LOG;-253158.76;Frete contratado da Logística
+LOG;12;1.03;ALI;380000.00;Nota de frete emitida em 30/12
+LOG;12;4.03;ALI;-380000.00;Nota de frete emitida em 30/12
+VAR;12;2.02;ALI;4311855.28;Pagamento a Alimentos
+VAR;12;1.01;;-4311855.28;Pagamento a Alimentos
+ALI;12;1.01;;4311855.28;Recebimento do Varejo
+ALI;12;1.03;VAR;-4311855.28;Recebimento do Varejo
+USA;12;2.02;ALI;336245.36;Pagamento a Alimentos
+USA;12;1.01;;-336245.36;Pagamento a Alimentos
+ALI;12;1.01;;1833579.57;Recebimento da exportação
+ALI;12;1.03;USA;-1793465.50;Recebimento da exportação
+ALI;12;6.04;;-40114.07;Recebimento da exportação
+ALI;12;2.02;LOG;653604.66;Pagamento de frete
+ALI;12;1.01;;-653604.66;Pagamento de frete
+LOG;12;1.01;;653604.66;Recebimento de frete
+LOG;12;1.03;ALI;-653604.66;Recebimento de frete
+VAR;12;2.02;LOG;228833.49;Pagamento de frete
+VAR;12;1.01;;-228833.49;Pagamento de frete
+LOG;12;1.01;;228833.49;Recebimento de frete
+LOG;12;1.03;VAR;-228833.49;Recebimento de frete
+ALI;12;1.03;USA;17754.10;Atualização da exportação pelo câmbio de fechamento
+ALI;12;6.04;;-17754.10;Atualização da exportação pelo câmbio de fechamento
+ALI;12;1.02;;21934713.98;Vendas a clientes
+ALI;12;4.01;;-21934713.98;Vendas a clientes
+ALI;12;4.04;;2632165.68;Impostos sobre vendas
+ALI;12;2.06;;-2632165.68;Impostos sobre vendas
+ALI;12;1.01;;20525947.20;Recebimento de clientes
+ALI;12;1.02;;-20525947.20;Recebimento de clientes
+ALI;12;1.04;;21872140.80;Compra de matéria-prima
+ALI;12;2.01;;-21872140.80;Compra de matéria-prima
+ALI;12;5.01;;14476911.23;Custo das vendas a clientes
+ALI;12;1.04;;-14476911.23;Custo das vendas a clientes
+ALI;12;2.01;;20533408.13;Pagamento a fornecedores
+ALI;12;1.01;;-20533408.13;Pagamento a fornecedores
+ALI;12;5.03;;1225768.93;Folha de pagamento
+ALI;12;1.01;;-1225768.93;Folha de pagamento
+ALI;12;5.04;;753987.56;Despesas administrativas
+ALI;12;1.01;;-753987.56;Despesas administrativas
+ALI;12;5.05;;360000.00;Depreciação
+ALI;12;1.09;;-360000.00;Depreciação
+ALI;12;6.03;;172500.00;Juros bancários
+ALI;12;1.01;;-172500.00;Juros bancários
+LOG;12;1.02;;4540109.72;Vendas a clientes
+LOG;12;4.01;;-4540109.72;Vendas a clientes
+LOG;12;4.04;;363208.78;Impostos sobre vendas
+LOG;12;2.06;;-363208.78;Impostos sobre vendas
+LOG;12;1.01;;3933268.16;Recebimento de clientes
+LOG;12;1.02;;-3933268.16;Recebimento de clientes
+LOG;12;5.01;;2270054.86;Combustível e manutenção
+LOG;12;2.01;;-2270054.86;Combustível e manutenção
+LOG;12;2.01;;1997040.33;Pagamento a fornecedores
+LOG;12;1.01;;-1997040.33;Pagamento a fornecedores
+LOG;12;5.03;;768744.59;Folha de pagamento
+LOG;12;1.01;;-768744.59;Folha de pagamento
+LOG;12;5.04;;231690.96;Despesas administrativas
+LOG;12;1.01;;-231690.96;Despesas administrativas
+LOG;12;5.05;;300000.00;Depreciação
+LOG;12;1.09;;-300000.00;Depreciação
+LOG;12;6.03;;46000.00;Juros bancários
+LOG;12;1.01;;-46000.00;Juros bancários
+VAR;12;1.02;;11707495.74;Vendas a clientes
+VAR;12;4.01;;-11707495.74;Vendas a clientes
+VAR;12;4.04;;1287824.53;Impostos sobre vendas
+VAR;12;2.06;;-1287824.53;Impostos sobre vendas
+VAR;12;1.01;;10688227.13;Recebimento de clientes
+VAR;12;1.02;;-10688227.13;Recebimento de clientes
+VAR;12;1.04;;3472411.88;Compra de outros fornecedores
+VAR;12;2.01;;-3472411.88;Compra de outros fornecedores
+VAR;12;5.01;;7961097.10;Custo das vendas a clientes
+VAR;12;1.04;;-7961097.10;Custo das vendas a clientes
+VAR;12;2.01;;3110249.29;Pagamento a fornecedores
+VAR;12;1.01;;-3110249.29;Pagamento a fornecedores
+VAR;12;5.03;;966723.77;Folha de pagamento
+VAR;12;1.01;;-966723.77;Folha de pagamento
+VAR;12;5.04;;527775.95;Despesas administrativas
+VAR;12;1.01;;-527775.95;Despesas administrativas
+VAR;12;5.05;;120000.00;Depreciação
+VAR;12;1.09;;-120000.00;Depreciação
+USA;12;1.02;;729267.44;Vendas a clientes
+USA;12;4.01;;-729267.44;Vendas a clientes
+USA;12;1.01;;670409.64;Recebimento de clientes
+USA;12;1.02;;-670409.64;Recebimento de clientes
+USA;12;1.04;;171854.03;Compra de outros fornecedores
+USA;12;2.01;;-171854.03;Compra de outros fornecedores
+USA;12;5.01;;510487.21;Custo das vendas a clientes
+USA;12;1.04;;-510487.21;Custo das vendas a clientes
+USA;12;2.01;;144135.16;Pagamento a fornecedores
+USA;12;1.01;;-144135.16;Pagamento a fornecedores
+USA;12;5.03;;71334.86;Folha de pagamento
+USA;12;1.01;;-71334.86;Folha de pagamento
+USA;12;5.04;;48270.53;Despesas administrativas
+USA;12;1.01;;-48270.53;Despesas administrativas
+USA;12;5.05;;6000.00;Depreciação
+USA;12;1.09;;-6000.00;Depreciação
+HOL;12;1.06;LOG;110000.00;Juros do empréstimo ao grupo
+HOL;12;6.01;LOG;-110000.00;Juros do empréstimo ao grupo
+LOG;12;6.02;HOL;110000.00;Juros do empréstimo da holding
+LOG;12;2.04;HOL;-110000.00;Juros do empréstimo da holding
+LOG;12;2.04;HOL;110000.00;Pagamento de juros à holding
+LOG;12;1.01;;-110000.00;Pagamento de juros à holding
+HOL;12;1.01;;110000.00;Recebimento de juros
+HOL;12;1.06;LOG;-110000.00;Recebimento de juros
+HOL;12;1.06;VAR;66000.00;Juros do empréstimo ao grupo
+HOL;12;6.01;VAR;-66000.00;Juros do empréstimo ao grupo
+VAR;12;6.02;HOL;59400.00;Juros do empréstimo da holding
+VAR;12;2.04;HOL;-59400.00;Juros do empréstimo da holding
+VAR;12;2.04;HOL;66000.00;Pagamento de juros à holding
+VAR;12;1.01;;-66000.00;Pagamento de juros à holding
+HOL;12;1.01;;66000.00;Recebimento de juros
+HOL;12;1.06;VAR;-66000.00;Recebimento de juros
+HOL;12;5.04;;203477.65;Despesas da holding
+HOL;12;1.01;;-203477.65;Despesas da holding
+ALI;12;2.06;;3585174.99;Pagamento de tributos
+ALI;12;1.01;;-3585174.99;Pagamento de tributos
+ALI;12;7.01;;1125688.43;Provisão de imposto de renda
+ALI;12;2.06;;-1125688.43;Provisão de imposto de renda
+LOG;12;2.06;;719386.93;Pagamento de tributos
+LOG;12;1.01;;-719386.93;Pagamento de tributos
+LOG;12;7.01;;615780.78;Provisão de imposto de renda
+LOG;12;2.06;;-615780.78;Provisão de imposto de renda
+VAR;12;2.06;;1317481.05;Pagamento de tributos
+VAR;12;1.01;;-1317481.05;Pagamento de tributos
+VAR;12;7.01;;180715.31;Provisão de imposto de renda
+VAR;12;2.06;;-180715.31;Provisão de imposto de renda
+USA;12;2.06;;15589.31;Pagamento de tributos
+USA;12;1.01;;-15589.31;Pagamento de tributos
+USA;12;7.01;;19566.72;Provisão de imposto de renda
+USA;12;2.06;;-19566.72;Provisão de imposto de renda
+HOL;12;1.10;ALI;2185159.90;Equivalência patrimonial
+HOL;12;6.05;ALI;-2185159.90;Equivalência patrimonial
+HOL;12;1.10;LOG;956271.33;Equivalência patrimonial
+HOL;12;6.05;LOG;-956271.33;Equivalência patrimonial
+HOL;12;1.10;VAR;210480.19;Equivalência patrimonial
+HOL;12;6.05;VAR;-210480.19;Equivalência patrimonial
+HOL;12;1.10;USA;401392.44;Equivalência patrimonial
+HOL;12;6.05;USA;-401392.44;Equivalência patrimonial
+HOL;12;1.10;USA;361672.92;Ajuste de conversão da empresa americana
+HOL;12;3.03;USA;-361672.92;Ajuste de conversão da empresa americana
