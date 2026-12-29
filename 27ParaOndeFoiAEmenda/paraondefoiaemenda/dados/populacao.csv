@@ -1,0 +1,195 @@
+nivel;codigo;nome;populacao
+uf;11;Rondônia;1757338
+uf;12;Acre;887794
+uf;13;Amazonas;4360926
+uf;14;Roraima;761012
+uf;15;Pará;8756324
+uf;16;Amapá;809953
+uf;17;Tocantins;1595994
+uf;21;Maranhão;7024557
+uf;22;Piauí;3392617
+uf;23;Ceará;9302211
+uf;24;Rio Grande do Norte;3463737
+uf;25;Paraíba;4182828
+uf;26;Pernambuco;9583176
+uf;27;Alagoas;3221128
+uf;28;Sergipe;2307255
+uf;29;Bahia;14889472
+uf;31;Minas Gerais;21460311
+uf;32;Espírito Santo;4150692
+uf;33;Rio de Janeiro;17225410
+uf;35;São Paulo;46179008
+uf;41;Paraná;11952456
+uf;42;Santa Catarina;8312759
+uf;43;Rio Grande do Sul;11233317
+uf;50;Mato Grosso do Sul;2946317
+uf;51;Mato Grosso;3950330
+uf;52;Goiás;7495033
+uf;53;Distrito Federal;3009996
+municipio;2400109;Acari;10846
+municipio;2400208;Assú;59278
+municipio;2400307;Afonso Bezerra;11165
+municipio;2400406;Água Nova;3030
+municipio;2400505;Alexandria;14073
+municipio;2400604;Almino Afonso;4799
+municipio;2400703;Alto do Rodrigues;12890
+municipio;2400802;Angicos;11997
+municipio;2400901;Antônio Martins;6722
+municipio;2401008;Apodi;37574
+municipio;2401107;Areia Branca;24573
+municipio;2401206;Arez;13703
+municipio;2401305;Campo Grande;10094
+municipio;2401404;Baía Formosa;9131
+municipio;2401453;Baraúna;28552
+municipio;2401503;Barcelona;4112
+municipio;2401602;Bento Fernandes;4903
+municipio;2401651;Bodó;2357
+municipio;2401701;Bom Jesus;10335
+municipio;2401800;Brejinho;12670
+municipio;2401859;Caiçara do Norte;6483
+municipio;2401909;Caiçara do Rio do Vento;3361
+municipio;2402006;Caicó;63338
+municipio;2402105;Campo Redondo;10515
+municipio;2402204;Canguaretama;30773
+municipio;2402303;Caraúbas;20202
+municipio;2402402;Carnaúba dos Dantas;8324
+municipio;2402501;Carnaubais;10042
+municipio;2402600;Ceará-Mirim;83662
+municipio;2402709;Cerro Corá;11345
+municipio;2402808;Coronel Ezequiel;5226
+municipio;2402907;Coronel João Pessoa;4279
+municipio;2403004;Cruzeta;8253
+municipio;2403103;Currais Novos;42915
+municipio;2403202;Doutor Severiano;7271
+municipio;2403251;Parnamirim;273952
+municipio;2403301;Encanto;6323
+municipio;2403400;Equador;5447
+municipio;2403509;Espírito Santo;10964
+municipio;2403608;Extremoz;70452
+municipio;2403707;Felipe Guerra;6485
+municipio;2403756;Fernando Pedroza;3041
+municipio;2403806;Florânia;10582
+municipio;2403905;Francisco Dantas;2753
+municipio;2404002;Frutuoso Gomes;4229
+municipio;2404101;Galinhos;2159
+municipio;2404200;Goianinha;28616
+municipio;2404309;Governador Dix-Sept Rosado;12223
+municipio;2404408;Grossos;10308
+municipio;2404507;Guamaré;16197
+municipio;2404606;Ielmo Marinho;11877
+municipio;2404705;Ipanguaçu;14580
+municipio;2404804;Ipueira;2090
+municipio;2404853;Itajá;7570
+municipio;2404903;Itaú;5441
+municipio;2405009;Jaçanã;8055
+municipio;2405108;Jandaíra;6756
+municipio;2405207;Janduís;4794
+municipio;2405306;Januário Cicco;8848
+municipio;2405405;Japi;5207
+municipio;2405504;Jardim de Angicos;2483
+municipio;2405603;Jardim de Piranhas;14474
+municipio;2405702;Jardim do Seridó;11933
+municipio;2405801;João Câmara;34925
+municipio;2405900;João Dias;2054
+municipio;2406007;José da Penha;5967
+municipio;2406106;Jucurutu;18320
+municipio;2406155;Jundiá;3877
+municipio;2406205;Lagoa d'Anta;6776
+municipio;2406304;Lagoa de Pedras;7615
+municipio;2406403;Lagoa de Velhos;2629
+municipio;2406502;Lagoa Nova;16274
+municipio;2406601;Lagoa Salgada;8692
+municipio;2406700;Lajes;10082
+municipio;2406809;Lajes Pintadas;4960
+municipio;2406908;Lucrécia;3573
+municipio;2407005;Luís Gomes;9257
+municipio;2407104;Macaíba;87634
+municipio;2407203;Macau;28318
+municipio;2407252;Major Sales;4104
+municipio;2407302;Marcelino Vieira;8075
+municipio;2407401;Martins;8420
+municipio;2407500;Maxaranguape;10535
+municipio;2407609;Messias Targino;4417
+municipio;2407708;Montanhas;11794
+municipio;2407807;Monte Alegre;24055
+municipio;2407906;Monte das Gameleiras;2347
+municipio;2408003;Mossoró;279100
+municipio;2408102;Natal;783196
+municipio;2408201;Nísia Floresta;34674
+municipio;2408300;Nova Cruz;35514
+municipio;2408409;Olho d'Água do Borges;3725
+municipio;2408508;Ouro Branco;5095
+municipio;2408607;Paraná;4050
+municipio;2408706;Paraú;3642
+municipio;2408805;Parazinho;4949
+municipio;2408904;Parelhas;22300
+municipio;2408953;Rio do Fogo;10711
+municipio;2409100;Passa e Fica;11407
+municipio;2409209;Passagem;3244
+municipio;2409308;Patu;11186
+municipio;2409332;Santa Maria;5006
+municipio;2409407;Pau dos Ferros;32259
+municipio;2409506;Pedra Grande;3743
+municipio;2409605;Pedra Preta;2491
+municipio;2409704;Pedro Avelino;6281
+municipio;2409803;Pedro Velho;14196
+municipio;2409902;Pendências;12464
+municipio;2410009;Pilões;2976
+municipio;2410108;Poço Branco;12514
+municipio;2410207;Portalegre;7875
+municipio;2410256;Porto do Mangue;5345
+municipio;2410306;Serra Caiada;11257
+municipio;2410405;Pureza;10283
+municipio;2410504;Rafael Fernandes;5714
+municipio;2410603;Rafael Godeiro;3002
+municipio;2410702;Riacho da Cruz;2708
+municipio;2410801;Riacho de Santana;4247
+municipio;2410900;Riachuelo;7663
+municipio;2411007;Rodolfo Fernandes;4342
+municipio;2411056;Tibau;5816
+municipio;2411106;Ruy Barbosa;3241
+municipio;2411205;Santa Cruz;39198
+municipio;2411403;Santana do Matos;12700
+municipio;2411429;Santana do Seridó;2804
+municipio;2411502;Santo Antônio;22807
+municipio;2411601;São Bento do Norte;3457
+municipio;2411700;São Bento do Trairí;3888
+municipio;2411809;São Fernando;3612
+municipio;2411908;São Francisco do Oeste;4333
+municipio;2412005;São Gonçalo do Amarante;125691
+municipio;2412104;São João do Sabugi;6142
+municipio;2412203;São José de Mipibu;50386
+municipio;2412302;São José do Campestre;11259
+municipio;2412401;São José do Seridó;4748
+municipio;2412500;São Miguel;24509
+municipio;2412559;São Miguel do Gostoso;10679
+municipio;2412609;São Paulo do Potengi;17419
+municipio;2412708;São Pedro;5877
+municipio;2412807;São Rafael;7879
+municipio;2412906;São Tomé;10136
+municipio;2413003;São Vicente;6546
+municipio;2413102;Senador Elói de Souza;6046
+municipio;2413201;Senador Georgino Avelino;4210
+municipio;2413300;Serra de São Bento;5869
+municipio;2413359;Serra do Mel;13935
+municipio;2413409;Serra Negra do Norte;7799
+municipio;2413508;Serrinha;6608
+municipio;2413557;Serrinha dos Pintos;4818
+municipio;2413607;Severiano Melo;5610
+municipio;2413706;Sítio Novo;4736
+municipio;2413805;Taboleiro Grande;2411
+municipio;2413904;Taipu;11701
+municipio;2414001;Tangará;13565
+municipio;2414100;Tenente Ananias;10632
+municipio;2414159;Tenente Laurentino Cruz;6183
+municipio;2414209;Tibau do Sul;18302
+municipio;2414308;Timbaúba dos Batistas;2428
+municipio;2414407;Touros;34412
+municipio;2414456;Triunfo Potiguar;3480
+municipio;2414506;Umarizal;10639
+municipio;2414605;Upanema;14080
+municipio;2414704;Várzea;5391
+municipio;2414753;Venha-Ver;2976
+municipio;2414803;Vera Cruz;11061
+municipio;2414902;Viçosa;1909
+municipio;2415008;Vila Flor;3318
